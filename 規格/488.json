@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Doubles: who plays left, who plays right?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1375,
     1476
-   ]
+   ],
+   "en": "New roommates pick beds first."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1363,
     1498
-   ]
+   ],
+   "en": "Same thing in doubles."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     692,
     1506
-   ]
+   ],
+   "en": "The steadier backhand"
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1363,
     1497
-   ]
+   ],
+   "en": "sleeps on the left."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     692,
     1506
-   ]
+   ],
+   "en": "The bigger forehand"
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1363,
     1497
-   ]
+   ],
+   "en": "sleeps on the right."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1363,
     1506
-   ]
+   ],
+   "en": "Is one of you a lefty?"
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     494,
     1489
-   ]
+   ],
+   "en": "Put both forehands in the middle."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1363,
     1497
-   ]
+   ],
+   "en": "The wrong way around,"
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     600,
     1495
-   ]
+   ],
+   "en": "the middle is all backhands."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1363,
     1501
-   ]
+   ],
+   "en": "Try one set today,"
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     298,
     1482
-   ]
+   ],
+   "en": "switch, then play another."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1368,
     1501
-   ]
+   ],
+   "en": "OK, this is the best way to sleep."
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     1363,
     1506
-   ]
+   ],
+   "en": "I want the top bunk."
   }
  ],
  "labels": [
@@ -308,7 +323,7 @@
    44.58
   ]
  ],
- "ig": "雙打，誰站左邊、誰站右邊？🛏\n\n跟新室友選床位一樣，先選對，後面才睡得好。\n\n兩個都是右手：\n👈 反拍比較穩的，站左邊（外側是反拍）\n👉 正拍比較強的，站右邊（外側是正拍）\n\n一個左撇子、一個右撇子：\n✋ 左撇子站右邊、右撇子站左邊，兩個正拍都在中間\n\n也有教練會把比較穩、比較不怕關鍵分的人放左邊，所以最後還是要試。\n\n今天的練習：這樣站打一盤，換邊再打一盤，看哪一種比較順。\n\n你都站哪一邊？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙打",
+ "ig": "雙打，誰站左邊、誰站右邊？🛏\n\n跟新室友選床位一樣，先選對，後面才睡得好。\n\n兩個都是右手：\n👈 反拍比較穩的，站左邊（外側是反拍）\n👉 正拍比較強的，站右邊（外側是正拍）\n\n一個左撇子、一個右撇子：\n✋ 左撇子站右邊、右撇子站左邊，兩個正拍都在中間\n\n也有教練會把比較穩、比較不怕關鍵分的人放左邊，所以最後還是要試。\n\n今天的練習：這樣站打一盤，換邊再打一盤，看哪一種比較順。\n\n你都站哪一邊？\n\nDoubles is like picking beds with a new roommate. The steadier backhand goes left and the bigger forehand goes right. Try one set each way 🛏\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙打",
  "threads": "雙打誰站左邊、誰站右邊？\n\n兩個右手：反拍穩的站左邊，正拍強的站右邊。\n一左一右：兩個正拍放中間。\n\n今天先試一盤，換邊，再試一盤。\n\n你都站哪一邊？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -331,5 +346,10 @@
    "選床位",
    "劇情"
   ]
- ]
+ ],
+ "zh": "194ad3144c9213c874f9cda301acf9836cb59969",
+ "en": {
+  "title": "Doubles: who plays left, who plays right?",
+  "ig": "Doubles is like picking beds with a new roommate. The steadier backhand goes left and the bigger forehand goes right. Try one set each way 🛏"
+ }
 }
