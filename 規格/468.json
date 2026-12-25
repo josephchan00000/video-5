@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Sore elbow? Train by opening jars"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     303,
     414
-   ]
+   ],
+   "en": "Nobody can open this jar."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     295,
     422
-   ]
+   ],
+   "en": "He can't either."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     297,
     417
-   ]
+   ],
+   "en": "His turn. One easy twist…"
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     152,
     422
-   ]
+   ],
+   "en": "He trains his forearms."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     297,
     416
-   ]
+   ],
+   "en": "Tennis uses the same muscles."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     295,
     418
-   ]
+   ],
+   "en": "Weak here? Your elbow pays."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     297,
     417
-   ]
+   ],
+   "en": "Today's workout: a water bottle."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     297,
     1391
-   ]
+   ],
+   "en": "Slowly up, even slower down."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     295,
     422
-   ]
+   ],
+   "en": "Then turn it side to side."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     303,
     411
-   ]
+   ],
+   "en": "15 at a time, nice and easy."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     295,
     422
-   ]
+   ],
+   "en": "If it hurts, stop."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     297,
     416
-   ]
+   ],
+   "en": "He opened it! What a hero."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     280,
     432
-   ]
+   ],
+   "en": "Actually, just now…"
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     280,
     432
-   ]
+   ],
+   "en": "I loosened it for him."
   }
  ],
  "labels": [
@@ -413,7 +428,7 @@
    30.83
   ]
  ],
- "ig": "全家都打不開的那一罐，總有一個人輕輕一轉就開了🥫 因為他有練前手臂。\n\n打球也用到這一塊。國際網球總會說，大約一半的球友，手肘都痛過。\n\n今天就練，一瓶五百毫升的水就夠：\n1️⃣ 手臂放桌上，手腕伸出桌邊，手心朝下\n2️⃣ 慢慢往上，再更慢地往下\n3️⃣ 再慢慢左右轉\n一次十五下，輕輕的，天天做。\n\n做的時候會痛，就停下來。已經痛一陣子的，先給醫生或物理治療師看過再練。\n\n你們家，誰負責開罐頭？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球肘",
+ "ig": "全家都打不開的那一罐，總有一個人輕輕一轉就開了🥫 因為他有練前手臂。\n\n打球也用到這一塊。國際網球總會說，大約一半的球友，手肘都痛過。\n\n今天就練，一瓶五百毫升的水就夠：\n1️⃣ 手臂放桌上，手腕伸出桌邊，手心朝下\n2️⃣ 慢慢往上，再更慢地往下\n3️⃣ 再慢慢左右轉\n一次十五下，輕輕的，天天做。\n\n做的時候會痛，就停下來。已經痛一陣子的，先給醫生或物理治療師看過再練。\n\n你們家，誰負責開罐頭？\n\nAbout half of tennis players get elbow pain at some point. All you need is a water bottle: slowly up, even slower down, then turn it side to side. 15 easy reps, and stop if it hurts 🥫\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球肘",
  "threads": "打球手肘怕痛，先練前手臂。\n\n一瓶水，手臂放桌上：慢慢上、更慢地下，再左右轉，一次十五下。\n會痛就停，痛很久了先去看醫生。\n\n你們家誰負責開罐頭？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -432,5 +447,9 @@
    "會痛就停、痛久了去看醫生",
    "AAOS：做的時候不要更痛；Cleveland Clinic：六到八週沒有改善要去檢查"
   ]
- ]
+ ],
+ "en": {
+  "title": "Sore elbow? Train by opening jars",
+  "ig": "About half of tennis players get elbow pain at some point. All you need is a water bottle: slowly up, even slower down, then turn it side to side. 15 easy reps, and stop if it hurts 🥫"
+ }
 }
