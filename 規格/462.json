@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Ball too fast? You don't need to swing."
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "In the rain, do you swing your umbrella?"
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Fast ball, and you still take it back?"
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1374,
     1490
-   ]
+   ],
+   "en": "Too late."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "Just open it. The rain bounces off."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1386,
     1473
-   ]
+   ],
+   "en": "Racket face to the ball, out in front."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1374,
     1490
-   ]
+   ],
+   "en": "Hold tight. Don't swing."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "In at 100 km/h,"
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1382,
     1481
-   ]
+   ],
+   "en": "back at 40, without a swing."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Try this: stand with your back to a wall."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "No room to take back. Block ten."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1374,
     1490
-   ]
+   ],
+   "en": "Mind if I join you?"
   }
  ],
  "labels": [
@@ -285,7 +297,7 @@
    48.92
   ]
  ],
- "ig": "下大雨的時候，你會揮傘嗎？不會，你會打開它。\n\n球太快、真的來不及的時候也一樣，不要揮，擋就好：\n① 拍面對著球\n② 放在身體前面\n③ 握緊\n\n拍子完全不動，時速 100 公里的球也會自己彈回去，大約 40 公里。\n\n今天就練：背靠著牆站，隊友打快球給你擋，十顆。\n背後是牆，拍子就沒辦法往後拉。\n\n你最怕哪一種快球？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球截擊 #下雨天",
+ "ig": "下大雨的時候，你會揮傘嗎？不會，你會打開它。\n\n球太快、真的來不及的時候也一樣，不要揮，擋就好：\n① 拍面對著球\n② 放在身體前面\n③ 握緊\n\n拍子完全不動，時速 100 公里的球也會自己彈回去，大約 40 公里。\n\n今天就練：背靠著牆站，隊友打快球給你擋，十顆。\n背後是牆，拍子就沒辦法往後拉。\n\n你最怕哪一種快球？\n\nYou don't swing an umbrella at the rain. You just open it ☔ Same with a ball that's too fast: racket face to the ball, out in front, hold tight. In at 100 km/h, back at about 40.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球截擊 #下雨天",
  "threads": "下大雨你不會揮傘，你會打開它。\n\n球太快來不及的時候也一樣：拍面對著球、放身體前面、握緊，不要揮。\n100 公里的球，拍子不動也會彈回去 40 公里。\n\n練法：背靠牆站，擋十顆。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -304,5 +316,10 @@
    "球穿過小幽靈",
    "劇情"
   ]
- ]
+ ],
+ "zh": "2ef9cc14cfd7bbc983f4c41de69e680402e1dc49",
+ "en": {
+  "title": "Ball too fast? You don't need to swing.",
+  "ig": "You don't swing an umbrella at the rain. You just open it ☔ Same with a ball that's too fast: racket face to the ball, out in front, hold tight. In at 100 km/h, back at about 40."
+ }
 }
