@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "When should you rush the net?"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1400,
     1500
-   ]
+   ],
+   "en": "You see a gap, so you rush in."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "You haven't been called yet."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Wait for three signals first."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "You need two of them to go."
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "One: your shot is deep."
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "It pushes them back."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Two: they're on the run."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "They can barely reach it."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     1400,
     1500
-   ]
+   ],
+   "en": "Three: they have to slice it."
   },
   {
    "t": [
@@ -214,7 +224,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "The ball is slow and floaty."
   },
   {
    "t": [
@@ -228,7 +239,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "It's deep, and they're running."
   },
   {
    "t": [
@@ -242,7 +254,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "That's two. Go."
   },
   {
    "t": [
@@ -256,7 +269,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Not deep, and they're not running."
   },
   {
    "t": [
@@ -270,7 +284,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Rush now, and you're the ball kid."
   },
   {
    "t": [
@@ -284,7 +299,8 @@
    "y": [
     1400,
     1500
-   ]
+   ],
+   "en": "Today: hit, then count."
   },
   {
    "t": [
@@ -298,7 +314,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Go in only when you have two."
   },
   {
    "t": [
@@ -312,7 +329,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Not called yet? Stay seated."
   },
   {
    "t": [
@@ -326,7 +344,8 @@
    "y": [
     1405,
     1495
-   ]
+   ],
+   "en": "Passenger Snowy, please board now."
   }
  ],
  "labels": [
@@ -385,7 +404,7 @@
    34.67
   ]
  ],
- "ig": "什麼時候可以上網？像等登機一樣，叫到你再走✈️\n\n三個訊號：\n一，你打得夠深，他退到後面。\n二，他在跑，只能勉強碰到球。\n三，他被逼到用切的，球慢又飄。\n\n有兩個，就往前。\n一個都沒有還硬衝，通常只是去撿球😂\n\n今天就練：打完那一顆，先在心裡數，\n滿兩個才往前走。\n\n你都是聽到幾個才上？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網前",
+ "ig": "什麼時候可以上網？像等登機一樣，叫到你再走✈️\n\n三個訊號：\n一，你打得夠深，他退到後面。\n二，他在跑，只能勉強碰到球。\n三，他被逼到用切的，球慢又飄。\n\n有兩個，就往前。\n一個都沒有還硬衝，通常只是去撿球😂\n\n今天就練：打完那一顆，先在心裡數，\n滿兩個才往前走。\n\n你都是聽到幾個才上？\n\nWhen should you come to the net? Like boarding a plane: go when you're called ✈️ One, your shot is deep. Two, they're on the run. Three, they have to slice it. Two out of three, and you go. How many do you wait for?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網前",
  "threads": "上網，要先聽廣播✈️\n\n打得深、他在跑、他用切的，\n三個有兩個，再往前。\n\n憑感覺衝的，都是去撿球的😂\n\n你上次衝上去，聽到幾個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -404,5 +423,10 @@
    "機場、廣播、小白",
    "劇情"
   ]
- ]
+ ],
+ "zh": "0a6877fa051cce8e1a8ba31cc81a73ac903626c3",
+ "en": {
+  "title": "When should you rush the net?",
+  "ig": "When should you come to the net? Like boarding a plane: go when you're called ✈️ One, your shot is deep. Two, they're on the run. Three, they have to slice it. Two out of three, and you go. How many do you wait for?"
+ }
 }
