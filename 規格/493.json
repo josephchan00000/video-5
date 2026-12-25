@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Doubles: whose serve is it anyway?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 1.8,
    "words": 5,
    "text": "今天，誰洗碗？",
-   "y": null
+   "y": null,
+   "en": "Who's on dishes today?"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 3,
    "text": "……看牆上。",
-   "y": null
+   "y": null,
+   "en": "…Check the board."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.5,
    "words": 8,
    "text": "雙打發球，也要輪流。",
-   "y": null
+   "y": null,
+   "en": "In doubles, you take turns serving too."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 2.0,
    "words": 6,
    "text": "兩隊，一人一局。",
-   "y": null
+   "y": null,
+   "en": "The teams alternate, one game each."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 2.0,
    "words": 6,
    "text": "照這個順序發。",
-   "y": null
+   "y": null,
+   "en": "Serve in this order."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 2.5,
    "words": 8,
    "text": "發完四局，從頭再來。",
-   "y": null
+   "y": null,
+   "en": "After four games, start over."
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 2.25,
    "words": 7,
    "text": "一整盤，都不能換。",
-   "y": null
+   "y": null,
+   "en": "No changes for the whole set."
   },
   {
    "t": [
@@ -158,7 +166,8 @@
    "need": 2.25,
    "words": 7,
    "text": "等等，這局不是你。",
-   "y": null
+   "y": null,
+   "en": "Wait. This isn't your game."
   },
   {
    "t": [
@@ -172,7 +181,8 @@
    "y": [
     226,
     307
-   ]
+   ],
+   "en": "Switch servers now. The score stands."
   },
   {
    "t": [
@@ -183,7 +193,8 @@
    "need": 1.8,
    "words": 5,
    "text": "打完才發現？",
-   "y": null
+   "y": null,
+   "en": "Noticed after the game?"
   },
   {
    "t": [
@@ -194,7 +205,8 @@
    "need": 1.8,
    "words": 4,
    "text": "將錯就錯。",
-   "y": null
+   "y": null,
+   "en": "Then the new order stays."
   },
   {
    "t": [
@@ -205,7 +217,8 @@
    "need": 2.75,
    "words": 9,
    "text": "今天就做：先講好順序。",
-   "y": null
+   "y": null,
+   "en": "Do this today: agree on the order first."
   },
   {
    "t": [
@@ -216,7 +229,8 @@
    "need": 2.0,
    "words": 6,
    "text": "這禮拜，又是我？",
-   "y": null
+   "y": null,
+   "en": "Me again? All week?"
   }
  ],
  "labels": [
@@ -295,7 +309,7 @@
    52.54
   ]
  ],
- "ig": "雙打發球，跟洗碗輪值表一樣，要照順序🧂\n\n第一局　你們隊的一號\n第二局　對面的一號\n第三局　你們隊的二號\n第四局　對面的二號\n發完四局，從頭再來。一整盤都不能換，下一盤才可以重排。\n\n發錯人怎麼辦？\n・打到一半發現：馬上換對的人發，分數照算\n・整局打完才發現：就照新的順序打下去\n\n補充一個常忘的：接發球站左邊還是右邊，一整盤也不能換。\n\n今天就做：開打前，先講好誰發第一局。\n\n你們隊上，每次忘記順序的是誰？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙打",
+ "ig": "雙打發球，跟洗碗輪值表一樣，要照順序🧂\n\n第一局　你們隊的一號\n第二局　對面的一號\n第三局　你們隊的二號\n第四局　對面的二號\n發完四局，從頭再來。一整盤都不能換，下一盤才可以重排。\n\n發錯人怎麼辦？\n・打到一半發現：馬上換對的人發，分數照算\n・整局打完才發現：就照新的順序打下去\n\n補充一個常忘的：接發球站左邊還是右邊，一整盤也不能換。\n\n今天就做：開打前，先講好誰發第一局。\n\n你們隊上，每次忘記順序的是誰？\n\nServing in doubles works like a dish-washing rota: four players, four games, then start over. Wrong server? Fix it right away and the score stands 🧂\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙打",
  "threads": "雙打發球要照順序：\n兩隊輪流，一人一局，發完四局從頭再來，一整盤不能換。\n\n發錯人？\n打到一半發現：馬上換，分數照算。\n整局打完才發現：將錯就錯。\n\n你們隊上，每次忘記的是誰？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -314,5 +328,10 @@
    "全部變成鹽罐",
    "劇情"
   ]
- ]
+ ],
+ "zh": "702b52a6c413ffff5fd2c1bdac0f13869ae5f30e",
+ "en": {
+  "title": "Doubles: whose serve is it anyway?",
+  "ig": "Serving in doubles works like a dish-washing rota: four players, four games, then start over. Wrong server? Fix it right away and the score stands 🧂"
+ }
 }
