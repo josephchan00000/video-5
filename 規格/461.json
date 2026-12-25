@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Smash: should you aim for the lines?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1400,
     1500
-   ]
+   ],
+   "en": "At ring toss, everyone wants the tiny one."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "And they win nothing."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Ten throws at the sideline:"
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "three go out."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Aim for the big one in the middle:"
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "all ten stay in."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Smashes work the same way."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Aim for the line, give away points."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Just hit it deep in the middle."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "He's already way back there."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1405,
     1495
-   ]
+   ],
+   "en": "Today: put a towel in the middle."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1400,
     1500
-   ]
+   ],
+   "en": "Ten smashes. Get eight in first."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1400,
     1500
-   ]
+   ],
+   "en": "You, with the tiny target. Over here."
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "A consolation prize is still a prize."
   }
  ],
  "labels": [
@@ -374,7 +389,7 @@
    45.92
   ]
  ],
- "ig": "高壓球不用打邊線，就像套圈圈不要一直瞄小的🎯\n\n瞄著邊線打十顆，大概有三顆自己飛出界。\n瞄中間深的那一塊，幾乎每顆都在。\n\n對手放完高球，早就退到後面了，\n打進去、彈起來，他就已經很難接。\n\n今天就練：在中間深的地方放一條大毛巾，\n打十顆高壓，先求進八顆，再求漂亮。\n\n你是瞄大的，還是瞄小的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #高壓球",
+ "ig": "高壓球不用打邊線，就像套圈圈不要一直瞄小的🎯\n\n瞄著邊線打十顆，大概有三顆自己飛出界。\n瞄中間深的那一塊，幾乎每顆都在。\n\n對手放完高球，早就退到後面了，\n打進去、彈起來，他就已經很難接。\n\n今天就練：在中間深的地方放一條大毛巾，\n打十顆高壓，先求進八顆，再求漂亮。\n\n你是瞄大的，還是瞄小的？\n\nAim ten smashes at the sideline and about three fly out. Aim deep in the middle and nearly all of them stay in 🎯\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #高壓球",
  "threads": "高壓球不用打邊線🎯\n\n瞄邊線，十顆大概三顆自己送出去。\n打中間深的，進了就很難接。\n\n先進，再帥。\n\n你上次高壓出界，是瞄哪裡？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -397,5 +412,10 @@
    "夜市、安慰獎",
    "劇情"
   ]
- ]
+ ],
+ "zh": "e572f1712bddeee1aaf9e85900a320d12aa483d5",
+ "en": {
+  "title": "Smash: should you aim for the lines?",
+  "ig": "Aim ten smashes at the sideline and about three fly out. Aim deep in the middle and nearly all of them stay in 🎯"
+ }
 }
