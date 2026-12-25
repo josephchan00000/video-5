@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Hat, glasses, sunscreen: not for looks"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1375,
     1492
-   ]
+   ],
+   "en": "Good, good."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1375,
     1492
-   ]
+   ],
+   "en": "And the lob? Can't see it."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1159,
     1492
-   ]
+   ],
+   "en": "The hat blocks the sun."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1375,
     1492
-   ]
+   ],
+   "en": "So you can see the lob."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1382,
     1485
-   ]
+   ],
+   "en": "Glasses that slip won't do."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1375,
     1492
-   ]
+   ],
+   "en": "Get some that strap on."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1375,
     1492
-   ]
+   ],
+   "en": "Sunscreen,"
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     421,
     1485
-   ]
+   ],
+   "en": "again every two hours."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1375,
     1492
-   ]
+   ],
+   "en": "It's not for looks."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1375,
     1492
-   ]
+   ],
+   "en": "But you do look good."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1159,
     1476
-   ]
+   ],
+   "en": "Before you go, check three things."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1375,
     1492
-   ]
+   ],
+   "en": "Good."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1375,
     1492
-   ]
+   ],
+   "en": "A little more sun."
   }
  ],
  "labels": [
@@ -419,7 +433,7 @@
    45.04
   ]
  ],
- "ig": "帽子、眼鏡、防曬，不是為了帥📸\n\n球場上沒有樹。\n\n🧢 帽子：帽簷擋住太陽，高球才看得到\n🕶 眼鏡：要綁得住、跑起來不會滑的，買標示 UV400 的\n🧴 防曬：兩個小時補一次，流很多汗就早一點補\n\n雖然不是為了帥，可是很帥。\n\n今天出門打球，先檢查這三樣有沒有帶。\n\n你最常忘記哪一樣？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #防曬",
+ "ig": "帽子、眼鏡、防曬，不是為了帥📸\n\n球場上沒有樹。\n\n🧢 帽子：帽簷擋住太陽，高球才看得到\n🕶 眼鏡：要綁得住、跑起來不會滑的，買標示 UV400 的\n🧴 防曬：兩個小時補一次，流很多汗就早一點補\n\n雖然不是為了帥，可是很帥。\n\n今天出門打球，先檢查這三樣有沒有帶。\n\n你最常忘記哪一樣？\n\nA hat so you can see the lob. Glasses that don't slip when you run. Sunscreen again every two hours. 🧢 It's not for looks. But you do look good.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #防曬",
  "threads": "帽子、眼鏡、防曬，不是為了帥。\n\n帽簷擋住太陽，高球才看得到。\n眼鏡要綁得住的。\n防曬兩個小時補一次，流汗就早一點。\n\n可是，很帥。\n\n你最常忘記哪一樣？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -438,5 +452,10 @@
    "仙人掌攝影師",
    "劇情"
   ]
- ]
+ ],
+ "zh": "11ce12f16787263eca45a28d348b35581b76c31a",
+ "en": {
+  "title": "Hat, glasses, sunscreen: not for looks",
+  "ig": "A hat so you can see the lob. Glasses that don't slip when you run. Sunscreen again every two hours. 🧢 It's not for looks. But you do look good."
+ }
 }
