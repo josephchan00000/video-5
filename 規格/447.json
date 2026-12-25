@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Hit your serve higher: double the gap"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1390,
     1494
-   ]
+   ],
+   "en": "Low ones are easy to pick, but sour."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1399,
     1485
-   ]
+   ],
+   "en": "The top ones get the most sun. Sweetest."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1390,
     1497
-   ]
+   ],
+   "en": "Same with your serve."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1395,
     1489
-   ]
+   ],
+   "en": "Wait for it to drop, and it's too low."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1395,
     1489
-   ]
+   ],
+   "en": "The gap over the net: three apples."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1390,
     1494
-   ]
+   ],
+   "en": "Arm straight, racket straight up."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1390,
     1494
-   ]
+   ],
+   "en": "Hit it at the highest point."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1390,
     1494
-   ]
+   ],
+   "en": "Now it's six apples. Twice as big."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1395,
     1491
-   ]
+   ],
+   "en": "Today: touch the fence with your racket."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1390,
     1496
-   ]
+   ],
+   "en": "Tape your highest reach. Tap it 10 times."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1390,
     1496
-   ]
+   ],
+   "en": "A little higher, there's one more."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     278,
     383
-   ]
+   ],
+   "en": "\"This one's not ripe.\""
   }
  ],
  "labels": [
@@ -471,7 +484,7 @@
    48.67
   ]
  ],
- "ig": "發球要打多高？伸手摘最高的那顆🍎\n\n蘋果樹最上面的，曬最多太陽，最甜。\n發球的球也一樣，最高的地方最好打。\n\n同樣的球速：\n等球掉到 2.1 公尺才打，過網的縫只有三顆蘋果高。\n手跟拍子伸直，打在 2.75 公尺，縫變六顆，多一倍。\n\n怎麼做：\n① 球拋得比拍子伸直還高一點\n② 手伸直、拍子伸直\n③ 在最高的地方打到，不要等它掉下來\n\n今天就練：站在圍欄前面，拿拍框去碰你碰得到的最高點，貼一條膠帶，碰十下。發球就打在那個高度。\n\n你發球，是伸直打，還是等它掉下來？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球發球",
+ "ig": "發球要打多高？伸手摘最高的那顆🍎\n\n蘋果樹最上面的，曬最多太陽，最甜。\n發球的球也一樣，最高的地方最好打。\n\n同樣的球速：\n等球掉到 2.1 公尺才打，過網的縫只有三顆蘋果高。\n手跟拍子伸直，打在 2.75 公尺，縫變六顆，多一倍。\n\n怎麼做：\n① 球拋得比拍子伸直還高一點\n② 手伸直、拍子伸直\n③ 在最高的地方打到，不要等它掉下來\n\n今天就練：站在圍欄前面，拿拍框去碰你碰得到的最高點，貼一條膠帶，碰十下。發球就打在那個高度。\n\n你發球，是伸直打，還是等它掉下來？\n\nThe highest apples are the sweetest. Serves work the same way 🍎 Hit at 2.1 m and the gap over the net is three apples. Reach up to 2.75 m and it's six. Tape your highest reach on a fence and tap it ten times.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球發球",
  "threads": "發球要打多高？伸手摘最高的那顆🍎\n\n同樣的球速：\n等球掉下來才打，過網的縫三顆蘋果高。\n手跟拍子伸直，打在最高點，縫變六顆，多一倍。\n\n練法：拿拍框去碰圍欄最高點，貼膠帶，碰十下。\n\n你發球，是伸直打，還是等它掉下來？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -498,5 +511,10 @@
    "慢動作",
    "揮拍兩段放慢 3 倍、過網兩段放慢 5 倍；揮拍兩段畫面上有寫"
   ]
- ]
+ ],
+ "zh": "498352bc773a6cfb5caf1a7ef7940dac26774d05",
+ "en": {
+  "title": "Hit your serve higher: double the gap",
+  "ig": "The highest apples are the sweetest. Serves work the same way 🍎 Hit at 2.1 m and the gap over the net is three apples. Reach up to 2.75 m and it's six. Tape your highest reach on a fence and tap it ten times."
+ }
 }
