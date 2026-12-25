@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "It was on the line. He called it out?!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 1.8,
    "words": 5,
    "text": "球，明明壓線。",
-   "y": null
+   "y": null,
+   "en": "The ball clearly touched the line."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 2,
    "text": "出界！！！",
-   "y": null
+   "y": null,
+   "en": "OUT!!!"
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.0,
    "words": 6,
    "text": "你眼睛是不是……",
-   "y": null
+   "y": null,
+   "en": "Are you blind or…"
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 2.0,
    "words": 6,
    "text": "生氣，先輸兩分。",
-   "y": null
+   "y": null,
+   "en": "Get angry, lose the next two points."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 1.8,
    "words": 4,
    "text": "你確定嗎？",
-   "y": null
+   "y": null,
+   "en": "1. Are you sure?"
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 1.8,
    "words": 4,
    "text": "確……確定啊。",
-   "y": null
+   "y": null,
+   "en": "Y-yeah, sure."
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 2.5,
    "words": 8,
    "text": "沒看清楚，算好球喔。",
-   "y": null
+   "y": null,
+   "en": "2. If you didn't see it, it's in."
   },
   {
    "t": [
@@ -158,7 +166,8 @@
    "need": 1.8,
    "words": 4,
    "text": "我有看啦……",
-   "y": null
+   "y": null,
+   "en": "I did see it…"
   },
   {
    "t": [
@@ -169,7 +178,8 @@
    "need": 2.0,
    "words": 6,
    "text": "那，請裁判來看。",
-   "y": null
+   "y": null,
+   "en": "3. Then let's get an umpire."
   },
   {
    "t": [
@@ -180,7 +190,8 @@
    "need": 1.8,
    "words": 5,
    "text": "裁判加入了。",
-   "y": null
+   "y": null,
+   "en": "The umpire has joined."
   },
   {
    "t": [
@@ -191,7 +202,8 @@
    "need": 2.75,
    "words": 9,
    "text": "壓到一點點，就是好球。",
-   "y": null
+   "y": null,
+   "en": "Touches the line even a little? It's in."
   },
   {
    "t": [
@@ -202,7 +214,8 @@
    "need": 2.75,
    "words": 9,
    "text": "今天就練：笑著唸三次。",
-   "y": null
+   "y": null,
+   "en": "Today: say all three, smiling."
   },
   {
    "t": [
@@ -213,7 +226,8 @@
    "need": 1.8,
    "words": 2,
    "text": "……界內。",
-   "y": null
+   "y": null,
+   "en": "…It's in."
   },
   {
    "t": [
@@ -224,7 +238,8 @@
    "need": 2.25,
    "words": 7,
    "text": "對方已讀，並改判。",
-   "y": null
+   "y": null,
+   "en": "Seen. Call overturned."
   }
  ],
  "labels": [
@@ -325,7 +340,7 @@
    48.08
   ]
  ],
- "ig": "球明明壓線，他喊出界。先不要生氣，生氣，先輸兩分💬\n\n客客氣氣，三句話就好：\n1️⃣ 你確定嗎？\n2️⃣ 沒看清楚，算好球喔。\n3️⃣ 那，請裁判來看。\n\n沒有裁判的比賽，自己喊自己這一邊的球。規則是這樣：\n球壓到線一點點，就是好球。\n自己不確定，就要算對方好球。\n喊錯了又發現，一般是重打；如果那一球本來就得分了，分數給對方。\n（每個比賽的規定可能有一點不一樣，先問大會。）\n\n今天就練：對著鏡子，笑著把這三句唸三次。\n\n你遇過最離譜的一次，是多出界還是多界內？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球規則",
+ "ig": "球明明壓線，他喊出界。先不要生氣，生氣，先輸兩分💬\n\n客客氣氣，三句話就好：\n1️⃣ 你確定嗎？\n2️⃣ 沒看清楚，算好球喔。\n3️⃣ 那，請裁判來看。\n\n沒有裁判的比賽，自己喊自己這一邊的球。規則是這樣：\n球壓到線一點點，就是好球。\n自己不確定，就要算對方好球。\n喊錯了又發現，一般是重打；如果那一球本來就得分了，分數給對方。\n（每個比賽的規定可能有一點不一樣，先問大會。）\n\n今天就練：對著鏡子，笑著把這三句唸三次。\n\n你遇過最離譜的一次，是多出界還是多界內？\n\nBad line call? Don't get mad, use three polite sentences: Are you sure? If you didn't see it clearly, it's in. Let's ask an umpire. 🎾\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球規則",
  "threads": "他喊出界，明明壓線？先不要生氣。\n\n「你確定嗎？」\n「沒看清楚，算好球喔。」\n「那，請裁判來看。」\n\n越客氣，越有力。你遇過最離譜的一次是什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -348,5 +363,9 @@
    "「先輸兩分」是玩笑話，不是規則",
    "題目給的句子"
   ]
- ]
+ ],
+ "en": {
+  "title": "It was on the line. He called it out?!",
+  "ig": "Bad line call? Don't get mad, use three polite sentences: Are you sure? If you didn't see it clearly, it's in. Let's ask an umpire. 🎾"
+ }
 }

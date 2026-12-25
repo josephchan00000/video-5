@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Great serve in practice. Net in a match?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Want to go home? Land three in a row."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1378,
     1484
-   ]
+   ],
+   "en": "One. In."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Two. In."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Three… and your hand shakes."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "Miss one, start all over."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1389,
     1471
-   ]
+   ],
+   "en": "That's how you practice match nerves."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Today, before you pack up:"
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1381,
     1482
-   ]
+   ],
+   "en": "three first serves in a row, then home."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "Door's open. They're waiting for you."
   }
  ],
  "labels": [
@@ -330,7 +340,7 @@
    44.0
   ]
  ],
- "ig": "想回家？先連進三顆。\n\n第一顆，進。\n第二顆，進。\n第三顆……手開始抖。\n掉一顆，全部重來。\n\n平常練發球，進不進都沒差，所以手不會抖。\n比賽會抖，是因為有差。\n那就在練習的最後，給自己一點「有差」。\n\n今天就練：收工前，一發連進三顆，才准回家。\n剛開始很難，可以先從兩顆開始。\n\n你通常會卡在第幾顆？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球發球 #網球練習",
+ "ig": "想回家？先連進三顆。\n\n第一顆，進。\n第二顆，進。\n第三顆……手開始抖。\n掉一顆，全部重來。\n\n平常練發球，進不進都沒差，所以手不會抖。\n比賽會抖，是因為有差。\n那就在練習的最後，給自己一點「有差」。\n\n今天就練：收工前，一發連進三顆，才准回家。\n剛開始很難，可以先從兩顆開始。\n\n你通常會卡在第幾顆？\n\nIn practice a miss costs nothing, so your hand never shakes. Give it a price: three first serves in a row before you go home.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球發球 #網球練習",
  "threads": "練發球都會進，一比賽就掛網？\n\n收工前加一關：一發連進三顆，才准回家。\n中間掉一顆，從頭來。\n\n前兩顆很簡單。\n第三顆，手會開始抖。\n\n你卡在第幾顆？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -349,5 +359,9 @@
    "連進三顆才收工",
    "照上面的道理設計的練習，三顆是方便記的數字"
   ]
- ]
+ ],
+ "en": {
+  "title": "Great serve in practice. Net in a match?",
+  "ig": "In practice a miss costs nothing, so your hand never shakes. Give it a price: three first serves in a row before you go home."
+ }
 }

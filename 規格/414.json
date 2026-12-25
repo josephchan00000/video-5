@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He never runs. So why does he always win?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     226,
     344
-   ]
+   ],
+   "en": "The young guy never stops running."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     235,
     328
-   ]
+   ],
+   "en": "The old man is already there."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     226,
     342
-   ]
+   ],
+   "en": "Move one: wide to the corner."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     226,
     344
-   ]
+   ],
+   "en": "The old man takes two steps."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     226,
     342
-   ]
+   ],
+   "en": "Move two: a short one."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     226,
     344
-   ]
+   ],
+   "en": "Two more steps."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     226,
     342
-   ]
+   ],
+   "en": "Move three: over his head."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     226,
     338
-   ]
+   ],
+   "en": "The old man doesn't move at all."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     230,
     867
-   ]
+   ],
+   "en": "Young guy: 25 meters."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     231,
     1399
-   ]
+   ],
+   "en": "Old man: 3 meters."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     226,
     344
-   ]
+   ],
+   "en": "Today: play one game."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     226,
     338
-   ]
+   ],
+   "en": "Three steps max for every ball."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     231,
     333
-   ]
+   ],
+   "en": "Less power? Win with position."
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     226,
     338
-   ]
+   ],
+   "en": "Slow down, kid."
   }
  ],
  "labels": [],
@@ -320,7 +335,7 @@
    57.46
   ]
  ],
- "ig": "公園裡最會打球的老先生，從來不跑。♟️\n\n因為他早就站在那裡了。\n\n第一手，打到最旁邊。\n第二手，放一顆短的。\n第三手，高高挑過頭頂。\n\n這三球，年輕人跑了 25 公尺，老先生只走了 3 公尺。\n\n力氣小的人，贏在位置：讓球去跑，人不用跑。\n\n今天就練：打一局，每一球最多走三步。\n追不到的就給他，你會開始想「下一球要站哪裡」。\n\n小夥子，跑慢一點。\n\n你們球場也有這種老先生嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球戰術 #網球教學",
+ "ig": "公園裡最會打球的老先生，從來不跑。♟️\n\n因為他早就站在那裡了。\n\n第一手，打到最旁邊。\n第二手，放一顆短的。\n第三手，高高挑過頭頂。\n\n這三球，年輕人跑了 25 公尺，老先生只走了 3 公尺。\n\n力氣小的人，贏在位置：讓球去跑，人不用跑。\n\n今天就練：打一局，每一球最多走三步。\n追不到的就給他，你會開始想「下一球要站哪裡」。\n\n小夥子，跑慢一點。\n\n你們球場也有這種老先生嗎？\n\nThe best player in the park never runs. He's already standing where the ball is going. Try one game with three steps max per shot ♟️\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球戰術 #網球教學",
  "threads": "球場上最可怕的不是年輕人，是那個從來不跑的老先生。\n\n左邊一顆，短的一顆，再高高過你的頭。\n你跑了 25 公尺，他走了 3 公尺。♟️\n\n今天練：打一局，每一球最多走三步。\n\n你被這種老先生電過嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -343,5 +358,9 @@
    "一局每球最多走三步",
    "練習建議，不是統計"
   ]
- ]
+ ],
+ "en": {
+  "title": "He never runs. So why does he always win?",
+  "ig": "The best player in the park never runs. He's already standing where the ball is going. Try one game with three steps max per shot ♟️"
+ }
 }
