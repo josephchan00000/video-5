@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Kids learning tennis? Skip the yellow ball"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1373,
     1474
-   ]
+   ],
+   "en": "Starting kids on yellow balls?"
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "That just scares them."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Check the light first."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "Red, orange, green."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1373,
     1476
-   ]
+   ],
+   "en": "Hit them all just as hard,"
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "and the red one is 75% slower."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1373,
     1476
-   ]
+   ],
+   "en": "The court grows step by step, too."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "With green, it's the full court."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1373,
     1476
-   ]
+   ],
+   "en": "A slow ball gives them time to hit."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1383,
     1467
-   ]
+   ],
+   "en": "Today: rally ten shots with a red ball."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "Matches for ages 10 and under"
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "don't use yellow balls."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "Yellow can wait till you grow up."
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     1383,
     1465
-   ]
+   ],
+   "en": "\"…Now I'm the one who can't run.\""
   }
  ],
  "labels": [
@@ -341,7 +356,7 @@
    47.88
   ]
  ],
- "ig": "小孩學網球，先看燈：紅、橘、綠。\n\n紅球：比黃球慢大約 75%，場地 11 公尺\n橘球：慢大約 50%，場地 18 公尺\n綠球：慢大約 25%，就是全場\n\n球慢，小孩才有時間站好、揮拍、打到球。\n國際賽的規則也一樣：十歲以下的比賽，不用黃球。\n\n今天就能練：拿紅球，兩個人慢慢對打，連續十下。\n\n你家的小孩現在是什麼顏色？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #兒童網球",
+ "ig": "小孩學網球，先看燈：紅、橘、綠。\n\n紅球：比黃球慢大約 75%，場地 11 公尺\n橘球：慢大約 50%，場地 18 公尺\n綠球：慢大約 25%，就是全場\n\n球慢，小孩才有時間站好、揮拍、打到球。\n國際賽的規則也一樣：十歲以下的比賽，不用黃球。\n\n今天就能練：拿紅球，兩個人慢慢對打，連續十下。\n\n你家的小孩現在是什麼顏色？\n\nKids learning tennis? Follow the traffic light 🚦 Red is about 75% slower than yellow, orange 50%, green 25%. A slow ball gives them time to set up and swing. Even official events for ages 10 and under don't use yellow balls. What color is your kid on?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #兒童網球",
  "threads": "小孩一開始就打黃球，只會怕。\n\n先紅、再橘、再綠，球一顆比一顆快，場地一個比一個大。\n黃色，等長大。\n\n（黃球等到鬍子都白了）你小時候是從哪一種球開始的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -360,5 +375,10 @@
    "紅球對打十下",
    "練習建議，不是研究數字"
   ]
- ]
+ ],
+ "zh": "dd3daf47d750f4e1c0c658869baae354fddeb54b",
+ "en": {
+  "title": "Kids learning tennis? Skip the yellow ball",
+  "ig": "Kids learning tennis? Follow the traffic light 🚦 Red is about 75% slower than yellow, orange 50%, green 25%. A slow ball gives them time to set up and swing. Even official events for ages 10 and under don't use yellow balls. What color is your kid on?"
+ }
 }

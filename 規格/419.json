@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "對付發球上網_第一球打腳邊",
- "file": "影片/419_對付發球上網_第一球打腳邊.mp4",
- "cover": "首圖/419_對付發球上網_第一球打腳邊.jpg",
- "music": "音軌/419_對付發球上網_第一球打腳邊_音樂.m4a",
- "sfx": "音軌/419_對付發球上網_第一球打腳邊_音效.m4a",
- "key": "打哪裡",
+ "name": "他一衝上網_就打他腳邊",
+ "file": "影片/419_他一衝上網_就打他腳邊.mp4",
+ "cover": "首圖/419_他一衝上網_就打他腳邊.jpg",
+ "music": "音軌/419_他一衝上網_就打他腳邊_音樂.m4a",
+ "sfx": "音軌/419_他一衝上網_就打他腳邊_音效.m4a",
+ "key": "打他腳邊",
  "size": [
   1080,
   1920
@@ -62,11 +62,12 @@
    ],
    "need": 4.25,
    "words": 15,
-   "text": "他發完球就衝上網／你第一球打哪裡？",
+   "text": "他一衝上網／就打他腳邊",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He rushes the net? Hit it at his feet"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "He serves, then charges the net."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Hit it hard, and you feed him."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "If someone guards the top,"
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "go underneath."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "First ball: at his feet."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "All he can do is scoop it up."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Next ball: pass him."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "Or go over his head."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Try this today"
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "Land your return on the service line."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "He's up there."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1313,
     1442
-   ]
+   ],
+   "en": "I'm down here."
   }
  ],
  "labels": [
@@ -339,7 +352,7 @@
    50.25
   ]
  ],
- "ig": "他發完球就衝上網，你第一球打哪裡？\n\n最常見的錯：想一球打死他。球一高，剛好送給他截擊。\n\n上面有人守，就從下面走：\n👉 第一球：打低，掉在他腳邊。他只能往上撈\n👉 第二球：再穿過去，或從頭上挑過去\n\n今天就練：在發球線放一條毛巾，接發球用切的、小小的動作，打到毛巾上。連續三球再換邊。\n\n他越急，你越低。\n\n你遇過這種人嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #戰術",
+ "ig": "他發完球就衝上網，你第一球打哪裡？\n\n最常見的錯：想一球打死他。球一高，剛好送給他截擊。\n\n上面有人守，就從下面走：\n👉 第一球：打低，掉在他腳邊。他只能往上撈\n👉 第二球：再穿過去，或從頭上挑過去\n\n今天就練：在發球線放一條毛巾，接發球用切的、小小的動作，打到毛巾上。連續三球再換邊。\n\n他越急，你越低。\n\n你遇過這種人嗎？\n\nHe serves and charges the net. Where does your first ball go? 🐺 Don't try to kill it, because a high ball is a gift. First ball low, at his feet, so he has to scoop it up. Then pass him or lob him. Try landing returns on a towel at the service line. Do you know a player like this?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #戰術",
  "threads": "對付發球就上網的人，不要想一球打死他。\n\n第一球打低，掉在他腳邊，他只能往上撈。\n第二球再穿過去，或挑高。\n\n他在上面，我在下面。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -354,5 +367,10 @@
    "畫面上的球場是剖面圖，左右距離縮短了",
    "示意"
   ]
- ]
+ ],
+ "zh": "dd3daf47d750f4e1c0c658869baae354fddeb54b",
+ "en": {
+  "title": "He rushes the net? Hit it at his feet",
+  "ig": "He serves and charges the net. Where does your first ball go? 🐺 Don't try to kill it, because a high ball is a gift. First ball low, at his feet, so he has to scoop it up. Then pass him or lob him. Try landing returns on a towel at the service line. Do you know a player like this?"
+ }
 }
