@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "First racket: buy the priciest one?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     301,
     408
-   ]
+   ],
+   "en": "It's Racket Adoption Day."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     296,
     410
-   ]
+   ],
+   "en": "Every one is wagging its tail."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     296,
     409
-   ]
+   ],
+   "en": "The priciest one. So handsome!"
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     296,
     409
-   ]
+   ],
+   "en": "…Now it's walking you."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     296,
     408
-   ]
+   ],
+   "en": "Check the weight first."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     307,
     399
-   ]
+   ],
+   "en": "Then the face. Not too small."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     315,
     394
-   ]
+   ],
+   "en": "Grip it. One finger should fit in the gap."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     296,
     409
-   ]
+   ],
+   "en": "Borrow it and hit first."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     301,
     405
-   ]
+   ],
+   "en": "Borrow three. Ten balls each."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     286,
     423
-   ]
+   ],
+   "en": "This is the one."
   }
  ],
  "labels": [
@@ -450,7 +461,7 @@
    43.54
   ]
  ],
- "ig": "今天是球拍認養日🐶 每隻都在搖尾巴，選哪支？\n\n最貴的那隻很帥，可是三百二十公克，揮不動，最後變成牠遛你。\n\n第一支這樣挑：\n1️⃣ 重量：270 到 290 公克（還沒穿線）\n2️⃣ 臉：100 平方英吋上下，太小很容易打歪\n3️⃣ 握把：握住以後，無名指和手掌中間，剛好塞得進另一隻手的一根手指\n\n今天就做：先不要買。跟朋友或球館借三支，各打十顆，手最不痠、球最好打的那支，就是牠。\n\n你的第一支球拍，現在還在嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #球拍",
+ "ig": "今天是球拍認養日🐶 每隻都在搖尾巴，選哪支？\n\n最貴的那隻很帥，可是三百二十公克，揮不動，最後變成牠遛你。\n\n第一支這樣挑：\n1️⃣ 重量：270 到 290 公克（還沒穿線）\n2️⃣ 臉：100 平方英吋上下，太小很容易打歪\n3️⃣ 握把：握住以後，無名指和手掌中間，剛好塞得進另一隻手的一根手指\n\n今天就做：先不要買。跟朋友或球館借三支，各打十顆，手最不痠、球最好打的那支，就是牠。\n\n你的第一支球拍，現在還在嗎？\n\nYour first racket: 270 to 290 g unstrung, a head around 100 square inches, and one finger fits in the gap when you grip it. Borrow three, hit ten balls with each 🐶\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #球拍",
  "threads": "第一支球拍，不用買最貴的。\n\n270 到 290 公克、拍面 100 平方英吋上下、握住剛好塞一根手指。\n先借三支各打十顆，合得來的再帶回家。\n\n你的第一支還在嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -469,5 +480,9 @@
    "先借來打再買",
    "題目給的做法；多數教練和球館都有試打拍"
   ]
- ]
+ ],
+ "en": {
+  "title": "First racket: buy the priciest one?",
+  "ig": "Your first racket: 270 to 290 g unstrung, a head around 100 square inches, and one finger fits in the gap when you grip it. Borrow three, hit ten balls with each 🐶"
+ }
 }

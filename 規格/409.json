@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Down 0–6 to a better player? Do this"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1396,
     1503
-   ]
+   ],
+   "en": "Playing someone better than you"
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1396,
     1503
-   ]
+   ],
+   "en": "and getting crushed every time?"
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1396,
     1503
-   ]
+   ],
+   "en": "Today, forget the score."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1396,
     1503
-   ]
+   ],
+   "en": "Aim for three small things."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1396,
     1503
-   ]
+   ],
+   "en": "One: hit one more ball."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1401,
     1499
-   ]
+   ],
+   "en": "Usually three shots? Today, four."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1401,
     1499
-   ]
+   ],
+   "en": "Two: 70% of your serves in."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1405,
     1494
-   ]
+   ],
+   "en": "Seven out of ten. No need for power."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1401,
     1499
-   ]
+   ],
+   "en": "Three: steal one of their tricks."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1401,
     1499
-   ]
+   ],
+   "en": "One trick per match is plenty."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1401,
     1499
-   ]
+   ],
+   "en": "Thinking only of winning helps least."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1405,
     1494
-   ]
+   ],
+   "en": "Thinking about how you hit helps most."
   },
   {
    "t": [
@@ -252,7 +265,8 @@
    "y": [
     1401,
     1499
-   ]
+   ],
+   "en": "Write these three down today."
   },
   {
    "t": [
@@ -266,7 +280,8 @@
    "y": [
     1396,
     1503
-   ]
+   ],
+   "en": "Then check them off after the match."
   },
   {
    "t": [
@@ -280,7 +295,8 @@
    "y": [
     1396,
     1503
-   ]
+   ],
+   "en": "The score? Still 0–6."
   },
   {
    "t": [
@@ -294,7 +310,8 @@
    "y": [
     1396,
     1503
-   ]
+   ],
+   "en": "But he taught me three tricks."
   },
   {
    "t": [
@@ -308,7 +325,8 @@
    "y": [
     1396,
     1503
-   ]
+   ],
+   "en": "Next time: 1–6."
   }
  ],
  "labels": [
@@ -405,7 +423,7 @@
    46.38
   ]
  ],
- "ig": "跟比你強的人打，零比六也不用怕🥋\n\n高手把比分板劈了，換成三件小事：\n\n第一招：多打一拍。平常三拍就掉，今天撐到四拍。\n第二招：發球進七成。十顆進七顆，不用大力。\n第三招：偷學他一招。一場一招就夠。\n\n有研究整理過 27 篇運動目標的論文：\n只想著輸贏，幫助最小；想著「怎麼做」，幫助最大。\n\n今天就寫下你的三件事，打完自己打勾。\n\n你最想偷學誰的哪一招？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #比賽心態",
+ "ig": "跟比你強的人打，零比六也不用怕🥋\n\n高手把比分板劈了，換成三件小事：\n\n第一招：多打一拍。平常三拍就掉，今天撐到四拍。\n第二招：發球進七成。十顆進七顆，不用大力。\n第三招：偷學他一招。一場一招就夠。\n\n有研究整理過 27 篇運動目標的論文：\n只想著輸贏，幫助最小；想著「怎麼做」，幫助最大。\n\n今天就寫下你的三件事，打完自己打勾。\n\n你最想偷學誰的哪一招？\n\nPlaying someone better? Swap the scoreboard for three small goals. A review of 27 studies found that focusing on how you play helps far more than focusing on winning 🥋\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #比賽心態",
  "threads": "跟高手打，零比六怎麼辦🥋\n\n把比分先放一邊，換成三件小事：\n多打一拍、發球進七成、偷學他一招。\n\n打完自己打勾，三個勾就是有賺。\n\n你上次跟高手打，偷學到什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -428,5 +446,9 @@
    "劈開比分板、掉進水裡",
    "劇情"
   ]
- ]
+ ],
+ "en": {
+  "title": "Down 0–6 to a better player? Do this",
+  "ig": "Playing someone better? Swap the scoreboard for three small goals. A review of 27 studies found that focusing on how you play helps far more than focusing on winning 🥋"
+ }
 }
