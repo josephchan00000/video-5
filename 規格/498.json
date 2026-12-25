@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "網球教室_上一球黏在鞋底了",
- "file": "影片/498_網球教室_上一球黏在鞋底了.mp4",
- "cover": "首圖/498_網球教室_上一球黏在鞋底了.jpg",
- "music": "音軌/498_網球教室_上一球黏在鞋底了_音樂.m4a",
- "sfx": "音軌/498_網球教室_上一球黏在鞋底了_音效.m4a",
- "key": "黏在鞋底",
+ "name": "剛剛那顆失誤_你還在想嗎",
+ "file": "影片/498_剛剛那顆失誤_你還在想嗎.mp4",
+ "cover": "首圖/498_剛剛那顆失誤_你還在想嗎.jpg",
+ "music": "音軌/498_剛剛那顆失誤_你還在想嗎_音樂.m4a",
+ "sfx": "音軌/498_剛剛那顆失誤_你還在想嗎_音效.m4a",
+ "key": "還在想",
  "size": [
   1080,
   1920
@@ -62,11 +62,12 @@
    ],
    "need": 3.25,
    "words": 11,
-   "text": "剛剛那顆失誤／還黏在鞋底？",
+   "text": "剛剛那顆失誤／你還在想嗎？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Still thinking about that last miss?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1373,
     1474
-   ]
+   ],
+   "en": "That last one hit the net."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Now it's stuck to your shoe."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "Every step, it sticks."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "And there goes the next one."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1377,
     1472
-   ]
+   ],
+   "en": "You have 25 seconds before the next point."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "Peel it off."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "Slap your thigh."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Switch racket hands."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Say it: \"Done.\""
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "And your feet feel light."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "Today: do it after every point."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "\"Stepped in another one.\""
   }
  ],
  "labels": [
@@ -345,7 +358,7 @@
    47.62
   ]
  ],
- "ig": "剛剛那顆失誤，還黏在你的鞋底嗎？\n\n一直想著上一顆，下一顆就會跟著沒了。\n兩分之間最多有 25 秒，用一套固定的小動作把它撕掉：\n\n1. 拍一下大腿\n2. 換手拿拍，讓打球那隻手休息\n3. 說一聲「過了」\n\n重點不是做哪個動作，是每一分都做一樣的。\n打贏的那一分，也要做。\n\n你的鞋底現在黏著哪一顆？留言把它丟在這裡。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #心理素質",
+ "ig": "剛剛那顆失誤，還黏在你的鞋底嗎？\n\n一直想著上一顆，下一顆就會跟著沒了。\n兩分之間最多有 25 秒，用一套固定的小動作把它撕掉：\n\n1. 拍一下大腿\n2. 換手拿拍，讓打球那隻手休息\n3. 說一聲「過了」\n\n重點不是做哪個動作，是每一分都做一樣的。\n打贏的那一分，也要做。\n\n你的鞋底現在黏著哪一顆？留言把它丟在這裡。\n\nIs your last miss still stuck to your shoe? You get 25 seconds between points, so peel it off 👟 Slap your thigh, switch the racket to your other hand, say \"done.\" Do the same three every time, even when you win.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #心理素質",
  "threads": "失誤像口香糖，走一步黏一步。\n\n拍一下大腿，換手拿拍，說一聲「過了」。\n每一分都做一樣的，腳就輕了。\n\n（然後又踩到一個）你的鞋底黏著哪一顆？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -364,5 +377,10 @@
    "每一分都做",
    "練習建議，不是研究數字"
   ]
- ]
+ ],
+ "zh": "5671504ce109d4adfd76d4fa81ab5b17dab56628",
+ "en": {
+  "title": "Still thinking about that last miss?",
+  "ig": "Is your last miss still stuck to your shoe? You get 25 seconds between points, so peel it off 👟 Slap your thigh, switch the racket to your other hand, say \"done.\" Do the same three every time, even when you win."
+ }
 }
