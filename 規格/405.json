@@ -78,7 +78,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "20 in a row together. Can you do it?"
   },
   {
    "t": [
@@ -92,7 +93,8 @@
    "y": [
     1370,
     1475
-   ]
+   ],
+   "en": "Every ball is one plate."
   },
   {
    "t": [
@@ -106,7 +108,8 @@
    "y": [
     1375,
     1470
-   ]
+   ],
+   "en": "Go for the winner, and the plates drop."
   },
   {
    "t": [
@@ -120,7 +123,8 @@
    "y": [
     517,
     1475
-   ]
+   ],
+   "en": "Crosscourt, the court is longer."
   },
   {
    "t": [
@@ -134,7 +138,8 @@
    "y": [
     1370,
     1475
-   ]
+   ],
+   "en": "Clear the net by a meter."
   },
   {
    "t": [
@@ -148,7 +153,8 @@
    "y": [
     1375,
     1470
-   ]
+   ],
+   "en": "No power needed. Keep them spinning."
   },
   {
    "t": [
@@ -162,7 +168,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Miss one? Start again from one."
   },
   {
    "t": [
@@ -176,7 +183,8 @@
    "y": [
     1375,
     1470
-   ]
+   ],
+   "en": "Reach twenty, then switch sides."
   },
   {
    "t": [
@@ -190,7 +198,8 @@
    "y": [
     1366,
     1473
-   ]
+   ],
+   "en": "Nineteen—"
   },
   {
    "t": [
@@ -204,7 +213,8 @@
    "y": [
     1366,
     1473
-   ]
+   ],
+   "en": "(Crash.)"
   }
  ],
  "labels": [
@@ -280,7 +290,7 @@
    53.46
   ]
  ],
- "ig": "兩個人連打二十下，你撐得過第幾下？\n\n玩法很簡單：兩個人站對角，打斜線，一起數。\n斷了就從一開始，做到二十下就換另一邊。\n\n為什麼打斜線？球場的對角比直線長一點四公尺，網子中間又比較低，最不容易失誤。\n球高過網子一公尺，不用大力，一直回來就好。\n\n這比打贏還難，因為誰都不想當打斷的那一個。\n\n你們最高紀錄幾下？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球練習",
+ "ig": "兩個人連打二十下，你撐得過第幾下？\n\n玩法很簡單：兩個人站對角，打斜線，一起數。\n斷了就從一開始，做到二十下就換另一邊。\n\n為什麼打斜線？球場的對角比直線長一點四公尺，網子中間又比較低，最不容易失誤。\n球高過網子一公尺，不用大力，一直回來就好。\n\n這比打贏還難，因為誰都不想當打斷的那一個。\n\n你們最高紀錄幾下？\n\nStand crosscourt from a friend and count to twenty together. Miss one, and you start over 🎪 Nobody wants to be the one who breaks it.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球練習",
  "threads": "兩個人站對角、打斜線、一起數到二十。斷了就從一開始。\n你們最高紀錄幾下？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -295,5 +305,10 @@
    "高過網一公尺、二十下換邊、斷了重數",
    "常見的對打練習口訣，不是研究數字"
   ]
- ]
+ ],
+ "zh": "9eb6b35a5074388fbb22e9016921088dd2f59c4b",
+ "en": {
+  "title": "20 in a row together. Can you do it?",
+  "ig": "Stand crosscourt from a friend and count to twenty together. Miss one, and you start over 🎪 Nobody wants to be the one who breaks it."
+ }
 }
