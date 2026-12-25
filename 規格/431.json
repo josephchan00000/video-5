@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "網球教室_雙打接發球低低打",
- "file": "影片/431_網球教室_雙打接發球低低打.mp4",
- "cover": "首圖/431_網球教室_雙打接發球低低打.jpg",
- "music": "音軌/431_網球教室_雙打接發球低低打_音樂.m4a",
- "sfx": "音軌/431_網球教室_雙打接發球低低打_音效.m4a",
- "key": "低低地打回去",
+ "name": "雙打接發球_為什麼一打就被殺",
+ "file": "影片/431_雙打接發球_為什麼一打就被殺.mp4",
+ "cover": "首圖/431_雙打接發球_為什麼一打就被殺.jpg",
+ "music": "音軌/431_雙打接發球_為什麼一打就被殺_音樂.m4a",
+ "sfx": "音軌/431_雙打接發球_為什麼一打就被殺_音效.m4a",
+ "key": "一打就被殺",
  "size": [
   1080,
   1920
@@ -62,11 +62,12 @@
    ],
    "need": 3.75,
    "words": 13,
-   "text": "雙打接發球／低低地打回去就好",
+   "text": "雙打接發球／為什麼一打就被殺？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why does your return get smashed?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1353,
     1492
-   ]
+   ],
+   "en": "Low bridge. Heads down."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1364,
     1492
-   ]
+   ],
+   "en": "Look up and bonk."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1372,
     1492
-   ]
+   ],
+   "en": "Float your return,"
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1372,
     1480
-   ]
+   ],
+   "en": "and the net player wins 7 out of 10."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1395,
     1480
-   ]
+   ],
+   "en": "Go crosscourt, back to the server."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1370,
     1483
-   ]
+   ],
+   "en": "Nice and low, right under the beam."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1361,
     1492
-   ]
+   ],
+   "en": "Now they can only hit up,"
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1372,
     1492
-   ]
+   ],
+   "en": "and your partner puts it away."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1374,
     1480
-   ]
+   ],
+   "en": "Today: ten returns, all crosscourt."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1363,
     1492
-   ]
+   ],
+   "en": "Duck."
   }
  ],
  "labels": [],
@@ -236,7 +247,7 @@
    42.25
   ]
  ],
- "ig": "雙打接發球，不用打得很漂亮，低低地過去就好🐰\n\n想像你在過一座吊橋，上面有一根木頭：\n抬頭，就撞到。\n\n1 走斜線，還給發球的人，不要打給網前那個人\n2 球要低，貼著網子過去\n3 他只能往上打，你的搭檔就有球可以殺\n\n球飄高、讓網前的人碰到，大約七成都是他們贏。\n\n今天就練：十顆接發球，只打斜線、只打低。\n\n你接發球最常打給誰？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙打",
+ "ig": "雙打接發球，不用打得很漂亮，低低地過去就好🐰\n\n想像你在過一座吊橋，上面有一根木頭：\n抬頭，就撞到。\n\n1 走斜線，還給發球的人，不要打給網前那個人\n2 球要低，貼著網子過去\n3 他只能往上打，你的搭檔就有球可以殺\n\n球飄高、讓網前的人碰到，大約七成都是他們贏。\n\n今天就練：十顆接發球，只打斜線、只打低。\n\n你接發球最常打給誰？\n\nIn doubles, a return doesn't have to be pretty, just low 🐰 Go crosscourt, away from the net player. If they can reach a floating return, they win about 7 out of 10.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙打",
  "threads": "雙打接發球：低頭。\n\n走斜線、壓低，還給發球的人。\n他只能往上打，你的搭檔就有球殺。\n\n飄高給網前的人，大約七成是他們贏。\n\n你最常打給誰？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -251,5 +262,10 @@
    "木頭、吊橋",
    "劇情"
   ]
- ]
+ ],
+ "zh": "0dbaab9e78779f65b724f0a991153601fff46786",
+ "en": {
+  "title": "Why does your return get smashed?",
+  "ig": "In doubles, a return doesn't have to be pretty, just low 🐰 Go crosscourt, away from the net player. If they can reach a floating return, they win about 7 out of 10."
+ }
 }
