@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "前四局拿來做測驗",
- "file": "影片/428_前四局拿來做測驗.mp4",
- "cover": "首圖/428_前四局拿來做測驗.jpg",
- "music": "音軌/428_前四局拿來做測驗_音樂.m4a",
- "sfx": "音軌/428_前四局拿來做測驗_音效.m4a",
- "key": "別急著贏",
+ "name": "開局先試這四球_就知道他怕什麼",
+ "file": "影片/428_開局先試這四球_就知道他怕什麼.mp4",
+ "cover": "首圖/428_開局先試這四球_就知道他怕什麼.jpg",
+ "music": "音軌/428_開局先試這四球_就知道他怕什麼_音樂.m4a",
+ "sfx": "音軌/428_開局先試這四球_就知道他怕什麼_音效.m4a",
+ "key": "他怕什麼",
  "size": [
   1080,
   1920
@@ -70,11 +70,12 @@
    ],
    "need": 2.75,
    "words": 9,
-   "text": "比賽前四局／別急著贏？",
+   "text": "開局先試這四球／就知道他怕什麼",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "4 test shots show what they fear"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1396,
     1503
-   ]
+   ],
+   "en": "First four games: no rush to win."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     1396,
     1503
-   ]
+   ],
+   "en": "Give your opponent a four-question test."
   },
   {
    "t": [
@@ -113,7 +116,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第一局，打他反拍。",
-   "y": null
+   "y": null,
+   "en": "Game 1: hit to the backhand."
   },
   {
    "t": [
@@ -124,7 +128,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二局，打高的。",
-   "y": null
+   "y": null,
+   "en": "Game 2: hit it high."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第三局，放短的。",
-   "y": null
+   "y": null,
+   "en": "Game 3: drop it short."
   },
   {
    "t": [
@@ -146,7 +152,8 @@
    "need": 1.8,
    "words": 4,
    "text": "啊，寫錯了。",
-   "y": null
+   "y": null,
+   "en": "Oops, wrong answer."
   },
   {
    "t": [
@@ -157,7 +164,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第四局，上網一次。",
-   "y": null
+   "y": null,
+   "en": "Game 4: come to the net once."
   },
   {
    "t": [
@@ -171,7 +179,8 @@
    "y": [
     1400,
     1500
-   ]
+   ],
+   "en": "Circle the one they get wrong."
   },
   {
    "t": [
@@ -182,7 +191,8 @@
    "need": 2.75,
    "words": 9,
    "text": "後面每一局，都考這題。",
-   "y": null
+   "y": null,
+   "en": "Then ask that one in every game."
   },
   {
    "t": [
@@ -196,7 +206,8 @@
    "y": [
     1396,
     1503
-   ]
+   ],
+   "en": "Take this test sheet with you today."
   },
   {
    "t": [
@@ -210,7 +221,8 @@
    "y": [
     1400,
     1500
-   ]
+   ],
+   "en": "Check what's right, circle what's wrong."
   },
   {
    "t": [
@@ -224,7 +236,8 @@
    "y": [
     1396,
     1503
-   ]
+   ],
+   "en": "Will this be on the test?"
   },
   {
    "t": [
@@ -238,7 +251,8 @@
    "y": [
     1396,
     1503
-   ]
+   ],
+   "en": "Circle that one."
   }
  ],
  "labels": [
@@ -380,7 +394,7 @@
    48.33
   ]
  ],
- "ig": "前四局先別急著贏，拿來考對手📝\n\n一局考一題：\n第一局，打他反拍。\n第二局，打高的。\n第三局，放一顆短的。\n第四局，上網一次。\n\n會的打勾，不會的圈起來。\n後面每一局，就一直考他不會的那一題。\n\n他如果四題都會……那今天就當作上課。\n\n你覺得你的對手最怕哪一題？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #比賽戰術",
+ "ig": "前四局先別急著贏，拿來考對手📝\n\n一局考一題：\n第一局，打他反拍。\n第二局，打高的。\n第三局，放一顆短的。\n第四局，上網一次。\n\n會的打勾，不會的圈起來。\n後面每一局，就一直考他不會的那一題。\n\n他如果四題都會……那今天就當作上課。\n\n你覺得你的對手最怕哪一題？\n\nDon't rush to win the first four games. Test your opponent instead 📝 Game 1, the backhand. Game 2, high balls. Game 3, a short one. Game 4, come to the net. Circle what they get wrong and keep asking it. Which question would scare your opponent most?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #比賽戰術",
  "threads": "比賽前四局，拿來考試📝\n\n反拍、高球、短球、上網，一局考一題。\n哪一題他寫錯，後面就一直考那題。\n\n你最怕被考哪一題？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -399,5 +413,10 @@
    "短球他寫錯",
    "劇情；每個對手不一樣，要自己考"
   ]
- ]
+ ],
+ "zh": "7113c7991fe469e67247652e4b14d3060429abbb",
+ "en": {
+  "title": "4 test shots show what they fear",
+  "ig": "Don't rush to win the first four games. Test your opponent instead 📝 Game 1, the backhand. Game 2, high balls. Game 3, a short one. Game 4, come to the net. Circle what they get wrong and keep asking it. Which question would scare your opponent most?"
+ }
 }
