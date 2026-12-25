@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Can you read the words on the ball?"
   },
   {
    "t": [
@@ -76,7 +77,8 @@
    "y": [
     1378,
     1489
-   ]
+   ],
+   "en": "Can you read the moving sign?"
   },
   {
    "t": [
@@ -90,7 +92,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "Slow is easy."
   },
   {
    "t": [
@@ -104,7 +107,8 @@
    "y": [
     1378,
     1489
-   ]
+   ],
+   "en": "Speed it up and your head whips around."
   },
   {
    "t": [
@@ -118,7 +122,8 @@
    "y": [
     1378,
     1489
-   ]
+   ],
+   "en": "To read it, keep your head still."
   },
   {
    "t": [
@@ -132,7 +137,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Tennis is the same."
   },
   {
    "t": [
@@ -146,7 +152,8 @@
    "y": [
     1367,
     1500
-   ]
+   ],
+   "en": "Look up early and the ball goes wild."
   },
   {
    "t": [
@@ -160,7 +167,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "So try to read the ball."
   },
   {
    "t": [
@@ -174,7 +182,8 @@
    "y": [
     1378,
     1489
-   ]
+   ],
+   "en": "Can't? Then look at the seams."
   },
   {
    "t": [
@@ -188,7 +197,8 @@
    "y": [
     1384,
     1483
-   ]
+   ],
+   "en": "Just trying keeps your head still."
   },
   {
    "t": [
@@ -202,7 +212,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Hit first, then look up."
   },
   {
    "t": [
@@ -216,7 +227,8 @@
    "y": [
     1380,
     1487
-   ]
+   ],
+   "en": "\"Sorry, what did it say?\""
   }
  ],
  "labels": [
@@ -307,7 +319,7 @@
    49.25
   ]
  ],
- "ig": "球上面印的字，你打的時候看得到嗎？\n\n看不到很正常。重點是「想看」。\n像在車站看跑馬燈，字一快，頭跟著甩，就什麼都念不出來；頭停住，反而看得到。\n\n打球也一樣：試著念球上的字，看不清楚就看縫線。光是想看，頭就會停在那裡，打完再抬。\n\n請問，剛剛那個跑馬燈寫什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球",
+ "ig": "球上面印的字，你打的時候看得到嗎？\n\n看不到很正常。重點是「想看」。\n像在車站看跑馬燈，字一快，頭跟著甩，就什麼都念不出來；頭停住，反而看得到。\n\n打球也一樣：試著念球上的字，看不清楚就看縫線。光是想看，頭就會停在那裡，打完再抬。\n\n請問，剛剛那個跑馬燈寫什麼？\n\nCan you read the words on the ball as you hit it? Probably not, and that's fine. Just trying to read them keeps your head still 👀 If the letters blur, look at the seams.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球",
  "threads": "試試看：下一顆球飛過來，念出球上面的字。\n\n念不出來也沒關係。光是想看，你的頭就會停住。\n\n頭先抬，球就歪。\n\n上次打歪那顆，你是不是先抬頭了？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -326,5 +338,10 @@
    "你的車，開走了",
    "劇情"
   ]
- ]
+ ],
+ "zh": "43b4cea38990b8ca5cbb40cb20a28cd8eefb41da",
+ "en": {
+  "title": "Can you read the words on the ball?",
+  "ig": "Can you read the words on the ball as you hit it? Probably not, and that's fine. Just trying to read them keeps your head still 👀 If the letters blur, look at the seams."
+ }
 }
