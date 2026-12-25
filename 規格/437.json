@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Racket strings: big holes or small ones?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1382,
     1481
-   ]
+   ],
+   "en": "Fishing nets have big and small holes."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1386,
     1473
-   ]
+   ],
+   "en": "So do rackets. This one has bigger holes."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "This one has smaller holes."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1386,
     1476
-   ]
+   ],
+   "en": "Big holes grip deeper: more spin."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1386,
     1474
-   ]
+   ],
+   "en": "Small holes hold steady: less spin."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "More spin: it dips after the net."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1382,
     1481
-   ]
+   ],
+   "en": "Less spin: it flies flat and straight."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1386,
     1473
-   ]
+   ],
+   "en": "Today: read the numbers on your frame."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Big for spin, small for control."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "Go home, little fish."
   }
  ],
  "labels": [
@@ -285,7 +296,7 @@
    49.21
   ]
  ],
- "ig": "漁網有大洞小洞，球拍也有。\n\n16×19：直線 16 條、橫線 19 條，270 個洞，比較大\n→ 球咬得深，比較好轉，過網會往下掉\n\n18×20：直線 18 條、橫線 20 條，323 個洞，比較小\n→ 球比較站得住，飛得比較平、比較直\n\n今天就看一眼你的拍框，上面都有印。\n想要多一點旋轉，選洞大的；想要打得準，選洞小的。\n\n你的拍是哪一種？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球拍 #漁港日常",
+ "ig": "漁網有大洞小洞，球拍也有。\n\n16×19：直線 16 條、橫線 19 條，270 個洞，比較大\n→ 球咬得深，比較好轉，過網會往下掉\n\n18×20：直線 18 條、橫線 20 條，323 個洞，比較小\n→ 球比較站得住，飛得比較平、比較直\n\n今天就看一眼你的拍框，上面都有印。\n想要多一點旋轉，選洞大的；想要打得準，選洞小的。\n\n你的拍是哪一種？\n\n16×19 has bigger holes: the strings grip deeper and spin comes easier. 18×20 has smaller ones: flatter, straighter, more control 🎣 Check the numbers printed on your frame.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球拍 #漁港日常",
  "threads": "漁網有大洞小洞，球拍也有。\n\n16×19 有 270 個洞，比較好轉。\n18×20 有 323 個洞，比較平、比較準。\n\n拍框上都有印，你的是哪一種？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -304,5 +315,10 @@
    "球陷進線裡的深度",
    "示意，畫得比實際誇張"
   ]
- ]
+ ],
+ "zh": "5671504ce109d4adfd76d4fa81ab5b17dab56628",
+ "en": {
+  "title": "Racket strings: big holes or small ones?",
+  "ig": "16×19 has bigger holes: the strings grip deeper and spin comes easier. 18×20 has smaller ones: flatter, straighter, more control 🎣 Check the numbers printed on your frame."
+ }
 }
