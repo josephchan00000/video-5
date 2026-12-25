@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He knows your serve before you hit it?"
   },
   {
    "t": [
@@ -76,7 +77,8 @@
    "y": [
     1372,
     1495
-   ]
+   ],
+   "en": "\"I can read minds.\""
   },
   {
    "t": [
@@ -90,7 +92,8 @@
    "y": [
     1378,
     1489
-   ]
+   ],
+   "en": "I know before he even hits it."
   },
   {
    "t": [
@@ -104,7 +107,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "\"Toss the ball.\""
   },
   {
    "t": [
@@ -118,7 +122,8 @@
    "y": [
     387,
     1502
-   ]
+   ],
+   "en": "Right above the head…"
   },
   {
    "t": [
@@ -132,7 +137,8 @@
    "y": [
     308,
     1489
-   ]
+   ],
+   "en": "\"Topspin. It'll kick up high.\""
   },
   {
    "t": [
@@ -146,7 +152,8 @@
    "y": [
     1365,
     1502
-   ]
+   ],
+   "en": "\"Again.\""
   },
   {
    "t": [
@@ -160,7 +167,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "Out to the right…"
   },
   {
    "t": [
@@ -174,7 +182,8 @@
    "y": [
     303,
     1493
-   ]
+   ],
+   "en": "\"Slice. It'll curve away.\""
   },
   {
    "t": [
@@ -188,7 +197,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "\"Last one.\""
   },
   {
    "t": [
@@ -202,7 +212,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Out in front…"
   },
   {
    "t": [
@@ -216,7 +227,8 @@
    "y": [
     308,
     1497
-   ]
+   ],
+   "en": "\"Flat. The fast one.\""
   },
   {
    "t": [
@@ -230,7 +242,8 @@
    "y": [
     1378,
     1489
-   ]
+   ],
+   "en": "It's not mind reading. It's the toss."
   },
   {
    "t": [
@@ -244,7 +257,8 @@
    "y": [
     1378,
     1489
-   ]
+   ],
+   "en": "It's usually right, but pros can fool you."
   },
   {
    "t": [
@@ -258,7 +272,8 @@
    "y": [
     1372,
     1495
-   ]
+   ],
+   "en": "\"Right now you're thinking…\""
   },
   {
    "t": [
@@ -272,7 +287,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "\"What's for lunch?\""
   }
  ],
  "labels": [
@@ -370,7 +386,7 @@
    49.96
   ]
  ],
- "ig": "他還沒打，你就知道他要發什麼？\n\n不是讀心術，是看拋球。（以右手選手來說）\n拋在頭頂上：多半是上旋，會跳很高。\n拋在他右手邊：多半是切球，往旁邊跑。\n拋在身體前面：多半是平擊，最快。\n\n高手會用同一個拋球騙你，但是一般球友，通常很準。\n\n你的拋球，是不是也被看光了？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #接發球",
+ "ig": "他還沒打，你就知道他要發什麼？\n\n不是讀心術，是看拋球。（以右手選手來說）\n拋在頭頂上：多半是上旋，會跳很高。\n拋在他右手邊：多半是切球，往旁邊跑。\n拋在身體前面：多半是平擊，最快。\n\n高手會用同一個拋球騙你，但是一般球友，通常很準。\n\n你的拋球，是不是也被看光了？\n\nHow does he know your serve before you hit it? He's watching the toss 🔮 For a right-hander: above the head is usually topspin, out to the right is slice, out in front is flat. Good players hide it with one toss. Does your toss give you away?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #接發球",
  "threads": "我會讀心術：你還沒打，我就知道你要發什麼。\n\n其實只是看拋球。頭頂上是上旋，右手邊是切球，前面是平擊。\n\n高手會騙人，球友通常很老實。\n\n你有在看對手的拋球嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -389,5 +405,10 @@
    "中午吃什麼",
    "劇情"
   ]
- ]
+ ],
+ "zh": "6bb663556ee64280faa934cfde89ecd8b6baa3fa",
+ "en": {
+  "title": "He knows your serve before you hit it?",
+  "ig": "How does he know your serve before you hit it? He's watching the toss 🔮 For a right-hander: above the head is usually topspin, out to the right is slice, out in front is flat. Good players hide it with one toss. Does your toss give you away?"
+ }
 }
