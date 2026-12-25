@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "No gap in doubles? Aim here."
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1378,
     1472
-   ]
+   ],
+   "en": "Doubles. Both of them at the net."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     419,
     1475
-   ]
+   ],
+   "en": "The gap is only this big."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "But look at the space by their feet."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1372,
     1475
-   ]
+   ],
+   "en": "A chest-high ball, they hit down."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1382,
     1466
-   ]
+   ],
+   "en": "At their feet, they can only scoop it up."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1372,
     1477
-   ]
+   ],
+   "en": "And when it comes up, it's yours."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1372,
     1475
-   ]
+   ],
+   "en": "Drill: lay a sheet on the court."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "Hit it, and it pops."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "Look down."
   }
  ],
  "labels": [
@@ -271,7 +281,7 @@
    42.08
   ]
  ],
- "ig": "雙打，兩個人都站在網前，沒有空檔。\n要打哪裡？\n\n打他腳前面🫧\n\n中間的空檔很小，他手一伸就擋回來。\n腳前面那一片，比空檔大多了。\n\n而且網子有 91 公分高。\n球在胸口，他可以往下打。\n球在腳邊，他只能往上撈。\n撈上來的球，就是你的。\n\n今天就練：在網前地上鋪一張泡泡紙，\n（沒有就用兩張報紙）打中一次算一分。\n\n你的搭檔，最怕球到腳邊嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #雙打 #網球教學",
+ "ig": "雙打，兩個人都站在網前，沒有空檔。\n要打哪裡？\n\n打他腳前面🫧\n\n中間的空檔很小，他手一伸就擋回來。\n腳前面那一片，比空檔大多了。\n\n而且網子有 91 公分高。\n球在胸口，他可以往下打。\n球在腳邊，他只能往上撈。\n撈上來的球，就是你的。\n\n今天就練：在網前地上鋪一張泡泡紙，\n（沒有就用兩張報紙）打中一次算一分。\n\n你的搭檔，最怕球到腳邊嗎？\n\nBoth at the net and no gap? Hit at their feet 🫧 They can only scoop it up, and that ball is yours. Drill: bubble wrap in front of the net. Every pop is a point.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #雙打 #網球教學",
  "threads": "雙打沒有空檔，就打他腳前面。\n\n網子 91 公分，球在他腳邊，他只能往上撈。\n撈上來，就是你的。\n\n練法：地上鋪一張泡泡紙，打中會啵。\n\n你們隊上誰最會打人家腳邊？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -290,5 +300,10 @@
    "一個沒有球彈起來的地方：泡泡紙",
    "練習用。真的打球時地上不要放東西，會滑倒，練完要收"
   ]
- ]
+ ],
+ "zh": "b708b95ca581ca1fc89c24d7885853b2f98fd901",
+ "en": {
+  "title": "No gap in doubles? Aim here.",
+  "ig": "Both at the net and no gap? Hit at their feet 🫧 They can only scoop it up, and that ball is yours. Drill: bubble wrap in front of the net. Every pop is a point."
+ }
 }
