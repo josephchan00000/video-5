@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "網球教室_單手反拍左手往後",
- "file": "影片/455_網球教室_單手反拍左手往後.mp4",
- "cover": "首圖/455_網球教室_單手反拍左手往後.jpg",
- "music": "音軌/455_網球教室_單手反拍左手往後_音樂.m4a",
- "sfx": "音軌/455_網球教室_單手反拍左手往後_音效.m4a",
- "key": "往後張開",
+ "name": "單手反拍一直偏右_左手往後打開",
+ "file": "影片/455_單手反拍一直偏右_左手往後打開.mp4",
+ "cover": "首圖/455_單手反拍一直偏右_左手往後打開.jpg",
+ "music": "音軌/455_單手反拍一直偏右_左手往後打開_音樂.m4a",
+ "sfx": "音軌/455_單手反拍一直偏右_左手往後打開_音效.m4a",
+ "key": "往後打開",
  "size": [
   1080,
   1920
@@ -62,11 +62,12 @@
    ],
    "need": 3.5,
    "words": 12,
-   "text": "單手反拍／另一隻手往後張開",
+   "text": "單手反拍一直偏右？／左手往後打開",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One-hander going right? Left arm back"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1364,
     1476
-   ]
+   ],
+   "en": "High on the cliff lives"
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1364,
     1476
-   ]
+   ],
+   "en": "a one-handed backhand."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1364,
     1476
-   ]
+   ],
+   "en": "Swing both arms forward,"
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1374,
     1465
-   ]
+   ],
+   "en": "your chest opens, and it goes right."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1374,
     1465
-   ]
+   ],
+   "en": "Fold one wing, and you spin."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1364,
     1476
-   ]
+   ],
+   "en": "As you hit,"
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     500,
     1476
-   ]
+   ],
+   "en": "open your left arm back."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1379,
     1461
-   ]
+   ],
+   "en": "Chest stays sideways: straight ball."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1364,
     1476
-   ]
+   ],
+   "en": "Turn too far, and it's off."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1364,
     1476
-   ]
+   ],
+   "en": "Today: ten practice swings."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1364,
     1476
-   ]
+   ],
+   "en": "Open up, hold one second."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1364,
     1476
-   ]
+   ],
+   "en": "What beautiful wings."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1374,
     1465
-   ]
+   ],
+   "en": "He's actually here to pick up balls."
   }
  ],
  "labels": [
@@ -324,7 +338,7 @@
    43.46
   ]
  ],
- "ig": "單手反拍，另一隻手去哪裡了？🦅\n\n很多人打單手反拍，兩隻手一起往前甩。\n結果胸口跟著轉過去，球就跑到右邊。\n\n✅ 打出去的那一下，左手往後張開\n✅ 胸口停在側面，不要急著轉向球網\n✅ 兩隻手一前一後，像張開翅膀\n\n有人量過大學男子選手：從拉拍到打到球，單手反拍肩膀轉大約 50 度，雙手反拍大約 65 度。單手的，本來就轉得比較少。\n\n今天的練習：不用球，空揮十下，每一下張開停一秒。\n\n（左撇子請把左右對調）\n\n你是單手還是雙手？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #單手反拍",
+ "ig": "單手反拍，另一隻手去哪裡了？🦅\n\n很多人打單手反拍，兩隻手一起往前甩。\n結果胸口跟著轉過去，球就跑到右邊。\n\n✅ 打出去的那一下，左手往後張開\n✅ 胸口停在側面，不要急著轉向球網\n✅ 兩隻手一前一後，像張開翅膀\n\n有人量過大學男子選手：從拉拍到打到球，單手反拍肩膀轉大約 50 度，雙手反拍大約 65 度。單手的，本來就轉得比較少。\n\n今天的練習：不用球，空揮十下，每一下張開停一秒。\n\n（左撇子請把左右對調）\n\n你是單手還是雙手？\n\nOn a one-handed backhand, the other arm opens back like a wing 🦅 It keeps your chest sideways, so the ball goes straight instead of right. Lefties, flip it.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #單手反拍",
  "threads": "單手反拍，打出去的那一下，左手往後張開。\n\n兩隻手一起往前，胸口會轉過去，球就跑到右邊。\n翅膀收一邊，會打轉。\n\n今天空揮十下，每一下張開停一秒。\n\n你是單手還是雙手？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -343,5 +357,10 @@
    "撿球",
    "劇情"
   ]
- ]
+ ],
+ "zh": "695308633c5243c77fdb33f005a6f88f189ebfb0",
+ "en": {
+  "title": "One-hander going right? Left arm back",
+  "ig": "On a one-handed backhand, the other arm opens back like a wing 🦅 It keeps your chest sideways, so the ball goes straight instead of right. Lefties, flip it."
+ }
 }
