@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "網球教室_搶網搶到要往哪打",
- "file": "影片/492_網球教室_搶網搶到要往哪打.mp4",
- "cover": "首圖/492_網球教室_搶網搶到要往哪打.jpg",
- "music": "音軌/492_網球教室_搶網搶到要往哪打_音樂.m4a",
- "sfx": "音軌/492_網球教室_搶網搶到要往哪打_音效.m4a",
- "key": "哪一格",
+ "name": "搶網搶到了_卻打回他手上",
+ "file": "影片/492_搶網搶到了_卻打回他手上.mp4",
+ "cover": "首圖/492_搶網搶到了_卻打回他手上.jpg",
+ "music": "音軌/492_搶網搶到了_卻打回他手上_音樂.m4a",
+ "sfx": "音軌/492_搶網搶到了_卻打回他手上_音效.m4a",
+ "key": "打回他手上",
  "size": [
   1080,
   1920
@@ -62,11 +62,12 @@
    ],
    "need": 3.0,
    "words": 10,
-   "text": "搶網搶到了／要打哪一格？",
+   "text": "搶網搶到了／卻打回他手上？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "You poached it, then hit it back to him?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "You poached it!"
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Now, which space do you park in?"
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "The far edge?"
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "Into the net."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1373,
     1474
-   ]
+   ],
+   "en": "The easiest spot is the middle."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     795,
     1480
-   ]
+   ],
+   "en": "Or right at his feet."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "Between the two of them,"
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "nobody goes for it."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1383,
     1465
-   ]
+   ],
+   "en": "The net is lower in the middle, too."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1383,
     1465
-   ]
+   ],
+   "en": "Today: park ten balls in the same space."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1383,
     1465
-   ]
+   ],
+   "en": "\"I saw this spot first.\""
   }
  ],
  "labels": [
@@ -354,7 +366,7 @@
    47.0
   ]
  ],
- "ig": "搶網搶到了，然後呢？\n\n很多人想打漂亮的大角度，結果自己掛網。\n把球當成要停車，找最好停的那一格：\n\n1. 兩個人的中間：他們會互相看，沒有人去接\n2. 網前那個人的腳邊：他離你最近，來不及\n\n中間還有一個好處：網子中間 91 公分，柱子那邊 107 公分，比較低。\n\n今天的練習：搶到以後，十顆都打同一格。\n\n你搶到最漂亮的一顆，打在哪裡？標你的雙打搭檔。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙打",
+ "ig": "搶網搶到了，然後呢？\n\n很多人想打漂亮的大角度，結果自己掛網。\n把球當成要停車，找最好停的那一格：\n\n1. 兩個人的中間：他們會互相看，沒有人去接\n2. 網前那個人的腳邊：他離你最近，來不及\n\n中間還有一個好處：網子中間 91 公分，柱子那邊 107 公分，比較低。\n\n今天的練習：搶到以後，十顆都打同一格。\n\n你搶到最漂亮的一顆，打在哪裡？標你的雙打搭檔。\n\nYou poached it. Now where do you put it? 🅿️ Don't go for the fancy angle. Park it in the easiest spot: between the two players, where nobody goes for it, or at the net player's feet. The net is lower in the middle, too. Where did your best poach land?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙打",
  "threads": "雙打搶網搶到了，不要打空檔，打兩個人的中間。\n\n他們會說：「你的？」「你的。」\n\n網子中間還比較低，91 公分，柱子那邊 107 公分。\n最好停的那一格，就是中間。你都停哪一格？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -369,5 +381,10 @@
    "十顆停同一格",
    "練習建議，不是研究數字"
   ]
- ]
+ ],
+ "zh": "4838f1c94282fb40a7fde4e5e6ab59f2c88c1420",
+ "en": {
+  "title": "You poached it, then hit it back to him?",
+  "ig": "You poached it. Now where do you put it? 🅿️ Don't go for the fancy angle. Park it in the easiest spot: between the two players, where nobody goes for it, or at the net player's feet. The net is lower in the middle, too. Where did your best poach land?"
+ }
 }
