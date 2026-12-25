@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "屁股才是引擎",
- "file": "影片/465_屁股才是引擎.mp4",
- "cover": "首圖/465_屁股才是引擎.jpg",
- "music": "音軌/465_屁股才是引擎_音樂.m4a",
- "sfx": "音軌/465_屁股才是引擎_音效.m4a",
- "key": "哪裡來",
+ "name": "屁股沒力_發球就沒力",
+ "file": "影片/465_屁股沒力_發球就沒力.mp4",
+ "cover": "首圖/465_屁股沒力_發球就沒力.jpg",
+ "music": "音軌/465_屁股沒力_發球就沒力_音樂.m4a",
+ "sfx": "音軌/465_屁股沒力_發球就沒力_音效.m4a",
+ "key": "屁股沒力",
  "size": [
   1080,
   1920
@@ -66,11 +66,12 @@
    ],
    "need": 3.5,
    "words": 12,
-   "text": "跑得快發得重／力氣從哪裡來？",
+   "text": "屁股沒力／發球就沒力",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Weak butt, weak serve"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1375,
     1465
-   ]
+   ],
+   "en": "Sit all day and the engine's cold."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1370,
     1475
-   ]
+   ],
+   "en": "Running and serving both start here."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Lie down, feet flat on the floor."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1370,
     1475
-   ]
+   ],
+   "en": "Push your hips up. Hold two seconds."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1370,
     1475
-   ]
+   ],
+   "en": "Shoulders to knees, one straight line."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Fifteen reps a set."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1370,
     1475
-   ]
+   ],
+   "en": "You'll take off faster and stop better."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1366,
     1473
-   ]
+   ],
+   "en": "Engine's warm."
   }
  ],
  "labels": [
@@ -265,7 +274,7 @@
    45.08
   ]
  ],
- "ig": "跑得快、發得重，力氣從哪裡來？\n\n答案在你坐著的地方。\n屁股是全身最大的肌肉，衝刺、煞車、發球往上蹬，都靠它。\n\n在家就能練：\n躺好，兩隻腳踩在地上。\n把屁股推上去，停兩秒，再慢慢放下來。\n肩膀到膝蓋要一直線，不要把肚子頂得比膝蓋還高。\n一次十五下。\n\n有腰傷的人先問過醫生或物理治療師。\n\n你今天坐了幾個小時？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球體能",
+ "ig": "跑得快、發得重，力氣從哪裡來？\n\n答案在你坐著的地方。\n屁股是全身最大的肌肉，衝刺、煞車、發球往上蹬，都靠它。\n\n在家就能練：\n躺好，兩隻腳踩在地上。\n把屁股推上去，停兩秒，再慢慢放下來。\n肩膀到膝蓋要一直線，不要把肚子頂得比膝蓋還高。\n一次十五下。\n\n有腰傷的人先問過醫生或物理治療師。\n\n你今天坐了幾個小時？\n\nYour serve starts where you sit 🍑 Lie down, feet flat, push your hips up, hold two seconds, lower slowly. 15 reps. If you have a back injury, ask a doctor or physical therapist first.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球體能",
  "threads": "跑得快、發得重，力氣從屁股來。躺著、腳踩地、推上去停兩秒，十五下。\n你今天坐了幾個小時？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -280,5 +289,10 @@
    "停兩秒、十五下",
    "教練式的練習份量，不是研究數字"
   ]
- ]
+ ],
+ "zh": "9eb6b35a5074388fbb22e9016921088dd2f59c4b",
+ "en": {
+  "title": "Weak butt, weak serve",
+  "ig": "Your serve starts where you sit 🍑 Lie down, feet flat, push your hips up, hold two seconds, lower slowly. 15 reps. If you have a back injury, ask a doctor or physical therapist first."
+ }
 }
