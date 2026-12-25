@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "接很快的發球_飛盤",
- "file": "影片/453_接很快的發球_飛盤.mp4",
- "cover": "首圖/453_接很快的發球_飛盤.jpg",
- "music": "音軌/453_接很快的發球_飛盤_音樂.m4a",
- "sfx": "音軌/453_接很快的發球_飛盤_音效.m4a",
- "key": "切回去",
+ "name": "他發球超快_借他的力擋回去",
+ "file": "影片/453_他發球超快_借他的力擋回去.mp4",
+ "cover": "首圖/453_他發球超快_借他的力擋回去.jpg",
+ "music": "音軌/453_他發球超快_借他的力擋回去_音樂.m4a",
+ "sfx": "音軌/453_他發球超快_借他的力擋回去_音效.m4a",
+ "key": "借他的力",
  "size": [
   1080,
   1920
@@ -62,11 +62,12 @@
    ],
    "need": 3.0,
    "words": 10,
-   "text": "他發球超快？／切回去就好",
+   "text": "他發球超快？／借他的力擋回去",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Super fast serve? Borrow his power"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     297,
     415
-   ]
+   ],
+   "en": "A flying disc needs no muscle."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     303,
     409
-   ]
+   ],
+   "en": "Push it flat, and it flies itself."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     297,
     415
-   ]
+   ],
+   "en": "Fast serves work the same way."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     295,
     417
-   ]
+   ],
+   "en": "No time for a backswing."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     295,
     417
-   ]
+   ],
+   "en": "Open the racket face just a bit."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     295,
     1458
-   ]
+   ],
+   "en": "Just push forward."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     295,
     417
-   ]
+   ],
+   "en": "Use his power."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     295,
     417
-   ]
+   ],
+   "en": "It floats low and lands deep."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     303,
     409
-   ]
+   ],
+   "en": "Open too much, and it sails away."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     303,
     409
-   ]
+   ],
+   "en": "Today: start with slow serves."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     297,
     415
-   ]
+   ],
+   "en": "Get eight in, then go faster."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     252,
     459
-   ]
+   ],
+   "en": "Nice catch."
   }
  ],
  "labels": [
@@ -320,7 +333,7 @@
    41.46
   ]
  ],
- "ig": "丟飛盤不用用力，平平地推出去，它自己會飛🥏\n\n接很快的發球，也一樣。\n時速一百七十公里的發球，零點八秒就到你面前，大拉拍一定來不及。\n\n拍面打開一點點，往前推就好。\n力氣用他的，球會飄得低，又落得很深。\n打開太多，就飄上天了。\n\n今天就練：請朋友先發慢的，十顆切過八顆，再換快一點的。\n\n接完了要記得還給人家喔。\n\n你最怕接到誰的發球？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #接發球",
+ "ig": "丟飛盤不用用力，平平地推出去，它自己會飛🥏\n\n接很快的發球，也一樣。\n時速一百七十公里的發球，零點八秒就到你面前，大拉拍一定來不及。\n\n拍面打開一點點，往前推就好。\n力氣用他的，球會飄得低，又落得很深。\n打開太多，就飄上天了。\n\n今天就練：請朋友先發慢的，十顆切過八顆，再換快一點的。\n\n接完了要記得還給人家喔。\n\n你最怕接到誰的發球？\n\nA fast serve is like a flying disc: don't swing big, open the face a little and push 🥏 He already gave you the power.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #接發球",
  "threads": "接很快的發球，像丟飛盤：不用用力，平平地推出去。\n\n拍面打開一點點，往前推，力氣用他的。打開太多就飄上天。\n\n你最怕接到誰的發球？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -339,5 +352,10 @@
    "十顆過八顆再加快",
    "題目給的練習，一般教練常用的門檻"
   ]
- ]
+ ],
+ "zh": "43d85840e2940a486e4d11918fe18c7acc75e8e3",
+ "en": {
+  "title": "Super fast serve? Borrow his power",
+  "ig": "A fast serve is like a flying disc: don't swing big, open the face a little and push 🥏 He already gave you the power."
+ }
 }

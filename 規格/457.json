@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The hardest shot in tennis. How?"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1372,
     1476
-   ]
+   ],
+   "en": "The hardest dish on our menu."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     1380,
     1467
-   ]
+   ],
+   "en": "A lob over your backhand side."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     1372,
     1476
-   ]
+   ],
+   "en": "Turn around, back to the net."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     1372,
     1476
-   ]
+   ],
+   "en": "Elbow up first."
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     1440,
     1527
-   ]
+   ],
+   "en": "Snap the wrist, flip the racket face."
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     546,
     1476
-   ]
+   ],
+   "en": "Even the chef misses."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     1372,
     1476
-   ]
+   ],
+   "en": "Learn this first: run around it."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     1372,
     1476
-   ]
+   ],
+   "en": "Hit it as a forehand smash."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     1372,
     1476
-   ]
+   ],
+   "en": "Today: run around ten balls."
   },
   {
    "t": [
@@ -214,7 +224,8 @@
    "y": [
     1372,
     1476
-   ]
+   ],
+   "en": "Not served today."
   }
  ],
  "labels": [
@@ -319,7 +330,7 @@
    48.54
   ]
  ],
- "ig": "高吊球從反拍那邊飛過頭頂，怎麼辦？\n很多教練說，這是網球最難的一球：反拍高壓。\n\n① 轉過去，背對網子\n② 手肘先抬高，拍頭垂下來\n③ 手腕一蓋，拍面翻過去\n\n練不起來很正常，它本來就難，職業選手也常常只求打回去。\n\n所以先學這一招：早一點繞過去，讓球在你的正拍那邊，用一般的高壓打。\n\n今天就練：請朋友往你的反拍邊挑高球，繞過去打十顆。記得側身跑過去，不要倒退著跑。\n\n你敢點這道菜嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反拍高壓 #高壓球",
+ "ig": "高吊球從反拍那邊飛過頭頂，怎麼辦？\n很多教練說，這是網球最難的一球：反拍高壓。\n\n① 轉過去，背對網子\n② 手肘先抬高，拍頭垂下來\n③ 手腕一蓋，拍面翻過去\n\n練不起來很正常，它本來就難，職業選手也常常只求打回去。\n\n所以先學這一招：早一點繞過去，讓球在你的正拍那邊，用一般的高壓打。\n\n今天就練：請朋友往你的反拍邊挑高球，繞過去打十顆。記得側身跑過去，不要倒退著跑。\n\n你敢點這道菜嗎？\n\nThe backhand smash: turn, elbow up, snap the wrist 🍆 It's hard for pros too, so learn to run around it and hit a forehand smash first.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反拍高壓 #高壓球",
  "threads": "反拍高壓，很多教練說是網球最難的一球。\n\n背對網子、手肘抬高、手腕一蓋。練不起來沒關係，先學會繞過去用正拍高壓打。側身跑，不要倒退跑。\n\n你成功過幾次？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -342,5 +353,10 @@
    "十球",
    "練習用的次數"
   ]
- ]
+ ],
+ "zh": "836047d4a981c251d771f0e131ca082a16b70ea5",
+ "en": {
+  "title": "The hardest shot in tennis. How?",
+  "ig": "The backhand smash: turn, elbow up, snap the wrist 🍆 It's hard for pros too, so learn to run around it and hit a forehand smash first."
+ }
 }
