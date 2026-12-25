@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why do you lose the first three games?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     226,
     338
-   ]
+   ],
+   "en": "Winter. The old car won't start."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     231,
     339
-   ]
+   ],
+   "en": "Stomp on the gas and it just stalls."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     226,
     344
-   ]
+   ],
+   "en": "Your first three games are the same."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     226,
     344
-   ]
+   ],
+   "en": "You go for the big shots right away."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     226,
     338
-   ]
+   ],
+   "en": "For three games, do just two things."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     226,
     344
-   ]
+   ],
+   "en": "One: hit one more ball in every rally."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     225,
     339
-   ]
+   ],
+   "en": "Two: just get your serve in."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     225,
     343
-   ]
+   ],
+   "en": "Slower is fine."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     226,
     338
-   ]
+   ],
+   "en": "Game four: shift into high gear."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     226,
     338
-   ]
+   ],
+   "en": "Now you're warm. Go for the big ones."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     231,
     333
-   ]
+   ],
+   "en": "Today: run until you break a sweat."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     226,
     338
-   ]
+   ],
+   "en": "Then start the match."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     225,
     344
-   ]
+   ],
+   "en": "This time for sure…"
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     225,
     343
-   ]
+   ],
+   "en": "It started!"
   },
   {
    "t": [
@@ -276,7 +291,8 @@
    "y": [
     221,
     347
-   ]
+   ],
+   "en": "…And it died. One more time."
   }
  ],
  "labels": [
@@ -415,7 +431,7 @@
    57.92
   ]
  ],
- "ig": "冬天發動老爺車，越用力踩，越容易熄火。🚗❄️\n\n你的前三局也是這樣：身體還沒熱，就想打帥的，結果一直送分。\n\n慢熱的人，前三局只做兩件事：\n第一，每球多打一拍。\n第二，發球先求進，慢一點沒關係。\n\n第四局身體熱了，再換高速檔，打你最帥的那一顆。\n\n今天就練：上場前先跑到流汗，再開始比賽。\n還有一招：猜硬幣贏了，可以選「先接發球」，多一局熱身。\n\n……熄了。再一次。\n\n你是第幾局才會醒的人？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球戰術 #網球教學",
+ "ig": "冬天發動老爺車，越用力踩，越容易熄火。🚗❄️\n\n你的前三局也是這樣：身體還沒熱，就想打帥的，結果一直送分。\n\n慢熱的人，前三局只做兩件事：\n第一，每球多打一拍。\n第二，發球先求進，慢一點沒關係。\n\n第四局身體熱了，再換高速檔，打你最帥的那一顆。\n\n今天就練：上場前先跑到流汗，再開始比賽。\n還有一招：猜硬幣贏了，可以選「先接發球」，多一局熱身。\n\n……熄了。再一次。\n\n你是第幾局才會醒的人？\n\nA cold car stalls when you floor it, and so do you. For the first three games, just hit one more ball and get your serve in. Go big once you're warm 🚗❄️\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球戰術 #網球教學",
  "threads": "老爺車越用力踩，越容易熄火。你的前三局也是。🚗❄️\n\n前三局只做兩件事：每球多打一拍，發球先求進。\n身體熱了，再打帥的。\n\n今天練：上場前先跑到流汗。\n\n你是第幾局才會醒的人？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -442,5 +458,10 @@
    "前三局、第四局",
    "練習用的說法，不是統計"
   ]
- ]
+ ],
+ "zh": "f9e065782166f1f5c55bb1160f0128501941077b",
+ "en": {
+  "title": "Why do you lose the first three games?",
+  "ig": "A cold car stalls when you floor it, and so do you. For the first three games, just hit one more ball and get your serve in. Go big once you're warm 🚗❄️"
+ }
 }
