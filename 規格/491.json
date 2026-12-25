@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "At the net in doubles, where do you look?"
   },
   {
    "t": [
@@ -76,7 +77,8 @@
    "y": [
     1378,
     1489
-   ]
+   ],
+   "en": "He drives looking backward."
   },
   {
    "t": [
@@ -90,7 +92,8 @@
    "y": [
     1365,
     1502
-   ]
+   ],
+   "en": "There's something ahead."
   },
   {
    "t": [
@@ -104,7 +107,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "Same thing at the net."
   },
   {
    "t": [
@@ -118,7 +122,8 @@
    "y": [
     1367,
     1500
-   ]
+   ],
+   "en": "You turn to watch your partner hit."
   },
   {
    "t": [
@@ -132,7 +137,8 @@
    "y": [
     1384,
     1483
-   ]
+   ],
+   "en": "Turn back, and it's in your face."
   },
   {
    "t": [
@@ -146,7 +152,8 @@
    "y": [
     1384,
     1483
-   ]
+   ],
+   "en": "From across the net: 0.3 seconds."
   },
   {
    "t": [
@@ -160,7 +167,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Watch the racket across the net."
   },
   {
    "t": [
@@ -174,7 +182,8 @@
    "y": [
     1377,
     1490
-   ]
+   ],
+   "en": "Racket up, moving in? Defend."
   },
   {
    "t": [
@@ -188,7 +197,8 @@
    "y": [
     1377,
     1490
-   ]
+   ],
+   "en": "Racket low, backing up? Move in."
   },
   {
    "t": [
@@ -202,7 +212,8 @@
    "y": [
     1382,
     1485
-   ]
+   ],
+   "en": "Eyes forward, and you'll get it."
   },
   {
    "t": [
@@ -216,7 +227,8 @@
    "y": [
     1367,
     1500
-   ]
+   ],
+   "en": "Your partner doesn't need a babysitter."
   },
   {
    "t": [
@@ -230,7 +242,8 @@
    "y": [
     1388,
     1479
-   ]
+   ],
+   "en": "\"See? I didn't look back once.\""
   },
   {
    "t": [
@@ -244,7 +257,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "\"The road! The road!\""
   }
  ],
  "labels": [
@@ -290,7 +304,7 @@
    49.0
   ]
  ],
- "ig": "雙打站網前，搭檔在後面打，你會回頭看嗎？\n\n這就像開車一直看後座：等你轉回來，球已經在你臉上。\n對面離你大概五公尺，打過來只要 0.3 秒。\n\n不用看搭檔，看對面那支拍子就好：\n舉高、往前走，代表搭檔打短了，你準備守。\n放低、往後退，代表搭檔打得好，你就往前。\n\n搭檔不用你監考。\n\n你的搭檔，是不是一直回頭看你？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球雙打",
+ "ig": "雙打站網前，搭檔在後面打，你會回頭看嗎？\n\n這就像開車一直看後座：等你轉回來，球已經在你臉上。\n對面離你大概五公尺，打過來只要 0.3 秒。\n\n不用看搭檔，看對面那支拍子就好：\n舉高、往前走，代表搭檔打短了，你準備守。\n放低、往後退，代表搭檔打得好，你就往前。\n\n搭檔不用你監考。\n\n你的搭檔，是不是一直回頭看你？\n\nAt the net in doubles, don't turn around to watch your partner. The ball needs only 0.3 seconds to reach you. Watch the opponent's racket instead 🚗\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球雙打",
  "threads": "站網前的人，不要回頭看搭檔打球。\n\n跟開車看後座一樣，轉回來的時候球已經在臉上。\n\n看對面那支拍子就知道：舉高往前，你守；放低往後，你上。\n\n你被打過臉嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -309,5 +323,9 @@
    "開車、前面！前面！",
    "比喻、劇情"
   ]
- ]
+ ],
+ "en": {
+  "title": "At the net in doubles, where do you look?",
+  "ig": "At the net in doubles, don't turn around to watch your partner. The ball needs only 0.3 seconds to reach you. Watch the opponent's racket instead 🚗"
+ }
 }
