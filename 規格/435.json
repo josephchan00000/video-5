@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One fake, and the ball flies to you?"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1370,
     1470
-   ]
+   ],
+   "en": "Net play is like saving a penalty kick."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     1379,
     1466
-   ]
+   ],
+   "en": "Run for it and your side is wide open."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     346,
     1473
-   ]
+   ],
+   "en": "Take one step to the middle."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Then step right back."
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     1375,
     1470
-   ]
+   ],
+   "en": "They see you move and go down the line."
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Fake just as they're about to hit."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     1370,
     1475
-   ]
+   ],
+   "en": "Don't chase it. The ball comes to you."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     1370,
     1475
-   ]
+   ],
+   "en": "Soon you don't even have to fake."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     1366,
     1473
-   ]
+   ],
+   "en": "\"I didn't even move.\""
   }
  ],
  "labels": [
@@ -331,7 +341,7 @@
    49.42
   ]
  ],
- "ig": "雙打站網前，晃一下，球就自己飛過來？\n\n跟守十二碼一樣：對手在看你動不動。\n\n真的跑過去搶，你旁邊就空了。\n換個做法：往中間踏一步，馬上退回來。\n他看到你動，就會改打你旁邊的直線，剛好打到你手上。\n\n什麼時候晃？他要打的時候才晃。太早，他還有時間再改一次。\n\n你在網前是真的搶，還是假裝搶？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙打",
+ "ig": "雙打站網前，晃一下，球就自己飛過來？\n\n跟守十二碼一樣：對手在看你動不動。\n\n真的跑過去搶，你旁邊就空了。\n換個做法：往中間踏一步，馬上退回來。\n他看到你動，就會改打你旁邊的直線，剛好打到你手上。\n\n什麼時候晃？他要打的時候才晃。太早，他還有時間再改一次。\n\n你在網前是真的搶，還是假裝搶？\n\nIn doubles, chasing every ball leaves your side open. Take one step to the middle, step right back, and they'll hit it straight to you 🧤 Do it just as they're about to hit.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙打",
  "threads": "雙打網前：往中間踏一步、馬上退回來，他就會改打直線，剛好打給你。\n你是真的搶，還是假裝搶？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -342,5 +352,10 @@
    "要在對手準備打的時候才動",
    "同上；太早動，對手看得到也來得及改"
   ]
- ]
+ ],
+ "zh": "5c292250a0bb3658702412941bc00b6887b188b1",
+ "en": {
+  "title": "One fake, and the ball flies to you?",
+  "ig": "In doubles, chasing every ball leaves your side open. Take one step to the middle, step right back, and they'll hit it straight to you 🧤 Do it just as they're about to hit."
+ }
 }
