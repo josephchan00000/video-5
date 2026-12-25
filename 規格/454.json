@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "3 forehand grips. Which flavor are you?"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1375,
     1470
-   ]
+   ],
+   "en": "Forehand grips come in three flavors."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     1366,
     1479
-   ]
+   ],
+   "en": "You can taste first."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     1366,
     1480
-   ]
+   ],
+   "en": "Look at your index finger's base knuckle:"
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     1366,
     1481
-   ]
+   ],
+   "en": "which side of the handle is it on?"
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     269,
     1481
-   ]
+   ],
+   "en": "Vanilla, Eastern:"
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     1366,
     1481
-   ]
+   ],
+   "en": "like shaking hands with the racket."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     269,
     1479
-   ]
+   ],
+   "en": "Strawberry, semi-Western:"
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     1366,
     1481
-   ]
+   ],
+   "en": "turn your hand one notch under."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     269,
     1481
-   ]
+   ],
+   "en": "Matcha, Western:"
   },
   {
    "t": [
@@ -214,7 +224,8 @@
    "y": [
     1370,
     1475
-   ]
+   ],
+   "en": "one more notch, palm facing up."
   },
   {
    "t": [
@@ -228,7 +239,8 @@
    "y": [
     254,
     1475
-   ]
+   ],
+   "en": "Balls below the waist: Eastern."
   },
   {
    "t": [
@@ -242,7 +254,8 @@
    "y": [
     254,
     1478
-   ]
+   ],
+   "en": "Waist to chest: semi-Western."
   },
   {
    "t": [
@@ -256,7 +269,8 @@
    "y": [
     254,
     1475
-   ]
+   ],
+   "en": "Shoulder-high balls: Western."
   },
   {
    "t": [
@@ -270,7 +284,8 @@
    "y": [
     1370,
     1475
-   ]
+   ],
+   "en": "The further under, the more spin,"
   },
   {
    "t": [
@@ -284,7 +299,8 @@
    "y": [
     1366,
     1479
-   ]
+   ],
+   "en": "and the more low balls hurt."
   },
   {
    "t": [
@@ -298,7 +314,8 @@
    "y": [
     1375,
     1471
-   ]
+   ],
+   "en": "Today: ten balls with each."
   },
   {
    "t": [
@@ -312,7 +329,8 @@
    "y": [
     1370,
     1476
-   ]
+   ],
+   "en": "Order the one that feels best."
   },
   {
    "t": [
@@ -326,7 +344,8 @@
    "y": [
     1366,
     1481
-   ]
+   ],
+   "en": "\"Which scoop would you like?\""
   },
   {
    "t": [
@@ -340,7 +359,8 @@
    "y": [
     1366,
     1481
-   ]
+   ],
+   "en": "\"…All three.\""
   }
  ],
  "labels": [
@@ -400,7 +420,7 @@
    59.0
   ]
  ],
- "ig": "正拍怎麼握？先試吃三種口味🍦\n\n看食指根部的關節，貼在拍柄的哪一面（右手持拍）：\n\n🟡 香草＝東方式：貼在側面，像跟拍子握手\n🩷 草莓＝半西方：手再往下轉一格\n🟢 抹茶＝西方式：再轉一格，手心朝天\n\n腰下面的球，東方式最好打。\n腰到胸口，半西方。\n肩膀高的球，西方式。\n越往下轉，球越會轉，也越怕低球。\n\n沒有哪一種最好。今天三種各打十顆，哪種最順就點哪種。\n\n你現在是哪一種口味？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #正拍",
+ "ig": "正拍怎麼握？先試吃三種口味🍦\n\n看食指根部的關節，貼在拍柄的哪一面（右手持拍）：\n\n🟡 香草＝東方式：貼在側面，像跟拍子握手\n🩷 草莓＝半西方：手再往下轉一格\n🟢 抹茶＝西方式：再轉一格，手心朝天\n\n腰下面的球，東方式最好打。\n腰到胸口，半西方。\n肩膀高的球，西方式。\n越往下轉，球越會轉，也越怕低球。\n\n沒有哪一種最好。今天三種各打十顆，哪種最順就點哪種。\n\n你現在是哪一種口味？\n\nVanilla is Eastern, strawberry is semi-Western, matcha is Western 🍦 No grip is the best one. Hit ten balls with each and order what feels right.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #正拍",
  "threads": "正拍三種握法，先試吃再決定🍦\n\n香草＝東方式，像跟拍子握手\n草莓＝半西方，再往下轉一格\n抹茶＝西方式，再轉一格，手心朝天\n\n越往下轉，球越會轉，也越怕低球。\n今天三種各打十顆，哪種最順就點哪種。\n\n你現在是哪一種口味？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -423,5 +443,10 @@
    "「撿起地上的拍子就是西方式」這句沒有用",
    "tennis.com 說平放桌上拿起來是東方式，兩種說法打架"
   ]
- ]
+ ],
+ "zh": "e78bcd8eb0b3b0f19424c5619a05a963b15c9d14",
+ "en": {
+  "title": "3 forehand grips. Which flavor are you?",
+  "ig": "Vanilla is Eastern, strawberry is semi-Western, matcha is Western 🍦 No grip is the best one. Hit ten balls with each and order what feels right."
+ }
 }
