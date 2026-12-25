@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Swing harder, serve slower. Why?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1407,
     1485
-   ]
+   ],
+   "en": "Before a big wave hits, the water pulls back."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "He swings hard from start to finish."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "Stiff arm, soft ball."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Start slow…"
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "and save the speed for the end."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1407,
     1485
-   ]
+   ],
+   "en": "From the drop to contact: 0.1 seconds,"
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "and the racket head hits 160 km/h."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1409,
     1482
-   ]
+   ],
+   "en": "Today: no ball. Swing and count."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Slow isn't lazy."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "You're storing up the wave."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Here comes another one."
   }
  ],
  "labels": [
@@ -303,7 +315,7 @@
    46.21
   ]
  ],
- "ig": "發球越用力，為什麼越慢？\n\n大浪打上來以前，水都是先退的🌊\n\n從頭用力到尾，手臂是硬的，球反而軟。\n前面慢慢來，把力氣存在腿和身體，最後那一下才快。\n\n研究量過：快的發球，拍頭從最低點到碰球大約 0.11 秒，\n就衝到每秒 45 公尺，差不多時速 160 公里。\n速度都在最後那一下。\n\n今天就練：不拿球，邊揮邊數，慢、慢、快。做二十次。\n聽揮拍的聲音，「咻」要在最前面那邊才對。\n\n你發球的時候，有在數拍子嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
+ "ig": "發球越用力，為什麼越慢？\n\n大浪打上來以前，水都是先退的🌊\n\n從頭用力到尾，手臂是硬的，球反而軟。\n前面慢慢來，把力氣存在腿和身體，最後那一下才快。\n\n研究量過：快的發球，拍頭從最低點到碰球大約 0.11 秒，\n就衝到每秒 45 公尺，差不多時速 160 公里。\n速度都在最後那一下。\n\n今天就練：不拿球，邊揮邊數，慢、慢、快。做二十次。\n聽揮拍的聲音，「咻」要在最前面那邊才對。\n\n你發球的時候，有在數拍子嗎？\n\nWhy does swinging harder make your serve slower? Stay loose and slow at first, then let it all go at the very end 🌊 Try it without a ball: slow, slow, fast. 20 times.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
  "threads": "發球越用力，為什麼越慢？\n\n因為從頭用力到尾，手臂是硬的。\n前面慢慢來，最後 0.1 秒才快，拍頭就是在那裡衝到時速 160。\n\n大浪來之前，水都是先退的🌊\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -318,5 +330,9 @@
    "海嘯那種大浪",
    "劇情，只是畫面"
   ]
- ]
+ ],
+ "en": {
+  "title": "Swing harder, serve slower. Why?",
+  "ig": "Why does swinging harder make your serve slower? Stay loose and slow at first, then let it all go at the very end 🌊 Try it without a ball: slow, slow, fast. 20 times."
+ }
 }
