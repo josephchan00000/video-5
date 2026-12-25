@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "雙打一前一後_中間那條縫",
- "file": "影片/489_雙打一前一後_中間那條縫.mp4",
- "cover": "首圖/489_雙打一前一後_中間那條縫.jpg",
- "music": "音軌/489_雙打一前一後_中間那條縫_音樂.m4a",
- "sfx": "音軌/489_雙打一前一後_中間那條縫_音效.m4a",
- "key": "誰顧",
+ "name": "雙打一前一後_中間破一個大洞",
+ "file": "影片/489_雙打一前一後_中間破一個大洞.mp4",
+ "cover": "首圖/489_雙打一前一後_中間破一個大洞.jpg",
+ "music": "音軌/489_雙打一前一後_中間破一個大洞_音樂.m4a",
+ "sfx": "音軌/489_雙打一前一後_中間破一個大洞_音效.m4a",
+ "key": "一個大洞",
  "size": [
   1080,
   1920
@@ -62,11 +62,12 @@
    ],
    "need": 3.0,
    "words": 10,
-   "text": "雙打一前一後／中間誰顧？",
+   "text": "雙打一前一後／中間破一個大洞",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One up, one back. Look at that gap."
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "One upstairs, one downstairs."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "Doubles teams often stand like this, too."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1327,
     1428
-   ]
+   ],
+   "en": "One up, one back. Looks covered."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1327,
     1428
-   ]
+   ],
+   "en": "But nobody covers this diagonal."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "\"Yours!\""
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "\"What did you say?\""
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "Move up together, and the gap is gone."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Try this today"
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1332,
     1423
-   ]
+   ],
+   "en": "Tie a rope between you and move as one."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1315,
     1441
-   ]
+   ],
+   "en": "\"I said, the ball!\""
   }
  ],
  "labels": [
@@ -395,7 +406,7 @@
    50.21
   ]
  ],
- "ig": "雙打一個在網前、一個在底線，中間誰顧？🏠\n\n就像樓中樓：樓上一個、樓下一個，中間那段樓梯沒有人看。\n\n👉 你們這樣站：中間會有一條很大的斜斜的縫\n👉 對面這樣站：打那條縫，最容易得分\n👉 怎麼補：找到機會就一起上，兩個人並排\n\n今天就練：想像腰上綁一條繩子。他往前你就往前，他往左你就往左，繩子不能拉斷。\n\n傳給你的搭檔，他一定覺得是在說你。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙打",
+ "ig": "雙打一個在網前、一個在底線，中間誰顧？🏠\n\n就像樓中樓：樓上一個、樓下一個，中間那段樓梯沒有人看。\n\n👉 你們這樣站：中間會有一條很大的斜斜的縫\n👉 對面這樣站：打那條縫，最容易得分\n👉 怎麼補：找到機會就一起上，兩個人並排\n\n今天就練：想像腰上綁一條繩子。他往前你就往前，他往左你就往左，繩子不能拉斷。\n\n傳給你的搭檔，他一定覺得是在說你。\n\nOne at the net, one at the baseline. Who covers the middle? 🏠 It's like a two-story apartment where nobody watches the stairs. When you get the chance, move up together, side by side. Today, imagine a rope between your waists and don't let it snap. Which one of you forgets to move?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙打",
  "threads": "雙打一前一後，中間那條斜線沒有人顧。\n\n對面這樣站，就打那裡。\n你們這樣站，就找機會一起上。\n\n想像兩個人腰上綁一條繩子，一起前、一起後、一起左右。\n\n「你的！」「你說什麼？」\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -410,5 +421,10 @@
    "畫面上的球場縮小了",
    "示意；一前一後在很多人剛開始打時還是最常用，不是錯，只是要知道縫在哪、找機會一起上"
   ]
- ]
+ ],
+ "zh": "7ce94605b2a4af006d95b2959e420db1093665aa",
+ "en": {
+  "title": "One up, one back. Look at that gap.",
+  "ig": "One at the net, one at the baseline. Who covers the middle? 🏠 It's like a two-story apartment where nobody watches the stairs. When you get the chance, move up together, side by side. Today, imagine a rope between your waists and don't let it snap. Which one of you forgets to move?"
+ }
 }
