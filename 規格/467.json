@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Slow first step? Maybe it's your calves."
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "You have to get up high enough to reach."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     571,
     1482
-   ]
+   ],
+   "en": "Your calves are your springs."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "A quick first step comes from here, too."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Balls of your feet on the edge of a step."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1351,
     1479
-   ]
+   ],
+   "en": "Heels down, then all the way up."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1389,
     1471
-   ]
+   ],
+   "en": "Today: 20 slow calf raises."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Hold on to something. If it hurts, stop."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1381,
     1481
-   ]
+   ],
+   "en": "\"…Mom, I'm training.\""
   }
  ],
  "labels": [
@@ -305,7 +314,7 @@
    40.75
   ]
  ],
- "ig": "第一步總是慢半拍？看看小腿。\n\n跑出去那一下，最後是小腿和腳踝把地推開。\n有研究量過：小腿越有力、撐得越久的球員，10 公尺衝刺也越快。\n\n今天就練，只要一階樓梯：\n一、前腳掌踩在階梯邊，腳跟懸空。\n二、腳跟慢慢放低。\n三、再踮到最高，停一下。\n二十下，手扶著欄杆，兩腳一起。\n\n會痛就停，跟腱受過傷的先問物理治療師。\n\n你能連續踮幾下？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球體能 #踮腳",
+ "ig": "第一步總是慢半拍？看看小腿。\n\n跑出去那一下，最後是小腿和腳踝把地推開。\n有研究量過：小腿越有力、撐得越久的球員，10 公尺衝刺也越快。\n\n今天就練，只要一階樓梯：\n一、前腳掌踩在階梯邊，腳跟懸空。\n二、腳跟慢慢放低。\n三、再踮到最高，停一下。\n二十下，手扶著欄杆，兩腳一起。\n\n會痛就停，跟腱受過傷的先問物理治療師。\n\n你能連續踮幾下？\n\nAlways half a beat late? Check your calves 🦖 Players with stronger calves also sprint faster. All you need is one step: heels down slowly, then all the way up, 20 times with a hand on the rail. If it hurts, stop, and if you've ever hurt your Achilles, ask a physio first. How many can you do?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球體能 #踮腳",
  "threads": "第一步總是慢半拍，可能是小腿。\n\n樓梯邊，腳跟放低，再踮到最高。\n慢慢來，二十下，手扶著。\n\n研究裡，小腿越有力的球員，10 公尺衝刺越快。\n\n你連續踮得了幾下？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -324,5 +333,10 @@
    "二十下、兩腳一起",
    "入門練習量，不是研究結果；研究對象是橄欖球員，不是網球員"
   ]
- ]
+ ],
+ "zh": "58963b8e24dab8344e16b6560728339a2aa5532c",
+ "en": {
+  "title": "Slow first step? Maybe it's your calves.",
+  "ig": "Always half a beat late? Check your calves 🦖 Players with stronger calves also sprint faster. All you need is one step: heels down slowly, then all the way up, 20 times with a hand on the rail. If it hurts, stop, and if you've ever hurt your Achilles, ask a physio first. How many can you do?"
+ }
 }

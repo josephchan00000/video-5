@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One point from winning. Why so tight?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "水，什麼時候會開？",
-   "y": null
+   "y": null,
+   "en": "When will the water boil?"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.5,
    "words": 8,
    "text": "一直看，就一直不開。",
-   "y": null
+   "y": null,
+   "en": "Keep watching, and it never does."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.5,
    "words": 8,
    "text": "心裡一直算：再一分。",
-   "y": null
+   "y": null,
+   "en": "You keep counting: one more point."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 2.0,
    "words": 6,
    "text": "手就不敢揮了。",
-   "y": null
+   "y": null,
+   "en": "And your arm is afraid to swing."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 1.8,
    "words": 4,
    "text": "越看，越慢。",
-   "y": null
+   "y": null,
+   "en": "Staring slows it down."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 1.8,
    "words": 4,
    "text": "別看比分。",
-   "y": null
+   "y": null,
+   "en": "Don't look at the score."
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 2.25,
    "words": 7,
    "text": "看下一球，打哪裡。",
-   "y": null
+   "y": null,
+   "en": "Look at where the next ball goes."
   },
   {
    "t": [
@@ -158,7 +166,8 @@
    "need": 2.5,
    "words": 8,
    "text": "只想這件事，放手揮。",
-   "y": null
+   "y": null,
+   "en": "Think only about that, and swing free."
   },
   {
    "t": [
@@ -169,7 +178,8 @@
    "need": 3.0,
    "words": 10,
    "text": "今天就練：先說目標再打。",
-   "y": null
+   "y": null,
+   "en": "Today: say your target, then hit."
   },
   {
    "t": [
@@ -180,7 +190,8 @@
    "need": 2.25,
    "words": 7,
    "text": "不看它，它就開了。",
-   "y": null
+   "y": null,
+   "en": "Stop watching, and it boils."
   },
   {
    "t": [
@@ -191,7 +202,8 @@
    "need": 1.8,
    "words": 1,
    "text": "嗶——！",
-   "y": null
+   "y": null,
+   "en": "Wheeee!"
   }
  ],
  "labels": [
@@ -248,7 +260,7 @@
    51.92
   ]
  ],
- "ig": "只差一分就贏，手反而不敢揮了☕️\n\n跟等水開一樣，一直看，就一直不開。\n\n心裡在算「再一分、再一分」的時候，注意力就不在球上了，手會變緊，揮拍變小，球就掛網。\n\n把腦袋裡那句話換掉：\n✕ 再一分就贏了\n○ 下一球，我要打哪裡\n\n今天就練：每一分開始前，先小聲說出目標再打。\n「左邊角落」、「對他反拍」都可以。\n\n比分讓別人去記，你只要想下一球。\n\n你最扯的一次，是領先多少然後被追回來？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球心理",
+ "ig": "只差一分就贏，手反而不敢揮了☕️\n\n跟等水開一樣，一直看，就一直不開。\n\n心裡在算「再一分、再一分」的時候，注意力就不在球上了，手會變緊，揮拍變小，球就掛網。\n\n把腦袋裡那句話換掉：\n✕ 再一分就贏了\n○ 下一球，我要打哪裡\n\n今天就練：每一分開始前，先小聲說出目標再打。\n「左邊角落」、「對他反拍」都可以。\n\n比分讓別人去記，你只要想下一球。\n\n你最扯的一次，是領先多少然後被追回來？\n\nOne point from winning, and suddenly your arm is tight ☕ It's like waiting for water to boil: the more you watch, the longer it takes. Swap \"one more point\" for \"where does the next ball go?\" Say your target out loud before every point. What's the biggest lead you ever lost?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球心理",
  "threads": "只差一分就贏，手反而不敢揮。\n\n因為心裡一直在算比分，注意力不在球上了。\n跟等水開一樣，一直看就一直不開。\n\n換一句話想：下一球，我要打哪裡？\n今天就練：先說目標再打。\n\n你最扯的一次，是領先多少被追回來？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -267,5 +279,10 @@
    "一直看水就不會開",
    "俗語、劇情，不是科學"
   ]
- ]
+ ],
+ "zh": "58963b8e24dab8344e16b6560728339a2aa5532c",
+ "en": {
+  "title": "One point from winning. Why so tight?",
+  "ig": "One point from winning, and suddenly your arm is tight ☕ It's like waiting for water to boil: the more you watch, the longer it takes. Swap \"one more point\" for \"where does the next ball go?\" Say your target out loud before every point. What's the biggest lead you ever lost?"
+ }
 }
