@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "高壓球揮空你站太前面了",
- "file": "影片/402_高壓球揮空你站太前面了.mp4",
- "cover": "首圖/402_高壓球揮空你站太前面了.jpg",
- "music": "音軌/402_高壓球揮空你站太前面了_音樂.m4a",
- "sfx": "音軌/402_高壓球揮空你站太前面了_音效.m4a",
- "key": "一滴都沒",
+ "name": "高壓球一直揮空_你站太前面了",
+ "file": "影片/402_高壓球一直揮空_你站太前面了.mp4",
+ "cover": "首圖/402_高壓球一直揮空_你站太前面了.jpg",
+ "music": "音軌/402_高壓球一直揮空_你站太前面了_音樂.m4a",
+ "sfx": "音軌/402_高壓球一直揮空_你站太前面了_音效.m4a",
+ "key": "站太前面",
  "size": [
   1080,
   1920
@@ -66,11 +66,12 @@
    ],
    "need": 3.5,
    "words": 12,
-   "text": "他接了一整晚／一滴都沒接到？",
+   "text": "高壓球一直揮空？／你站太前面了",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Whiffing overheads? You're too far in."
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1400,
     1500
-   ]
+   ],
+   "en": "The roof leaks, so he grabs a bowl."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1400,
     1500
-   ]
+   ],
+   "en": "Right underneath, he misses every drop."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1398,
     1502
-   ]
+   ],
+   "en": "The water flies forward."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1398,
     1502
-   ]
+   ],
+   "en": "Three steps back. Got it."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1405,
     1495
-   ]
+   ],
+   "en": "You whiff overheads the same way."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1398,
     1502
-   ]
+   ],
+   "en": "You're standing right under the ball."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     24,
     1500
-   ]
+   ],
+   "en": "At the top, it isn't done yet."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1400,
     1500
-   ]
+   ],
+   "en": "It still travels five more meters."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     558,
     1502
-   ]
+   ],
+   "en": "See a lob? Turn sideways first."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1398,
     1502
-   ]
+   ],
+   "en": "Back up, plus one extra step."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1405,
     1495
-   ]
+   ],
+   "en": "Behind your head, you can't hit it."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1398,
     1502
-   ]
+   ],
+   "en": "Keep it in front and you've got power."
   },
   {
    "t": [
@@ -252,7 +265,8 @@
    "y": [
     1398,
     1502
-   ]
+   ],
+   "en": "Try it today with no racket."
   },
   {
    "t": [
@@ -266,7 +280,8 @@
    "y": [
     1400,
     1500
-   ]
+   ],
+   "en": "Catch it in front with your left hand."
   },
   {
    "t": [
@@ -280,7 +295,8 @@
    "y": [
     1398,
     1502
-   ]
+   ],
+   "en": "Drip."
   },
   {
    "t": [
@@ -294,7 +310,8 @@
    "y": [
     1398,
     1502
-   ]
+   ],
+   "en": "One more step back."
   },
   {
    "t": [
@@ -308,7 +325,8 @@
    "y": [
     1398,
     1502
-   ]
+   ],
+   "en": "…Drip."
   }
  ],
  "labels": [
@@ -357,7 +375,7 @@
    47.08
   ]
  ],
- "ig": "高壓球一直揮空？你站太前面了💧\n\n漏水不是直直掉，是往前飛著掉。\n高球也一樣：到了最高點，還會再往後飛大約 5 公尺。\n\n你站在最高點的正下方，球剛好從你頭上過去。\n\n看到高球：\n先側身，再往後退，多退一步。\n退太多沒關係，往前補一步就好；退太少，就只能目送它。\n\n今天就練：不拿拍，請朋友丟高球，用左手在額頭前面接住。\n接得到，位置就對了。（左撇子換右手）\n\n你最近一次揮空是什麼時候？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #高壓球",
+ "ig": "高壓球一直揮空？你站太前面了💧\n\n漏水不是直直掉，是往前飛著掉。\n高球也一樣：到了最高點，還會再往後飛大約 5 公尺。\n\n你站在最高點的正下方，球剛好從你頭上過去。\n\n看到高球：\n先側身，再往後退，多退一步。\n退太多沒關係，往前補一步就好；退太少，就只能目送它。\n\n今天就練：不拿拍，請朋友丟高球，用左手在額頭前面接住。\n接得到，位置就對了。（左撇子換右手）\n\n你最近一次揮空是什麼時候？\n\nWhiffing overheads? You're standing too far in 💧 After its highest point, a lob still travels about 5 meters. Turn sideways, back up, and take one extra step. Coming forward is easy. Going back late isn't.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #高壓球",
  "threads": "高壓球揮空，不是手的問題，是你站太前面💧\n\n球到最高點還沒完，會再往後飛大約 5 公尺。\n先側身，多退一步，讓球留在你前面。\n\n練法：不拿拍，用左手接高球。接得到，位置就對。\n\n你也會站在正下方嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -380,5 +398,10 @@
    "水管漏水往前飛",
    "畫面裡的水滴照拋物線算"
   ]
- ]
+ ],
+ "zh": "7e7943662d78c3d98807b4947063f0f6398c5b28",
+ "en": {
+  "title": "Whiffing overheads? You're too far in.",
+  "ig": "Whiffing overheads? You're standing too far in 💧 After its highest point, a lob still travels about 5 meters. Turn sideways, back up, and take one extra step. Coming forward is easy. Going back late isn't."
+ }
 }

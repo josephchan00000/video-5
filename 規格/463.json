@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "手伸到最長_就差十公分",
- "file": "影片/463_手伸到最長_就差十公分.mp4",
- "cover": "首圖/463_手伸到最長_就差十公分.jpg",
- "music": "音軌/463_手伸到最長_就差十公分_音樂.m4a",
- "sfx": "音軌/463_手伸到最長_就差十公分_音效.m4a",
- "key": "差十公分",
+ "name": "每次都差一點點_多跨這步就到了",
+ "file": "影片/463_每次都差一點點_多跨這步就到了.mp4",
+ "cover": "首圖/463_每次都差一點點_多跨這步就到了.jpg",
+ "music": "音軌/463_每次都差一點點_多跨這步就到了_音樂.m4a",
+ "sfx": "音軌/463_每次都差一點點_多跨這步就到了_音效.m4a",
+ "key": "多跨這步",
  "size": [
   1080,
   1920
@@ -66,11 +66,12 @@
    ],
    "need": 2.5,
    "words": 8,
-   "text": "這顆球／就差十公分",
+   "text": "每次都差一點點？／多跨這步就到了",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Always just short? One more big step."
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "The leaf at the very top."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Ten centimeters short."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "She's ten short too."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Bent arm, and no big step."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "One: take a big step."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1407,
     1501
-   ]
+   ],
+   "en": "Lunge with the outside foot."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Two: your body goes with it."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Three: straighten your arm."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1407,
     1501
-   ]
+   ],
+   "en": "Same player, same racket."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Look how much more reach."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1411,
     1497
-   ]
+   ],
+   "en": "Just touch it and float it back."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1407,
     1501
-   ]
+   ],
+   "en": "Try this today: touch the cone."
   },
   {
    "t": [
@@ -252,7 +265,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Ten on each side."
   },
   {
    "t": [
@@ -266,7 +280,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "She wants to try too."
   },
   {
    "t": [
@@ -280,7 +295,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "She'll be back tomorrow."
   }
  ],
  "labels": [
@@ -392,7 +408,7 @@
    49.75
   ]
  ],
- "ig": "這顆球，就差十公分。長頸鹿會怎麼做？\n\n一、跨一大步：外側那隻腳先跨出去。\n二、身體跟過去，不要站直直的。\n三、手臂伸直，拍頭再往外送。\n\n同一個人、同一支拍，片中三個加起來多了 92 公分，其中一半以上是那一步。\n\n碰得到就好，不用出力，慢慢送回去，再趕快跑回來。\n\n今天練這個：旁邊放一個角錐，用拍頭去碰它，每邊十下。大腿會有感覺，先熱身再做。\n\n你最常差一點點的，是正拍邊還是反拍邊？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #腳步 #網球教學",
+ "ig": "這顆球，就差十公分。長頸鹿會怎麼做？\n\n一、跨一大步：外側那隻腳先跨出去。\n二、身體跟過去，不要站直直的。\n三、手臂伸直，拍頭再往外送。\n\n同一個人、同一支拍，片中三個加起來多了 92 公分，其中一半以上是那一步。\n\n碰得到就好，不用出力，慢慢送回去，再趕快跑回來。\n\n今天練這個：旁邊放一個角錐，用拍頭去碰它，每邊十下。大腿會有感覺，先熱身再做。\n\n你最常差一點點的，是正拍邊還是反拍邊？\n\nTen centimeters short? Ask a giraffe 🦒 Lunge with the outside foot, let your body follow, straighten your arm. That adds 92 cm in this video, and more than half of it is the step. Touch it, float it back, recover.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #腳步 #網球教學",
  "threads": "這顆球，就差十公分。\n\n跨一大步、身體跟過去、手臂伸直。\n\n長頸鹿還有舌頭，我們沒有，所以那一步要跨大一點。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -411,5 +427,10 @@
    "被拉很開的時候，先把球送回去、爭取時間",
    "ShadowSwing, How to Hit a Slice（Defensive slice）；Tennis.com, Starting the Point on Defense"
   ]
- ]
+ ],
+ "zh": "7e7943662d78c3d98807b4947063f0f6398c5b28",
+ "en": {
+  "title": "Always just short? One more big step.",
+  "ig": "Ten centimeters short? Ask a giraffe 🦒 Lunge with the outside foot, let your body follow, straighten your arm. That adds 92 cm in this video, and more than half of it is the step. Touch it, float it back, recover."
+ }
 }
