@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "網球教室_左腳先踩進場內",
- "file": "影片/448_網球教室_左腳先踩進場內.mp4",
- "cover": "首圖/448_網球教室_左腳先踩進場內.jpg",
- "music": "音軌/448_網球教室_左腳先踩進場內_音樂.m4a",
- "sfx": "音軌/448_網球教室_左腳先踩進場內_音效.m4a",
- "key": "落在哪裡",
+ "name": "發完球往後倒_左腳先踩進去",
+ "file": "影片/448_發完球往後倒_左腳先踩進去.mp4",
+ "cover": "首圖/448_發完球往後倒_左腳先踩進去.jpg",
+ "music": "音軌/448_發完球往後倒_左腳先踩進去_音樂.m4a",
+ "sfx": "音軌/448_發完球往後倒_左腳先踩進去_音效.m4a",
+ "key": "左腳先踩進去",
  "size": [
   1080,
   1920
@@ -66,11 +66,12 @@
    ],
    "need": 3.25,
    "words": 11,
-   "text": "發完球，左腳／應該落在哪裡？",
+   "text": "發完球往後倒？／左腳先踩進去",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Falling back after serving? Step in!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.5,
    "words": 8,
    "text": "發球，就跟跳遠一樣。",
-   "y": null
+   "y": null,
+   "en": "A serve is like a long jump."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.0,
    "words": 6,
    "text": "看你落在哪裡。",
-   "y": null
+   "y": null,
+   "en": "It's all about where you land."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.25,
    "words": 7,
    "text": "力氣，全留在後面。",
-   "y": null
+   "y": null,
+   "en": "All your power stayed behind you."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 2.5,
    "words": 8,
    "text": "因為球，拋在頭上面。",
-   "y": null
+   "y": null,
+   "en": "Because you tossed it over your head."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 3.0,
    "words": 10,
    "text": "要拋到前腳前面，半公尺。",
-   "y": null
+   "y": null,
+   "en": "Toss it half a meter past your front foot."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 2.25,
    "words": 7,
    "text": "人就會跟著往前。",
-   "y": null
+   "y": null,
+   "en": "And your body follows it forward."
   },
   {
    "t": [
@@ -150,7 +157,8 @@
    "y": [
     1140,
     1256
-   ]
+   ],
+   "en": "Left foot lands first, inside the court."
   },
   {
    "t": [
@@ -161,7 +169,8 @@
    "need": 2.5,
    "words": 8,
    "text": "打到以前，不能踩線。",
-   "y": null
+   "y": null,
+   "en": "Before you hit it, stay off the line."
   },
   {
    "t": [
@@ -172,7 +181,8 @@
    "need": 2.25,
    "words": 7,
    "text": "打到以後，就可以。",
-   "y": null
+   "y": null,
+   "en": "After you hit it, it's fine."
   },
   {
    "t": [
@@ -183,7 +193,8 @@
    "need": 3.5,
    "words": 12,
    "text": "今天就練：線裡面半步，放毛巾。",
-   "y": null
+   "y": null,
+   "en": "Today: a towel half a step inside the line."
   },
   {
    "t": [
@@ -194,7 +205,8 @@
    "need": 3.0,
    "words": 10,
    "text": "先拋十顆，都要掉在上面。",
-   "y": null
+   "y": null,
+   "en": "Toss ten. They all have to land on it."
   },
   {
    "t": [
@@ -205,7 +217,8 @@
    "need": 1.8,
    "words": 5,
    "text": "有效成績……／大會廣播",
-   "y": null
+   "y": null,
+   "en": "\"Valid jump…\""
   },
   {
    "t": [
@@ -219,7 +232,8 @@
    "y": [
     413,
     502
-   ]
+   ],
+   "en": "\"Half a meter!\""
   }
  ],
  "labels": [
@@ -419,7 +433,7 @@
    51.04
   ]
  ],
- "ig": "發完球，看一下你的左腳在哪裡👣\n\n站在原地，或是往後倒，力氣都留在後面了。\n\n順序是這樣：\n1. 球不要拋在頭頂上，拋到前腳前面大約半公尺\n2. 打到球，人就會自己跟著往前\n3. 左腳先落地，落在底線裡面，右腳往後踢\n（左手拿拍的人，全部反過來）\n\n小提醒：球拍碰到球以前，腳不能踩到底線。打完以後，隨便你踩。\n\n今天就練：底線裡面半步放一條毛巾，先拋十顆，都要掉在毛巾上。\n\n你發完球是往前走，還是往後退？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球教學 #網球教學",
+ "ig": "發完球，看一下你的左腳在哪裡👣\n\n站在原地，或是往後倒，力氣都留在後面了。\n\n順序是這樣：\n1. 球不要拋在頭頂上，拋到前腳前面大約半公尺\n2. 打到球，人就會自己跟著往前\n3. 左腳先落地，落在底線裡面，右腳往後踢\n（左手拿拍的人，全部反過來）\n\n小提醒：球拍碰到球以前，腳不能踩到底線。打完以後，隨便你踩。\n\n今天就練：底線裡面半步放一條毛巾，先拋十顆，都要掉在毛巾上。\n\n你發完球是往前走，還是往後退？\n\nAfter your serve, check your left foot 👣 If you stay put or fall back, your power stays behind. Toss it half a meter in front of your front foot, and your body follows. Left foot lands first, inside the court. (Lefties, swap feet.) Don't touch the line before you hit it. Do you finish forward or backward?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球教學 #網球教學",
  "threads": "發球跟跳遠一樣，看你落在哪裡。\n\n第一跳：球拋在頭頂上，人往後倒，0 公分。\n第二跳：球拋到前腳前面半公尺，左腳落在場內。\n\n有效成績：半公尺。全場起立鼓掌。\n\n（裁判是一塊滑板，自己開過去量。）\n\n你發完球，左腳都落在哪裡？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -442,5 +456,10 @@
    "有效成績 0.50 公尺、大會紀錄",
    "劇情"
   ]
- ]
+ ],
+ "zh": "611259a0157320e1412ed254c91275214005cd56",
+ "en": {
+  "title": "Falling back after serving? Step in!",
+  "ig": "After your serve, check your left foot 👣 If you stay put or fall back, your power stays behind. Toss it half a meter in front of your front foot, and your body follows. Left foot lands first, inside the court. (Lefties, swap feet.) Don't touch the line before you hit it. Do you finish forward or backward?"
+ }
 }
