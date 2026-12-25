@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "截擊_高的往下低的往上",
- "file": "影片/459_截擊_高的往下低的往上.mp4",
- "cover": "首圖/459_截擊_高的往下低的往上.jpg",
- "music": "音軌/459_截擊_高的往下低的往上_音樂.m4a",
- "sfx": "音軌/459_截擊_高的往下低的往上_音效.m4a",
- "key": "幾樓",
+ "name": "截擊比網子低_別想一拍打死",
+ "file": "影片/459_截擊比網子低_別想一拍打死.mp4",
+ "cover": "首圖/459_截擊比網子低_別想一拍打死.jpg",
+ "music": "音軌/459_截擊比網子低_別想一拍打死_音樂.m4a",
+ "sfx": "音軌/459_截擊比網子低_別想一拍打死_音效.m4a",
+ "key": "別想一拍打死",
  "size": [
   1080,
   1920
@@ -62,11 +62,12 @@
    ],
    "need": 3.5,
    "words": 12,
-   "text": "截擊一直掛網？／先看球在幾樓",
+   "text": "截擊比網子低／別想一拍打死",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Low volley? Don't try to kill it"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1324,
     1432
-   ]
+   ],
+   "en": "Volleys: check which floor you're on."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Above the net? Hit down."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "Hit down on a low one? Into the net."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "Below the net? Lift it deep."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1320,
     1435
-   ]
+   ],
+   "en": "Second floor? Go down."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "First floor? Go up."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Practice this today"
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "Ball comes: call \"up\" or \"down\" first."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1298,
     1457
-   ]
+   ],
+   "en": "Wrong floor."
   }
  ],
  "labels": [
@@ -301,7 +311,7 @@
    49.5
   ]
  ],
- "ig": "截擊一直掛網？先看球在幾樓🏢\n\n把網子的上緣當成二樓的地板：\n\n👉 球高過網子＝你在二樓，往下打\n👉 球低過網子＝你在一樓，往上送，送深一點\n\n最常見的錯：球已經掉到網子下面了，還想往下打死他。一定掛網。\n\n今天就練：朋友丟球，球一來，先喊「上」或「下」，再打。\n\n你是住二樓，還是住一樓？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #截擊",
+ "ig": "截擊一直掛網？先看球在幾樓🏢\n\n把網子的上緣當成二樓的地板：\n\n👉 球高過網子＝你在二樓，往下打\n👉 球低過網子＝你在一樓，往上送，送深一點\n\n最常見的錯：球已經掉到網子下面了，還想往下打死他。一定掛網。\n\n今天就練：朋友丟球，球一來，先喊「上」或「下」，再打。\n\n你是住二樓，還是住一樓？\n\nVolleys keep hitting the net? The top of the net is the second floor 🏢 Ball above it: hit down. Ball below it: lift it deep. Call \"up\" or \"down\" before you hit.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #截擊",
  "threads": "截擊先看球在幾樓。\n\n高過網子，往下打。\n低過網子，往上送深。\n\n球都掉到一樓了還往下打，當然掛網。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -316,5 +326,10 @@
    "畫面上的距離縮短了",
    "示意"
   ]
- ]
+ ],
+ "zh": "8e7b09663768cb5933044255541ad53b07070c5a",
+ "en": {
+  "title": "Low volley? Don't try to kill it",
+  "ig": "Volleys keep hitting the net? The top of the net is the second floor 🏢 Ball above it: hit down. Ball below it: lift it deep. Call \"up\" or \"down\" before you hit."
+ }
 }
