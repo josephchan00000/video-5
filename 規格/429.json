@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "You hit hard. Why isn't he scared?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     231,
     333
-   ]
+   ],
+   "en": "However hard you hit, he's not scared."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     231,
     339
-   ]
+   ],
+   "en": "Because every ball is the same speed."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     239,
     329
-   ]
+   ],
+   "en": "Same beat, he hits it with his eyes shut."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     226,
     338
-   ]
+   ],
+   "en": "You're keeping the beat for him."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     226,
     338
-   ]
+   ],
+   "en": "Slow down the third ball."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     226,
     343
-   ]
+   ],
+   "en": "He swings too early."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     226,
     338
-   ]
+   ],
+   "en": "Half a beat late, and he's lost."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     226,
     344
-   ]
+   ],
+   "en": "The swing looks exactly the same."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     226,
     338
-   ]
+   ],
+   "en": "Power: seven, then four."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     231,
     333
-   ]
+   ],
+   "en": "He can't tell, so he swings early."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     226,
     342
-   ]
+   ],
+   "en": "Hit the slow one deep."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     226,
     1385
-   ]
+   ],
+   "en": "Too short, and he charges in."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     226,
     338
-   ]
+   ],
+   "en": "Today: sets of three balls."
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     226,
     344
-   ]
+   ],
+   "en": "Say it out loud: fast, fast, slow."
   },
   {
    "t": [
@@ -276,7 +291,8 @@
    "y": [
     226,
     339
-   ]
+   ],
+   "en": "Are you ready?"
   },
   {
    "t": [
@@ -287,7 +303,8 @@
    "need": 1.8,
    "words": 1,
    "text": "……Drop。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   }
  ],
  "labels": [
@@ -348,7 +365,7 @@
    57.83
   ]
  ],
- "ig": "你每一球都打很快，他反而越打越順。🎧\n\n因為每一球都一樣快，等於你在幫他打節拍。\n\n試試看：快、快、慢。\n第三顆只出四分力，他還照著剛剛的拍子揮，就太早了。\n\n兩個重點：\n動作要一模一樣，他才看不出來。\n慢的那顆要打深，太短他就衝上來打你。\n\n今天就練：跟球友三球一組，嘴巴喊「快、快、慢」，力氣七分、七分、四分。\n\n平常還是穩穩打，變化偶爾用一次最有效。\n\n……Drop。\n\n你的球友最怕快球還是慢球？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球戰術 #網球教學",
+ "ig": "你每一球都打很快，他反而越打越順。🎧\n\n因為每一球都一樣快，等於你在幫他打節拍。\n\n試試看：快、快、慢。\n第三顆只出四分力，他還照著剛剛的拍子揮，就太早了。\n\n兩個重點：\n動作要一模一樣，他才看不出來。\n慢的那顆要打深，太短他就衝上來打你。\n\n今天就練：跟球友三球一組，嘴巴喊「快、快、慢」，力氣七分、七分、四分。\n\n平常還是穩穩打，變化偶爾用一次最有效。\n\n……Drop。\n\n你的球友最怕快球還是慢球？\n\nHit every ball equally hard, and you're keeping the beat for him 🎧 Try fast, fast, slow. Same swing every time, and keep the slow one deep.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球戰術 #網球教學",
  "threads": "每一球都打很快，等於在幫對手打節拍。🎧\n\n快、快、慢。第三顆只出四分力，他就太早揮了。\n\n動作一樣，球要深，太短會被衝上來打。\n\n你遇過那種慢慢打，你卻一直打不好的人嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -367,5 +384,10 @@
    "七分跟四分、三球一組",
    "練習用的說法，不是統計"
   ]
- ]
+ ],
+ "zh": "c6189ad099c63faf79ca2bd1098418bb0332a528",
+ "en": {
+  "title": "You hit hard. Why isn't he scared?",
+  "ig": "Hit every ball equally hard, and you're keeping the beat for him 🎧 Try fast, fast, slow. Same swing every time, and keep the slow one deep."
+ }
 }
