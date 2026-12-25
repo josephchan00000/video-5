@@ -82,7 +82,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Slow reactions? You weren't born that way"
   },
   {
    "t": [
@@ -93,7 +94,8 @@
    "need": 2.25,
    "words": 7,
    "text": "光點一動，牠就撲。",
-   "y": null
+   "y": null,
+   "en": "The dot moves, he pounces."
   },
   {
    "t": [
@@ -104,7 +106,8 @@
    "need": 2.0,
    "words": 6,
    "text": "每次都慢半拍。",
-   "y": null
+   "y": null,
+   "en": "Half a beat late, every time."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "need": 2.75,
    "words": 9,
    "text": "丟一顆球給牠，也一樣。",
-   "y": null
+   "y": null,
+   "en": "Throw him a ball: same thing."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     914,
     1042
-   ]
+   ],
+   "en": "Seeing the ball takes 0.2 seconds."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "need": 2.75,
    "words": 9,
    "text": "這一段，大家都差不多。",
-   "y": null
+   "y": null,
+   "en": "That part is about the same for everyone."
   },
   {
    "t": [
@@ -151,7 +157,8 @@
    "need": 2.0,
    "words": 6,
    "text": "左手，還是右手？",
-   "y": null
+   "y": null,
+   "en": "Left hand or right hand?"
   },
   {
    "t": [
@@ -165,7 +172,8 @@
    "y": [
     816,
     946
-   ]
+   ],
+   "en": "That adds 0.1 seconds or more."
   },
   {
    "t": [
@@ -176,7 +184,8 @@
    "need": 2.5,
    "words": 8,
    "text": "慢在這裡，練得起來。",
-   "y": null
+   "y": null,
+   "en": "This is the slow part. You can train it."
   },
   {
    "t": [
@@ -187,7 +196,8 @@
    "need": 3.0,
    "words": 10,
    "text": "站三公尺丟，飛 0.6 秒。",
-   "y": null
+   "y": null,
+   "en": "From 3 meters, a toss takes 0.6 seconds."
   },
   {
    "t": [
@@ -201,7 +211,8 @@
    "y": [
     850,
     1016
-   ]
+   ],
+   "en": "Ball left, left hand. Ball right, right."
   },
   {
    "t": [
@@ -212,7 +223,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先不要說丟哪一邊。",
-   "y": null
+   "y": null,
+   "en": "Don't say which side it's going."
   },
   {
    "t": [
@@ -223,7 +235,8 @@
    "need": 2.25,
    "words": 7,
    "text": "手先舉在胸前等。",
-   "y": null
+   "y": null,
+   "en": "Wait with hands up at your chest."
   },
   {
    "t": [
@@ -234,7 +247,8 @@
    "need": 2.5,
    "words": 8,
    "text": "練熟了，彈一下再接。",
-   "y": null
+   "y": null,
+   "en": "Too easy? Catch it after a bounce."
   },
   {
    "t": [
@@ -245,7 +259,8 @@
    "need": 3.75,
    "words": 13,
    "text": "時速一百到網前，也是 0.6 秒。",
-   "y": null
+   "y": null,
+   "en": "A 100 km/h ball reaches the net in 0.6 too."
   },
   {
    "t": [
@@ -256,7 +271,8 @@
    "need": 2.75,
    "words": 9,
    "text": "每天三分鐘，選得更快。",
-   "y": null
+   "y": null,
+   "en": "Three minutes a day: faster choices."
   },
   {
    "t": [
@@ -267,7 +283,8 @@
    "need": 1.8,
    "words": 5,
    "text": "抓到了！／熊寶寶",
-   "y": null
+   "y": null,
+   "en": "Got it!"
   },
   {
    "t": [
@@ -278,7 +295,8 @@
    "need": 1.8,
    "words": 4,
    "text": "光點不算。",
-   "y": null
+   "y": null,
+   "en": "The dot doesn't count."
   }
  ],
  "labels": [
@@ -397,7 +415,7 @@
    53.29
   ]
  ],
- "ig": "反應慢，真的是天生的嗎？🐻🔴\n\n看到球，大約要 0.2 秒。這一段，大家都差不多。\n慢的是後面那一段：左手，還是右手？又要 0.1 秒以上。\n這一段，練得起來。\n\n找一個人，面對面站三公尺，輕輕丟：\n1. 球到左邊用左手接，到右邊用右手接\n2. 丟的人先不要說丟哪一邊\n3. 兩隻手先舉在胸前等，不要放在腰旁邊\n4. 練熟了，改成彈一下再接\n一天三分鐘就好。\n\n這樣丟，球大約飛 0.6 秒，跟時速一百的球打到網前差不多。\n所以上網的時候，手就不會老是慢半拍。\n\n（光點不算。）\n\n你反應比較快的是左手，還是右手？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應訓練 #網球教學",
+ "ig": "反應慢，真的是天生的嗎？🐻🔴\n\n看到球，大約要 0.2 秒。這一段，大家都差不多。\n慢的是後面那一段：左手，還是右手？又要 0.1 秒以上。\n這一段，練得起來。\n\n找一個人，面對面站三公尺，輕輕丟：\n1. 球到左邊用左手接，到右邊用右手接\n2. 丟的人先不要說丟哪一邊\n3. 兩隻手先舉在胸前等，不要放在腰旁邊\n4. 練熟了，改成彈一下再接\n一天三分鐘就好。\n\n這樣丟，球大約飛 0.6 秒，跟時速一百的球打到網前差不多。\n所以上網的時候，手就不會老是慢半拍。\n\n（光點不算。）\n\n你反應比較快的是左手，還是右手？\n\nSeeing the ball takes about 0.2 seconds for everyone. What's slow is choosing: left or right? 🐻 That part you can train. Stand 3 meters apart, toss, catch with the hand on that side. Three minutes a day.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應訓練 #網球教學",
  "threads": "反應慢是天生的？一半是，一半不是。\n\n看到球要 0.2 秒，大家都差不多。\n「左手還是右手」要再 0.1 秒以上，這一段練得起來。\n\n找個人站三公尺丟球給你，左邊左手、右邊右手，一天三分鐘。\n熊練了以後，網前變快了，光點還是抓不到。\n\n你家的貓抓得到嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -428,5 +446,10 @@
    "熊抓光點",
    "劇情"
   ]
- ]
+ ],
+ "zh": "cc0396f8e8bbc0a8c89d76f673219cccf0e69563",
+ "en": {
+  "title": "Slow reactions? You weren't born that way",
+  "ig": "Seeing the ball takes about 0.2 seconds for everyone. What's slow is choosing: left or right? 🐻 That part you can train. Stand 3 meters apart, toss, catch with the hand on that side. Three minutes a day."
+ }
 }
