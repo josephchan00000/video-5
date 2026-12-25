@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "網球教室_上場前先開三道門",
- "file": "影片/472_網球教室_上場前先開三道門.mp4",
- "cover": "首圖/472_網球教室_上場前先開三道門.jpg",
- "music": "音軌/472_網球教室_上場前先開三道門_音樂.m4a",
- "sfx": "音軌/472_網球教室_上場前先開三道門_音效.m4a",
- "key": "三道門",
+ "name": "下班直接衝球場_先動這三個地方",
+ "file": "影片/472_下班直接衝球場_先動這三個地方.mp4",
+ "cover": "首圖/472_下班直接衝球場_先動這三個地方.jpg",
+ "music": "音軌/472_下班直接衝球場_先動這三個地方_音樂.m4a",
+ "sfx": "音軌/472_下班直接衝球場_先動這三個地方_音效.m4a",
+ "key": "這三個地方",
  "size": [
   1080,
   1920
@@ -62,11 +62,12 @@
    ],
    "need": 3.5,
    "words": 12,
-   "text": "坐了一整天／上場先開三道門",
+   "text": "下班直接衝球場？／先動這三個地方",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Office to court? Loosen these 3 first."
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "You sat all day."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "One swing and your back goes."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Open three doors first."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "Hips, back, shoulders."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "Take a big lunge and twist both ways."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1373,
     1474
-   ]
+   ],
+   "en": "Hands up. Reach tall."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Big circles with your arms."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1373,
     1474
-   ]
+   ],
+   "en": "Warming up helps about 80% of the time."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "Doors open? Now go play."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "\"Welcome!\""
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "\"…My back.\""
   }
  ],
  "labels": [
@@ -299,7 +311,7 @@
    47.5
   ]
  ],
- "ig": "從辦公室直接衝上球場，第一球就閃到？\n\n上場前先開三道門，每一道十下：\n1. 髖：跨大步，身體左右轉\n2. 背：雙手舉高，往上長，再左右彎\n3. 肩膀：手臂畫大圈\n\n研究整理了 32 篇論文，熱身之後，大約八成的測驗項目表現變好。\n\n動作慢慢做，會痛就停。\n\n你今天坐了幾個小時？先開哪一道門？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #熱身",
+ "ig": "從辦公室直接衝上球場，第一球就閃到？\n\n上場前先開三道門，每一道十下：\n1. 髖：跨大步，身體左右轉\n2. 背：雙手舉高，往上長，再左右彎\n3. 肩膀：手臂畫大圈\n\n研究整理了 32 篇論文，熱身之後，大約八成的測驗項目表現變好。\n\n動作慢慢做，會痛就停。\n\n你今天坐了幾個小時？先開哪一道門？\n\nStraight from the desk to the court? Open three doors first 🚪 Lunge and twist for the hips, reach tall for the back, big arm circles for the shoulders. Ten each, slowly. Stop if it hurts.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #熱身",
  "threads": "坐了一整天就上場，第一球「喀」。\n\n先開三道門：髖、背、肩膀，各十下。\n門沒開，不能做生意。\n\n「歡迎光臨。……腰。」你是哪裡先喀的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -314,5 +326,10 @@
    "髖、背、肩膀各十下",
    "練習建議，不是研究數字"
   ]
- ]
+ ],
+ "zh": "ae7584dd9c86a51660e4943ef3f747514686e7a2",
+ "en": {
+  "title": "Office to court? Loosen these 3 first.",
+  "ig": "Straight from the desk to the court? Open three doors first 🚪 Lunge and twist for the hips, reach tall for the back, big arm circles for the shoulders. Ten each, slowly. Stop if it hurts."
+ }
 }

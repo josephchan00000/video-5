@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "截擊只要一種握法：萬用鑰匙",
- "file": "影片/458_截擊只要一種握法：萬用鑰匙.mp4",
- "cover": "首圖/458_截擊只要一種握法：萬用鑰匙.jpg",
- "music": "音軌/458_截擊只要一種握法：萬用鑰匙_音樂.m4a",
- "sfx": "音軌/458_截擊只要一種握法：萬用鑰匙_音效.m4a",
- "key": "換握拍",
+ "name": "網前來不及換握法_一種握法全擋",
+ "file": "影片/458_網前來不及換握法_一種握法全擋.mp4",
+ "cover": "首圖/458_網前來不及換握法_一種握法全擋.jpg",
+ "music": "音軌/458_網前來不及換握法_一種握法全擋_音樂.m4a",
+ "sfx": "音軌/458_網前來不及換握法_一種握法全擋_音效.m4a",
+ "key": "一種握法",
  "size": [
   1080,
   1920
@@ -62,11 +62,12 @@
    ],
    "need": 3.0,
    "words": 10,
-   "text": "網前截擊／你還在換握拍？",
+   "text": "網前來不及換握法？／一種握法全擋",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "No time to switch grips? Use just one."
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     419,
     1470
-   ]
+   ],
+   "en": "One key for forehand, one for backhand."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1372,
     1476
-   ]
+   ],
+   "en": "Switching keys, switching keys…"
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1369,
     1483
-   ]
+   ],
+   "en": "There goes the ball."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1369,
     1480
-   ]
+   ],
+   "en": "At the net you get half a second."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1377,
     1470
-   ]
+   ],
+   "en": "This key opens both."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1369,
     1478
-   ]
+   ],
+   "en": "Hold it like a hammer."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1369,
     1480
-   ]
+   ],
+   "en": "Forehand: block."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1369,
     1480
-   ]
+   ],
+   "en": "Backhand: block."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1369,
     1483
-   ]
+   ],
+   "en": "And the grip never changed."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1372,
     1476
-   ]
+   ],
+   "en": "Against a wall, ten on each side."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1377,
     1472
-   ]
+   ],
+   "en": "This one was never locked."
   }
  ],
  "labels": [],
@@ -254,7 +266,7 @@
    44.58
   ]
  ],
- "ig": "正拍一支鑰匙，反拍一支鑰匙🔑\n換到一半，球已經過去了。\n\n網前沒有時間換握拍。\n從底線打過來的球，到你面前大概只有半秒。\n\n所以網前只要一種握法：大陸式。\n就是發球那一種，像拿鎚子一樣握。\n正拍、反拍都能擋，手完全不用換。\n\n今天就練：站在牆前面三步，\n用拿鎚子的握法，左邊右邊各擋十下。\n一開始會覺得反拍怪怪的，正常，撐過去就好。\n\n你截擊的時候，手會偷偷換嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #截擊 #網球教學",
+ "ig": "正拍一支鑰匙，反拍一支鑰匙🔑\n換到一半，球已經過去了。\n\n網前沒有時間換握拍。\n從底線打過來的球，到你面前大概只有半秒。\n\n所以網前只要一種握法：大陸式。\n就是發球那一種，像拿鎚子一樣握。\n正拍、反拍都能擋，手完全不用換。\n\n今天就練：站在牆前面三步，\n用拿鎚子的握法，左邊右邊各擋十下。\n一開始會覺得反拍怪怪的，正常，撐過去就好。\n\n你截擊的時候，手會偷偷換嗎？\n\nAt the net you get about half a second, so there's no time to switch grips 🔑 Use the continental: hold it like a hammer, same as your serve. Stand three steps from a wall and block ten on each side.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #截擊 #網球教學",
  "threads": "網前截擊不要換握拍，來不及。\n\n用發球那種握法，像拿鎚子。\n正拍反拍一支搞定。\n\n對牆左右各十下，先從慢的開始。\n\n你是換派，還是不換派？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -273,5 +285,10 @@
    "也有人會微調",
    "tennisserver.com 有教練認為高手正反拍截擊會稍微轉一點握法；片裡教的是多數教材給一般球友的做法"
   ]
- ]
+ ],
+ "zh": "90bdb2128ad1a84be44e4852e02acb49605b3597",
+ "en": {
+  "title": "No time to switch grips? Use just one.",
+  "ig": "At the net you get about half a second, so there's no time to switch grips 🔑 Use the continental: hold it like a hammer, same as your serve. Stand three steps from a wall and block ten on each side."
+ }
 }
