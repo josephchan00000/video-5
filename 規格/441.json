@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "球拍不要留在車上",
- "file": "影片/441_球拍不要留在車上.mp4",
- "cover": "首圖/441_球拍不要留在車上.jpg",
- "music": "音軌/441_球拍不要留在車上_音樂.m4a",
- "sfx": "音軌/441_球拍不要留在車上_音效.m4a",
- "key": "留在車上",
+ "name": "夏天球拍放車上_會壞掉嗎",
+ "file": "影片/441_夏天球拍放車上_會壞掉嗎.mp4",
+ "cover": "首圖/441_夏天球拍放車上_會壞掉嗎.jpg",
+ "music": "音軌/441_夏天球拍放車上_會壞掉嗎_音樂.m4a",
+ "sfx": "音軌/441_夏天球拍放車上_會壞掉嗎_音效.m4a",
+ "key": "會壞掉",
  "size": [
   1080,
   1920
@@ -58,11 +58,12 @@
    ],
    "need": 3.0,
    "words": 10,
-   "text": "夏天，你把牠／留在車上嗎？",
+   "text": "夏天球拍放車上／會壞掉嗎？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Don't leave your racket in a hot car"
   },
   {
    "t": [
@@ -76,7 +77,8 @@
    "y": [
     1378,
     1489
-   ]
+   ],
+   "en": "He said he was just getting lunch."
   },
   {
    "t": [
@@ -90,7 +92,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "So it got left in the car."
   },
   {
    "t": [
@@ -104,7 +107,8 @@
    "y": [
     1387,
     1480
-   ]
+   ],
+   "en": "In 30 minutes, it's 55°C in there."
   },
   {
    "t": [
@@ -118,7 +122,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "And it can't bark."
   },
   {
    "t": [
@@ -132,7 +137,8 @@
    "y": [
     1380,
     1487
-   ]
+   ],
+   "en": "Strings go loose and never tighten back."
   },
   {
    "t": [
@@ -146,7 +152,8 @@
    "y": [
     1372,
     1495
-   ]
+   ],
+   "en": "The glue in the grip melts too."
   },
   {
    "t": [
@@ -160,7 +167,8 @@
    "y": [
     1378,
     1489
-   ]
+   ],
+   "en": "Same player. Same ball."
   },
   {
    "t": [
@@ -174,7 +182,8 @@
    "y": [
     1384,
     1483
-   ]
+   ],
+   "en": "The one from the car sails long."
   },
   {
    "t": [
@@ -188,7 +197,8 @@
    "y": [
     1380,
     1487
-   ]
+   ],
+   "en": "So take it with you, even to work."
   },
   {
    "t": [
@@ -202,7 +212,8 @@
    "y": [
     1372,
     1495
-   ]
+   ],
+   "en": "After work, go play together."
   },
   {
    "t": [
@@ -216,7 +227,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "…What about the sandwich?"
   },
   {
    "t": [
@@ -230,7 +242,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Please don't leave it in the car."
   }
  ],
  "labels": [
@@ -328,7 +341,7 @@
    44.71
   ]
  ],
- "ig": "夏天，你是不是把球拍丟在車上？\n\n外面三十五度，車裡三十分鐘就到五十五度。\n線一熱就鬆，冷下來也回不來；握把的膠還會化掉。\n\n隔天拿去打，同一顆球，會飛出去。\n\n上班也帶牠下車吧。\n三明治也是。\n\n你的球拍現在在哪裡？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球拍",
+ "ig": "夏天，你是不是把球拍丟在車上？\n\n外面三十五度，車裡三十分鐘就到五十五度。\n線一熱就鬆，冷下來也回不來；握把的膠還會化掉。\n\n隔天拿去打，同一顆球，會飛出去。\n\n上班也帶牠下車吧。\n三明治也是。\n\n你的球拍現在在哪裡？\n\nIt's 35°C out, and in 30 minutes your car hits 55. Heat loosens the strings for good and melts the glue in the grip, so take your racket with you. The sandwich too 🥪\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球拍",
  "threads": "外面三十五度，車裡三十分鐘就五十五度。\n\n球拍放在裡面，線會鬆，冷了也回不來，握把的膠還會化。\n\n牠不會叫，但是牠會壞。\n\n你的球拍現在在車上嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -351,5 +364,10 @@
    "三明治呢",
    "劇情"
   ]
- ]
+ ],
+ "zh": "2420fa76d413c2b774fc7e76a8668d1e44d655ac",
+ "en": {
+  "title": "Don't leave your racket in a hot car",
+  "ig": "It's 35°C out, and in 30 minutes your car hits 55. Heat loosens the strings for good and melts the glue in the grip, so take your racket with you. The sandwich too 🥪"
+ }
 }

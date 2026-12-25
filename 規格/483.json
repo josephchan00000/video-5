@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "No winners? You can still win"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "You go for a winner every time."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1374,
     1487
-   ]
+   ],
+   "en": "And you miss first."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "Now watch how he mops:"
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Once to the left, once to the right."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "You don't need the lines."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "A meter inside is plenty."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "One to the left,"
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "one to the right,"
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1374,
     1487
-   ]
+   ],
+   "en": "and he keeps running."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1094,
     1209
-   ]
+   ],
+   "en": "You just stand there."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     409,
     1196
-   ]
+   ],
+   "en": "Ten balls, and he's run nearly 60 m."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "By ball ten,"
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1374,
     1487
-   ]
+   ],
+   "en": "he's worn himself out."
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "And the floor is shiny."
   },
   {
    "t": [
@@ -276,7 +291,8 @@
    "y": [
     1374,
     1487
-   ]
+   ],
+   "en": "Time to change the water."
   }
  ],
  "labels": [
@@ -322,7 +338,7 @@
    46.33
   ]
  ],
- "ig": "不會打致勝球，也能贏，而且還順便拖了地。\n\n每球都想打死，常常是自己先出界。\n職業比賽，大約七成的分數是失誤結束的，不是被打死的。\n\n所以像拖地就好：\n左邊一顆，右邊一顆。\n不用打到線上，離線一公尺就夠了。\n\n左右兩個落點，隔了六公尺多。\n你站著，他十顆就跑快六十公尺。\n\n你比較像那支掃把，還是那條抹布？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #拖地板",
+ "ig": "不會打致勝球，也能贏，而且還順便拖了地。\n\n每球都想打死，常常是自己先出界。\n職業比賽，大約七成的分數是失誤結束的，不是被打死的。\n\n所以像拖地就好：\n左邊一顆，右邊一顆。\n不用打到線上，離線一公尺就夠了。\n\n左右兩個落點，隔了六公尺多。\n你站著，他十顆就跑快六十公尺。\n\n你比較像那支掃把，還是那條抹布？\n\nAbout 70% of points in pro tennis end on a miss, not a winner. So play like you're mopping: one left, one right, a meter inside the lines 🧹\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #拖地板",
  "threads": "不會打致勝球，也能贏。\n\n左邊一顆，右邊一顆，離線一公尺就夠了。\n你站著，他十顆跑快六十公尺。\n\n你比較像掃把，還是抹布？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -341,5 +357,10 @@
    "常常，先出界",
    "搭配上一條的說法，不是統計數字"
   ]
- ]
+ ],
+ "zh": "702b52a6c413ffff5fd2c1bdac0f13869ae5f30e",
+ "en": {
+  "title": "No winners? You can still win",
+  "ig": "About 70% of points in pro tennis end on a miss, not a winner. So play like you're mopping: one left, one right, a meter inside the lines 🧹"
+ }
 }
