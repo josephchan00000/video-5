@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Slice or drop shot? Can you tell?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.0,
    "words": 6,
    "text": "切球，還是小球？",
-   "y": null
+   "y": null,
+   "en": "A slice, or a drop shot?"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.0,
    "words": 6,
    "text": "你看得出來嗎？",
-   "y": null
+   "y": null,
+   "en": "Can you tell?"
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.0,
    "words": 6,
    "text": "準備，一模一樣。",
-   "y": null
+   "y": null,
+   "en": "The setup is identical."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後一下，才不同。",
-   "y": null
+   "y": null,
+   "en": "Only the last moment is different."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 2.25,
    "words": 7,
    "text": "拍子舉高，轉肩膀。",
-   "y": null
+   "y": null,
+   "en": "Racket up high, shoulders turned."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 1.8,
    "words": 4,
    "text": "拍面打開。",
-   "y": null
+   "y": null,
+   "en": "Racket face open."
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 2.25,
    "words": 7,
    "text": "切球，往前推出去。",
-   "y": null
+   "y": null,
+   "en": "Slice: push it forward."
   },
   {
    "t": [
@@ -158,7 +166,8 @@
    "need": 2.0,
    "words": 6,
    "text": "小球，輕輕停住。",
-   "y": null
+   "y": null,
+   "en": "Drop shot: stop it softly."
   },
   {
    "t": [
@@ -169,7 +178,8 @@
    "need": 1.8,
    "words": 3,
    "text": "手放軟。",
-   "y": null
+   "y": null,
+   "en": "Loose hand."
   },
   {
    "t": [
@@ -180,7 +190,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先給他看三次切球。",
-   "y": null
+   "y": null,
+   "en": "Show him three slices first."
   },
   {
    "t": [
@@ -191,7 +202,8 @@
    "need": 1.8,
    "words": 3,
    "text": "第四次……",
-   "y": null
+   "y": null,
+   "en": "The fourth time…"
   },
   {
    "t": [
@@ -202,7 +214,8 @@
    "need": 1.8,
    "words": 3,
    "text": "放小球。",
-   "y": null
+   "y": null,
+   "en": "drop it."
   },
   {
    "t": [
@@ -213,7 +226,8 @@
    "need": 2.5,
    "words": 8,
    "text": "今天就練：切三放一。",
-   "y": null
+   "y": null,
+   "en": "Today: three slices, one drop."
   },
   {
    "t": [
@@ -224,7 +238,8 @@
    "need": 1.8,
    "words": 5,
    "text": "猜猜我是誰。",
-   "y": null
+   "y": null,
+   "en": "Guess who I am."
   }
  ],
  "labels": [],
@@ -262,7 +277,7 @@
    52.21
   ]
  ],
- "ig": "這一拍是切球，還是小球🎭 準備的時候，誰都不知道。\n\n因為兩個的準備一模一樣：\n1 拍子舉高\n2 肩膀轉過去\n3 拍面打開\n\n最後那一下才不同：\n切球，往前推出去\n小球，輕輕停住，手放軟\n\n想騙到人，先給他看三次切球，第四次放小球。\n\n今天就練：切三放一，準備動作四次都要一樣。\n找個朋友站對面猜，他猜不到就成功了。\n\n你比較常被切球騙，還是被小球騙？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #小球",
+ "ig": "這一拍是切球，還是小球🎭 準備的時候，誰都不知道。\n\n因為兩個的準備一模一樣：\n1 拍子舉高\n2 肩膀轉過去\n3 拍面打開\n\n最後那一下才不同：\n切球，往前推出去\n小球，輕輕停住，手放軟\n\n想騙到人，先給他看三次切球，第四次放小球。\n\n今天就練：切三放一，準備動作四次都要一樣。\n找個朋友站對面猜，他猜不到就成功了。\n\n你比較常被切球騙，還是被小球騙？\n\nSlice or drop shot? The setup is identical: racket high, shoulders turned, face open 🎭 Show three slices, then drop the fourth.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #小球",
  "threads": "切球和小球，準備動作一模一樣：\n拍子舉高、肩膀轉過去、拍面打開。\n\n最後一下才不同：\n切球往前推，小球輕輕停住。\n\n今天就練：切三放一。\n\n你比較常被哪一個騙？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -281,5 +296,10 @@
    "貼紙人貼在地上",
    "劇情"
   ]
- ]
+ ],
+ "zh": "dcc99bfbea00fec247f9057b01c066c854c45713",
+ "en": {
+  "title": "Slice or drop shot? Can you tell?",
+  "ig": "Slice or drop shot? The setup is identical: racket high, shoulders turned, face open 🎭 Show three slices, then drop the fourth."
+ }
 }
