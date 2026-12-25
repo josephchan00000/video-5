@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Is your racket head-heavy or head-light?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1400,
     1500
-   ]
+   ],
+   "en": "Your racket is a seesaw."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1097,
     1500
-   ]
+   ],
+   "en": "Tips toward the head? Head-heavy."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Put one finger right in the middle."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     395,
     1500
-   ]
+   ],
+   "en": "Tips toward the grip? Head-light."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     277,
     1504
-   ]
+   ],
+   "en": "Head-light turns fast."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "You're on time for volleys."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     278,
     1504
-   ]
+   ],
+   "en": "Head-heavy hits a heavier ball."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "But it tires your arm."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     349,
     1504
-   ]
+   ],
+   "en": "Net player? Go head-light."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     356,
     1504
-   ]
+   ],
+   "en": "Baseliner? Go head-heavy."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Test your own racket today."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "See which way it drops."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "OK, all measured."
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "…Let me down."
   }
  ],
  "labels": [
@@ -359,7 +374,7 @@
    47.58
   ]
  ],
- "ig": "你的球拍，頭重還是頭輕？一根手指就知道☝️\n\n一般拍子長 68.6 公分，正中間是 34.3 公分。\n手指放在正中間：\n往拍頭沉＝頭重。\n往握把沉＝頭輕。\n\n頭輕：轉得快，網前擋球來得及。\n頭重：打得沉，可是揮起來比較累。\n\n常上網的，可以從頭輕的開始試；待底線、大力揮的，可以試頭重。\n最準的還是借一支來打打看。\n\n你的拍子往哪邊掉？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #球拍",
+ "ig": "你的球拍，頭重還是頭輕？一根手指就知道☝️\n\n一般拍子長 68.6 公分，正中間是 34.3 公分。\n手指放在正中間：\n往拍頭沉＝頭重。\n往握把沉＝頭輕。\n\n頭輕：轉得快，網前擋球來得及。\n頭重：打得沉，可是揮起來比較累。\n\n常上網的，可以從頭輕的開始試；待底線、大力揮的，可以試頭重。\n最準的還是借一支來打打看。\n\n你的拍子往哪邊掉？\n\nOne finger tells you if your racket is head-heavy or head-light ☝️ Balance it at the exact middle. Net players usually like head-light; big hitters at the baseline can try head-heavy.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #球拍",
  "threads": "球拍其實是蹺蹺板☝️\n\n手指放在正中間（34.3 公分），\n往拍頭沉是頭重，往握把沉是頭輕。\n\n頭輕轉得快，頭重打得沉，但手比較累。\n\n你的往哪邊掉？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -382,5 +397,10 @@
    "蹺蹺板、放我下來",
    "劇情"
   ]
- ]
+ ],
+ "zh": "5c292250a0bb3658702412941bc00b6887b188b1",
+ "en": {
+  "title": "Is your racket head-heavy or head-light?",
+  "ig": "One finger tells you if your racket is head-heavy or head-light ☝️ Balance it at the exact middle. Net players usually like head-light; big hitters at the baseline can try head-heavy."
+ }
 }
