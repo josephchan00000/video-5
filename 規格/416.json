@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Good by day. Why so bad at night?"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1367,
     1478
-   ]
+   ],
+   "en": "Good evening. This is Midnight Radio."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     1371,
     1475
-   ]
+   ],
+   "en": "Tonight's caller is a werewolf."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     1371,
     1476
-   ]
+   ],
+   "en": "\"I can't hit a thing at night.\""
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     1367,
     1477
-   ]
+   ],
+   "en": "First of all, it's not the moon."
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     224,
     1475
-   ]
+   ],
+   "en": "A court at night is darker than by day,"
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     1367,
     1478
-   ]
+   ],
+   "en": "150 times darker."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     1367,
     1477
-   ]
+   ],
+   "en": "Four lights, four shadows."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     224,
     1479
-   ]
+   ],
+   "en": "Watch the ball, not the shadows."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     1367,
     1477
-   ]
+   ],
+   "en": "When a lob goes into the lights,"
   },
   {
    "t": [
@@ -214,7 +224,8 @@
    "y": [
     1371,
     1473
-   ]
+   ],
+   "en": "don't stare. Take one step to the side."
   },
   {
    "t": [
@@ -228,7 +239,8 @@
    "y": [
     1367,
     1478
-   ]
+   ],
+   "en": "Waiting until you see it clearly?"
   },
   {
    "t": [
@@ -242,7 +254,8 @@
    "y": [
     1367,
     1478
-   ]
+   ],
+   "en": "Turn your shoulders when they hit."
   },
   {
    "t": [
@@ -256,7 +269,8 @@
    "y": [
     1367,
     1478
-   ]
+   ],
+   "en": "Use newer balls."
   },
   {
    "t": [
@@ -270,7 +284,8 @@
    "y": [
     1367,
     1477
-   ]
+   ],
+   "en": "Gray ones vanish at night."
   },
   {
    "t": [
@@ -284,7 +299,8 @@
    "y": [
     1367,
     1477
-   ]
+   ],
+   "en": "Start while there's daylight."
   },
   {
    "t": [
@@ -298,7 +314,8 @@
    "y": [
     1367,
     1478
-   ]
+   ],
+   "en": "Let your eyes adjust slowly."
   },
   {
    "t": [
@@ -312,7 +329,8 @@
    "y": [
     1367,
     1478
-   ]
+   ],
+   "en": "This next song"
   },
   {
    "t": [
@@ -326,7 +344,8 @@
    "y": [
     1367,
     1477
-   ]
+   ],
+   "en": "is for everyone still out there."
   }
  ],
  "labels": [
@@ -437,7 +456,7 @@
    56.46
   ]
  ],
- "ig": "晚安，這裡是十二點電台📻\n\n今晚打來的是狼人，他說他晚上都打不準。\n先說，不是月亮的問題。\n\n有研究拿儀器去量：白天的球場五萬多 lux，晚上開燈只剩三百多，差了一百五十倍。\n\n晚上這樣打：\n① 四盞燈會有四個影子，別看影子，看球\n② 高球飛到燈前面，不要直視，往旁邊站一步，讓球跟燈錯開\n③ 對手一打你就轉肩，不要等看清楚才拉拍\n④ 球換新一點的，灰掉的球晚上很難看\n\n今天就練：天還亮的時候就開始打，一路打到天黑，讓眼睛慢慢習慣。\n\n下一首歌，送給還沒回家的你。\n你們球場的燈，幾點關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #夜間球場",
+ "ig": "晚安，這裡是十二點電台📻\n\n今晚打來的是狼人，他說他晚上都打不準。\n先說，不是月亮的問題。\n\n有研究拿儀器去量：白天的球場五萬多 lux，晚上開燈只剩三百多，差了一百五十倍。\n\n晚上這樣打：\n① 四盞燈會有四個影子，別看影子，看球\n② 高球飛到燈前面，不要直視，往旁邊站一步，讓球跟燈錯開\n③ 對手一打你就轉肩，不要等看清楚才拉拍\n④ 球換新一點的，灰掉的球晚上很難看\n\n今天就練：天還亮的時候就開始打，一路打到天黑，讓眼睛慢慢習慣。\n\n下一首歌，送給還沒回家的你。\n你們球場的燈，幾點關？\n\nA werewolf calls Midnight Radio: he can't hit at night 📻 It's not the moon. A lit court is about 150 times darker than daytime. Watch the ball, not the shadows, turn early, and use newer balls.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #夜間球場",
  "threads": "晚上打球一直打不準，不是你退步📻\n\n晚上的球場比白天暗一百五十倍，還有四個影子在亂。\n\n別看影子看球、高球別直視燈、早一點轉肩、換新一點的球。\n天還亮就開打，眼睛會慢慢習慣。\n\n你們球場的燈，幾點關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -460,5 +479,10 @@
    "提早轉肩、換新球",
    "一般教練做法，不是研究結論"
   ]
- ]
+ ],
+ "zh": "2420fa76d413c2b774fc7e76a8668d1e44d655ac",
+ "en": {
+  "title": "Good by day. Why so bad at night?",
+  "ig": "A werewolf calls Midnight Radio: he can't hit at night 📻 It's not the moon. A lit court is about 150 times darker than daytime. Watch the ball, not the shadows, turn early, and use newer balls."
+ }
 }
