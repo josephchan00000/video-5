@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "雙打兩個人都在後面_一起上",
- "file": "影片/433_雙打兩個人都在後面_一起上.mp4",
- "cover": "首圖/433_雙打兩個人都在後面_一起上.jpg",
- "music": "音軌/433_雙打兩個人都在後面_一起上_音樂.m4a",
- "sfx": "音軌/433_雙打兩個人都在後面_一起上_音效.m4a",
- "key": "怎麼打",
+ "name": "雙打兩個都退後_球往哪打",
+ "file": "影片/433_雙打兩個都退後_球往哪打.mp4",
+ "cover": "首圖/433_雙打兩個都退後_球往哪打.jpg",
+ "music": "音軌/433_雙打兩個都退後_球往哪打_音樂.m4a",
+ "sfx": "音軌/433_雙打兩個都退後_球往哪打_音效.m4a",
+ "key": "往哪打",
  "size": [
   1080,
   1920
@@ -66,11 +66,12 @@
    ],
    "need": 3.0,
    "words": 10,
-   "text": "兩個人都在後面／怎麼打？",
+   "text": "雙打兩個都退後／球往哪打？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Doubles: both of them back. Aim where?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "They're both at the back."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "How do you storm that wall?"
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "If one of you charges alone,"
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "you leave a hole in the middle."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "Don't force it. Hit the middle first."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Then lob."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "Now they have to back up."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Wait for a short ball."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Then go in, both of you."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Try this today:"
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1407,
     1497
-   ]
+   ],
+   "en": "when it's short, both yell \"Go!\""
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Together."
   },
   {
    "t": [
@@ -252,7 +265,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "…I said together!"
   }
  ],
  "labels": [
@@ -340,7 +354,7 @@
    48.46
   ]
  ],
- "ig": "雙打，兩個人都在後面，怎麼打？把它當成攻城：只有一把梯子，要一起扛。\n\n一、別硬打。先往中間打，讓對面兩個人搶同一顆。\n二、再挑高，他們就得往後退。\n三、等一顆短球，兩個人一起往前走。\n\n最怕的是一個人先衝：一前一後，中間就破一個洞，球就從那裡過去。\n\n今天就練這個：請人餵短球，看到短球，兩個人一起喊「上」，一起走到發球線。\n\n你跟你的搭檔，誰比較常自己先衝？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #雙打 #網球教學",
+ "ig": "雙打，兩個人都在後面，怎麼打？把它當成攻城：只有一把梯子，要一起扛。\n\n一、別硬打。先往中間打，讓對面兩個人搶同一顆。\n二、再挑高，他們就得往後退。\n三、等一顆短球，兩個人一起往前走。\n\n最怕的是一個人先衝：一前一後，中間就破一個洞，球就從那裡過去。\n\n今天就練這個：請人餵短球，看到短球，兩個人一起喊「上」，一起走到發球線。\n\n你跟你的搭檔，誰比較常自己先衝？\n\nBoth opponents at the baseline? It's a siege, and you two share one ladder 🏰 Hit the middle so they fight over it, lob to push them back, wait for the short ball, then move in together.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #雙打 #網球教學",
  "threads": "雙打兩個人都在後面的時候：\n\n先打中間，再挑高，等到短球，一起上。\n\n一個人先衝，中間就破一個洞。\n\n一起。……我說一起！\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -359,5 +373,10 @@
    "走到發球線",
    "練習的目標位置，方便兩個人對齊，不是規定"
   ]
- ]
+ ],
+ "zh": "c6189ad099c63faf79ca2bd1098418bb0332a528",
+ "en": {
+  "title": "Doubles: both of them back. Aim where?",
+  "ig": "Both opponents at the baseline? It's a siege, and you two share one ladder 🏰 Hit the middle so they fight over it, lob to push them back, wait for the short ball, then move in together."
+ }
 }

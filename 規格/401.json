@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Volleys hit the net? Keep the head up."
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "A flag can't touch the ground."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "Your racket head is that flag."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1373,
     1474
-   ]
+   ],
+   "en": "Drop the head and the ball hits the net."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "Racket head above your hand."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "Racket and arm make a right angle."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "What about a low ball?"
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1386,
     1461
-   ]
+   ],
+   "en": "Bend your knees. The flag stays up."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "Still wrist, still flag."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "Tie a ribbon to the racket head."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "Ten balls. Never let it drop."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "\"The head is above my hand.\""
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "Keep the flag up."
   }
  ],
  "labels": [
@@ -317,7 +330,7 @@
    47.5
   ]
  ],
- "ig": "截擊一直掛網，先看你的拍頭。\n\n把拍頭當成一面旗子：不能碰地。\n拍頭一掉到手的下面，拍面就晃，球就往下。\n\n1. 拍頭比手高，拍子和手臂大約是直角\n2. 手腕不動，用一小步去推\n3. 球很低的時候，蹲下去，不是把拍頭放下去\n\n今天的練習：拍頭綁一條絲帶，請朋友丟十顆，絲帶每一球都要在手的上面。\n\n你的旗子，掉過幾次？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #截擊",
+ "ig": "截擊一直掛網，先看你的拍頭。\n\n把拍頭當成一面旗子：不能碰地。\n拍頭一掉到手的下面，拍面就晃，球就往下。\n\n1. 拍頭比手高，拍子和手臂大約是直角\n2. 手腕不動，用一小步去推\n3. 球很低的時候，蹲下去，不是把拍頭放下去\n\n今天的練習：拍頭綁一條絲帶，請朋友丟十顆，絲帶每一球都要在手的上面。\n\n你的旗子，掉過幾次？\n\nVolleys going into the net? Check your racket head 🚩 Treat it like a flag that can't touch the ground: above your hand, wrist still, and bend your knees for the low ones. Tie a ribbon on it and hit ten.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #截擊",
  "threads": "截擊一直掛網，通常是拍頭掉到手的下面。\n\n把拍頭當成旗子：不能碰地。\n球低就蹲下去，旗子照樣在上面。\n\n……後來他真的被升上去了。你的旗子掉過幾次？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -336,5 +349,10 @@
    "十球",
    "練習建議，不是研究數字"
   ]
- ]
+ ],
+ "zh": "6c1e0842d426fc6b7a883511565f1ee10fae04d5",
+ "en": {
+  "title": "Volleys hit the net? Keep the head up.",
+  "ig": "Volleys going into the net? Check your racket head 🚩 Treat it like a flag that can't touch the ground: above your hand, wrist still, and bend your knees for the low ones. Tie a ribbon on it and hit ten."
+ }
 }
