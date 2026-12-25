@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Serve all over the place? You forgot this."
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先生，請問去哪裡？",
-   "y": null
+   "y": null,
+   "en": "Where to, sir?"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 2,
    "text": "……隨便。",
-   "y": null
+   "y": null,
+   "en": "…Anywhere."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.25,
    "words": 7,
    "text": "沒想好要發哪裡，",
-   "y": null
+   "y": null,
+   "en": "If you don't pick a spot,"
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 1.8,
    "words": 4,
    "text": "手就會亂。",
-   "y": null
+   "y": null,
+   "en": "your arm gets lost."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第一，先看一個點。",
-   "y": null
+   "y": null,
+   "en": "One: look at your target."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第二，選好哪一種球。",
-   "y": null
+   "y": null,
+   "en": "Two: choose the kind of serve."
   },
   {
    "t": [
@@ -150,7 +157,8 @@
    "y": [
     250,
     318
-   ]
+   ],
+   "en": "Three: only then, bounce the ball."
   },
   {
    "t": [
@@ -161,7 +169,8 @@
    "need": 2.0,
    "words": 6,
    "text": "彈完，就不准改。",
-   "y": null
+   "y": null,
+   "en": "After the bounces, no changes."
   },
   {
    "t": [
@@ -172,7 +181,8 @@
    "need": 1.8,
    "words": 5,
    "text": "這時候想改？",
-   "y": null
+   "y": null,
+   "en": "Want to change now?"
   },
   {
    "t": [
@@ -186,7 +196,8 @@
    "y": [
     628,
     706
-   ]
+   ],
+   "en": "Nope."
   },
   {
    "t": [
@@ -197,7 +208,8 @@
    "need": 1.8,
    "words": 5,
    "text": "抵達目的地。",
-   "y": null
+   "y": null,
+   "en": "You have arrived."
   },
   {
    "t": [
@@ -208,7 +220,8 @@
    "need": 2.5,
    "words": 8,
    "text": "今天就練：先說出來，",
-   "y": null
+   "y": null,
+   "en": "Try this today: say it out loud,"
   },
   {
    "t": [
@@ -219,7 +232,8 @@
    "need": 1.8,
    "words": 3,
    "text": "再發球。",
-   "y": null
+   "y": null,
+   "en": "then serve."
   },
   {
    "t": [
@@ -230,7 +244,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先生，回程去哪裡？",
-   "y": null
+   "y": null,
+   "en": "And the way back, sir?"
   },
   {
    "t": [
@@ -241,7 +256,8 @@
    "need": 1.8,
    "words": 3,
    "text": "……隨便開。",
-   "y": null
+   "y": null,
+   "en": "…Just drive."
   },
   {
    "t": [
@@ -252,7 +268,8 @@
    "need": 1.8,
    "words": 4,
    "text": "先繞一圈。",
-   "y": null
+   "y": null,
+   "en": "One lap first, then."
   }
  ],
  "labels": [
@@ -345,7 +362,7 @@
    36.92
   ]
  ],
- "ig": "發球一直亂飛，可能不是手的問題，是你還沒想好要發去哪🚕\n\n跟坐計程車一樣，沒講地點，車子不會動。\n\n順序是這樣：\n1 先看一個點：外角、身上、還是中路\n2 選好哪一種球：平的、切的、上旋\n3 才開始彈球\n\n彈完就不准改。拋到一半才想換，手一定亂。\n\n今天就練：每一顆先說出來再發。\n「外角，切的！」\n沒中也沒關係，先養成習慣。\n\n你發球前都在想什麼？還是……隨便？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
+ "ig": "發球一直亂飛，可能不是手的問題，是你還沒想好要發去哪🚕\n\n跟坐計程車一樣，沒講地點，車子不會動。\n\n順序是這樣：\n1 先看一個點：外角、身上、還是中路\n2 選好哪一種球：平的、切的、上旋\n3 才開始彈球\n\n彈完就不准改。拋到一半才想換，手一定亂。\n\n今天就練：每一顆先說出來再發。\n「外角，切的！」\n沒中也沒關係，先養成習慣。\n\n你發球前都在想什麼？還是……隨便？\n\nServe flying everywhere? Maybe it's not your arm. You just never told it where to go 🚕 Pick a spot, pick the serve, then bounce the ball. After that, no changes. What's on your mind before you serve?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
  "threads": "發球一直亂飛，先想一下：你有決定要發去哪嗎？\n\n先看一個點，再選哪一種球，然後才彈球。\n彈完就不准改。\n\n今天就練：先說出來再發。「外角，切的！」\n\n你發球前都在想什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -364,5 +381,10 @@
    "彈五下",
    "劇情，彈幾下自己固定就好"
   ]
- ]
+ ],
+ "zh": "e572f1712bddeee1aaf9e85900a320d12aa483d5",
+ "en": {
+  "title": "Serve all over the place? You forgot this.",
+  "ig": "Serve flying everywhere? Maybe it's not your arm. You just never told it where to go 🚕 Pick a spot, pick the serve, then bounce the ball. After that, no changes. What's on your mind before you serve?"
+ }
 }
