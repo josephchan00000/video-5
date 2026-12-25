@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Lefty? Flip everything your coach says."
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1366,
     1473
-   ]
+   ],
+   "en": "Welcome! To the left, please."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     1375,
     1470
-   ]
+   ],
+   "en": "One in ten people is left-handed."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     1370,
     1470
-   ]
+   ],
+   "en": "Whatever the coach says, flip it."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     1370,
     1475
-   ]
+   ],
+   "en": "Facing him? Treat him like a mirror."
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     1370,
     1475
-   ]
+   ],
+   "en": "Filmed from behind? Flip the video."
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     988,
     1476
-   ]
+   ],
+   "en": "Righties grip on 3. Lefties, on 7."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     1175,
     1478
-   ]
+   ],
+   "en": "Forehand: right foot in front."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     1375,
     1470
-   ]
+   ],
+   "en": "Serve from the left and it curves wide."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Welcome… come well."
   }
  ],
  "labels": [
@@ -298,7 +308,7 @@
    47.04
   ]
  ],
- "ig": "用左手拿拍的人，教練教的全部相反。\n\n面對教練的時候最簡單：把他當成鏡子，他哪邊動，你就動哪邊。\n從背後拍的教學影片，左右翻過來再看。\n\n三個地方先記起來：\n正拍握拍：右手握第 3 面，左手握第 7 面。\n正拍站位：右腳在前面。\n發球：從左邊那一格發，球會往外面彎，右手的對手最討厭這一球。\n\n十個人裡面大約有一個用左手。\n\n你身邊打球的左撇子是誰？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #左撇子",
+ "ig": "用左手拿拍的人，教練教的全部相反。\n\n面對教練的時候最簡單：把他當成鏡子，他哪邊動，你就動哪邊。\n從背後拍的教學影片，左右翻過來再看。\n\n三個地方先記起來：\n正拍握拍：右手握第 3 面，左手握第 7 面。\n正拍站位：右腳在前面。\n發球：從左邊那一格發，球會往外面彎，右手的對手最討厭這一球。\n\n十個人裡面大約有一個用左手。\n\n你身邊打球的左撇子是誰？\n\nLeft-handed? Everything your coach says is backward 🪞 Face him and he's a mirror. Three to remember: forehand grip on bevel 7, right foot in front, and serve from the left side so it curves away.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #左撇子",
  "threads": "用左手拿拍，把教練當成鏡子就對了：他哪邊動，你就動哪邊。\n你身邊打球的左撇子是誰？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -313,5 +323,10 @@
    "左手切發球往發球人的右邊彎，從左邊那一格發會把右手對手拉出場外",
    "側旋的方向；左手選手佔優邊外角發球的常見戰術"
   ]
- ]
+ ],
+ "zh": "6bb663556ee64280faa934cfde89ecd8b6baa3fa",
+ "en": {
+  "title": "Lefty? Flip everything your coach says.",
+  "ig": "Left-handed? Everything your coach says is backward 🪞 Face him and he's a mirror. Three to remember: forehand grip on bevel 7, right foot in front, and serve from the left side so it curves away."
+ }
 }
