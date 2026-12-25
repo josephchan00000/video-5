@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Tiebreak! Go all out on point one?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "Don't rush the start of a tiebreak."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1389,
     1471
-   ]
+   ],
+   "en": "Go for a winner first and you give it away."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     113,
     1471
-   ]
+   ],
+   "en": "Take a number: go easy for three points."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "One: just get the serve in."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1381,
     1482
-   ]
+   ],
+   "en": "Two: hit the shot you trust most."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "Three: switching sides? Breathe first."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     231,
     1471
-   ]
+   ],
+   "en": "Today: play three tiebreaks. Nothing else."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "No winners in the first three points."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     50,
     1471
-   ]
+   ],
+   "en": "\"Number three, counter five, please.\""
   }
  ],
  "labels": [
@@ -363,7 +373,7 @@
    42.88
   ]
  ],
- "ig": "搶七，不要一開始就搶。\n\n第一分就想打死，常常是直接送分。\n先抽號碼牌，前三分慢慢來：\n\n一號：發球先求進。\n二號：打你最有把握的那一種。\n三號：換邊的時候，先深呼吸。（搶七每打六分換一次邊）\n\n今天就練：跟朋友只打搶七，三場。\n規則只有一條：前三分，不准打死。\n\n你搶七最常死在哪一分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球搶七 #網球戰術",
+ "ig": "搶七，不要一開始就搶。\n\n第一分就想打死，常常是直接送分。\n先抽號碼牌，前三分慢慢來：\n\n一號：發球先求進。\n二號：打你最有把握的那一種。\n三號：換邊的時候，先深呼吸。（搶七每打六分換一次邊）\n\n今天就練：跟朋友只打搶七，三場。\n規則只有一條：前三分，不准打死。\n\n你搶七最常死在哪一分？\n\nDon't go for a winner on point one of a tiebreak. Take a number 🎫 One: get the serve in. Two: hit the shot you trust most. Three: breathe when you switch sides.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球搶七 #網球戰術",
  "threads": "搶七不是叫你一開始就搶。\n\n一號：發球先求進\n二號：打最有把握的\n三號：換邊先深呼吸\n\n黑手黨也要抽號碼牌。\n\n你搶七最常輸在哪裡？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -386,5 +396,10 @@
    "打三場、前三分不准打死",
    "練習方法，數字是方便記的"
   ]
- ]
+ ],
+ "zh": "f413a46714d75d08435145f22cce1a756cc06bd1",
+ "en": {
+  "title": "Tiebreak! Go all out on point one?",
+  "ig": "Don't go for a winner on point one of a tiebreak. Take a number 🎫 One: get the serve in. Two: hit the shot you trust most. Three: breathe when you switch sides."
+ }
 }

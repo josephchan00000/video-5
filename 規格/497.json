@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Lost three points in a row? Hit pause."
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "Three points gone, and you're speeding up."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "That's when you hit pause."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     1386,
     1476
-   ]
+   ],
+   "en": "The world stops. Only you move."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "The rules give you 25 seconds."
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "Walk back and wipe your face."
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "Don't look at them yet."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Breathe out. Get a new ball."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "Decide where this one's going."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "Try it today: lose two in a row"
   },
   {
    "t": [
@@ -214,7 +224,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "and go touch the back fence."
   },
   {
    "t": [
@@ -228,7 +239,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "OK, hit play."
   },
   {
    "t": [
@@ -242,7 +254,8 @@
    "y": [
     1374,
     1487
-   ]
+   ],
+   "en": "Oops, that's fast-forward."
   }
  ],
  "labels": [
@@ -288,7 +301,7 @@
    49.46
   ]
  ],
- "ig": "連丟三分，最常見的反應是：越打越快，然後第四分也丟了。\n\n其實你手上有遙控器。兩分中間，規則給你 25 秒，按一下暫停：\n\n① 走到後面，拿毛巾擦臉\n② 吐一口氣\n③ 換一顆球\n④ 想好這一球打哪裡，再走回去\n\n今天就練：練習賽只要連丟兩分，就走去摸一下後面的圍欄，再回來打。\n\n你連丟分的時候，是變快還是變慢？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球心理 #網球比賽",
+ "ig": "連丟三分，最常見的反應是：越打越快，然後第四分也丟了。\n\n其實你手上有遙控器。兩分中間，規則給你 25 秒，按一下暫停：\n\n① 走到後面，拿毛巾擦臉\n② 吐一口氣\n③ 換一顆球\n④ 想好這一球打哪裡，再走回去\n\n今天就練：練習賽只要連丟兩分，就走去摸一下後面的圍欄，再回來打。\n\n你連丟分的時候，是變快還是變慢？\n\nLose three in a row and most people speed up, then lose the fourth. You've got a remote ⏸️ The rules give you 25 seconds: wipe your face, breathe out, get a new ball, and pick your target.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球心理 #網球比賽",
  "threads": "連丟三分的時候，先按暫停。\n\n兩分中間有 25 秒：擦臉、吐氣、換一顆球、想好打哪裡，再回去打。\n\n小心不要按到快轉。你連丟分的時候會變快還是變慢？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -311,5 +324,10 @@
    "雙髻鯊按到快轉、帽帽跑出電視",
    "劇情"
   ]
- ]
+ ],
+ "zh": "f413a46714d75d08435145f22cce1a756cc06bd1",
+ "en": {
+  "title": "Lost three points in a row? Hit pause.",
+  "ig": "Lose three in a row and most people speed up, then lose the fourth. You've got a remote ⏸️ The rules give you 25 seconds: wipe your face, breathe out, get a new ball, and pick your target."
+ }
 }
