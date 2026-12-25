@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "拋球進籃子_左手的功課",
- "file": "影片/403_拋球進籃子_左手的功課.mp4",
- "cover": "首圖/403_拋球進籃子_左手的功課.jpg",
- "music": "音軌/403_拋球進籃子_左手的功課_音樂.m4a",
- "sfx": "音軌/403_拋球進籃子_左手的功課_音效.m4a",
- "key": "哪隻手",
+ "name": "拋球穩不穩_放個籃子就知道",
+ "file": "影片/403_拋球穩不穩_放個籃子就知道.mp4",
+ "cover": "首圖/403_拋球穩不穩_放個籃子就知道.jpg",
+ "music": "音軌/403_拋球穩不穩_放個籃子就知道_音樂.m4a",
+ "sfx": "音軌/403_拋球穩不穩_放個籃子就知道_音效.m4a",
+ "key": "放個籃子",
  "size": [
   1080,
   1920
@@ -62,11 +62,12 @@
    ],
    "need": 3.0,
    "words": 10,
-   "text": "發球不穩／是哪隻手的錯？",
+   "text": "拋球穩不穩／放個籃子就知道",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Is your toss steady? Ask a basket"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1372,
     1465
-   ]
+   ],
+   "en": "Shaky serve? Insert one coin."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1367,
     1471
-   ]
+   ],
+   "en": "It only counts in the basket."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1372,
     1465
-   ]
+   ],
+   "en": "Flick your wrist, and the ball goes wild."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1367,
     1471
-   ]
+   ],
+   "en": "Bend your elbow, same thing."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1383,
     1454
-   ]
+   ],
+   "en": "Basket: 30 cm in front of your toes."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1376,
     1461
-   ]
+   ],
+   "en": "Don't bend your elbow or your wrist."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1372,
     1465
-   ]
+   ],
+   "en": "Your arm is an elevator. Slowly up."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     904,
     1461
-   ]
+   ],
+   "en": "Let go at eye level."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1385,
     1452
-   ]
+   ],
+   "en": "At least 30 cm above your racket's reach."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1383,
     1454
-   ]
+   ],
+   "en": "Today: get 15 out of 20 in."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1365,
     1472
-   ]
+   ],
+   "en": "Fourteen, and out of balls."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1365,
     1472
-   ]
+   ],
+   "en": "Time's up. Fifteen."
   }
  ],
  "labels": [
@@ -298,7 +311,7 @@
    52.58
   ]
  ],
- "ig": "發球不穩，很多時候是拋球那隻手的錯🏀\n\n練法很像投籃機：\n找一個籃子（或桶子），放在腳尖前面三十公分。\n站好發球姿勢，把球拋起來，讓它自己掉進去。\n\n1 手肘、手腕都不要彎\n2 手像電梯，慢慢往上\n3 到眼睛這麼高才放開\n4 高度至少超過拍子伸直再高三十公分\n\n今天就練：二十顆，進十五顆才算會拋。\n\n球用完了怎麼辦？柳橙也可以。\n\n你二十顆能進幾顆？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
+ "ig": "發球不穩，很多時候是拋球那隻手的錯🏀\n\n練法很像投籃機：\n找一個籃子（或桶子），放在腳尖前面三十公分。\n站好發球姿勢，把球拋起來，讓它自己掉進去。\n\n1 手肘、手腕都不要彎\n2 手像電梯，慢慢往上\n3 到眼睛這麼高才放開\n4 高度至少超過拍子伸直再高三十公分\n\n今天就練：二十顆，進十五顆才算會拋。\n\n球用完了怎麼辦？柳橙也可以。\n\n你二十顆能進幾顆？\n\nPut a basket 30 cm in front of your toes and let your toss drop in 🏀 No elbow, no wrist, just an elevator arm that lets go at eye level. Get 15 out of 20.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
  "threads": "發球不穩，先練拋球那隻手。\n\n籃子放腳尖前面三十公分，拋起來讓球自己掉進去。\n手肘手腕不要彎，到眼睛這麼高才放開。\n二十顆進十五顆才算過關。\n\n你能進幾顆？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -321,5 +334,10 @@
    "柳橙",
    "劇情"
   ]
- ]
+ ],
+ "zh": "cb5595631d382653bff760781a5d8c0208816e05",
+ "en": {
+  "title": "Is your toss steady? Ask a basket",
+  "ig": "Put a basket 30 cm in front of your toes and let your toss drop in 🏀 No elbow, no wrist, just an elevator arm that lets go at eye level. Get 15 out of 20."
+ }
 }
