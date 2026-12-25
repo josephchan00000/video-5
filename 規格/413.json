@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Two bounces. Why is it still in play?"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1360,
     1472
-   ]
+   ],
+   "en": "The ball bounces once."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     1360,
     1469
-   ]
+   ],
+   "en": "Twice. So she won?"
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     1369,
     1459
-   ]
+   ],
+   "en": "In wheelchair tennis, two bounces are fine."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     731,
     1464
-   ]
+   ],
+   "en": "The first one has to land in."
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     1145,
     1464
-   ]
+   ],
+   "en": "The second can even land out."
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     1364,
     1464
-   ]
+   ],
+   "en": "They push with a racket in hand."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     1360,
     1467
-   ]
+   ],
+   "en": "Wheels can't roll sideways."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     1364,
     1464
-   ]
+   ],
+   "en": "So they take a wide curve."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     1369,
     1459
-   ]
+   ],
+   "en": "Hit it back before the third bounce."
   },
   {
    "t": [
@@ -214,7 +224,8 @@
    "y": [
     1360,
     1467
-   ]
+   ],
+   "en": "Two for him, one for you."
   },
   {
    "t": [
@@ -228,7 +239,8 @@
    "y": [
     1360,
     1469
-   ]
+   ],
+   "en": "Two is just right."
   }
  ],
  "labels": [
@@ -282,7 +294,7 @@
    49.46
   ]
  ],
- "ig": "球彈了兩下，她開始慶祝。\n結果，還沒完。\n\n輪椅網球的規則幾乎跟一般網球一樣：\n場地一樣大、網子一樣高、球也一樣。\n只有一個地方不同：可以落地兩下。\n\n第一下要在界內。\n第二下落在場外也沒關係，\n第三下以前打回去就算。\n\n他們的手要拿拍，還要推輪子。\n輪子不能橫著走，所以每一球都在繞彎。\n\n想一起打？他兩下，你一下，一塊場地就夠了。\n\n你看過現場的輪椅網球嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #輪椅網球 #網球教學",
+ "ig": "球彈了兩下，她開始慶祝。\n結果，還沒完。\n\n輪椅網球的規則幾乎跟一般網球一樣：\n場地一樣大、網子一樣高、球也一樣。\n只有一個地方不同：可以落地兩下。\n\n第一下要在界內。\n第二下落在場外也沒關係，\n第三下以前打回去就算。\n\n他們的手要拿拍，還要推輪子。\n輪子不能橫著走，所以每一球都在繞彎。\n\n想一起打？他兩下，你一下，一塊場地就夠了。\n\n你看過現場的輪椅網球嗎？\n\nWheelchair tennis: same court, same net, same ball. One difference: two bounces are allowed, and the second can land outside the court 🎾\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #輪椅網球 #網球教學",
  "threads": "輪椅網球，球可以落地兩下。\n\n第二下掉到場外也算，第三下以前打回去就好。\n場地、網子、球，全部跟我們一樣。\n\n一起打也行：他兩下，你一下。\n\n所以不要太早慶祝。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -305,5 +317,10 @@
    "輪子不能橫著走，所以繞彎",
    "輪子只能往前後滾的幾何道理；片裡的路線是示意"
   ]
- ]
+ ],
+ "zh": "b03c6a1d84799097b16a32e74cf22d675d0b283f",
+ "en": {
+  "title": "Two bounces. Why is it still in play?",
+  "ig": "Wheelchair tennis: same court, same net, same ball. One difference: two bounces are allowed, and the second can land outside the court 🎾"
+ }
 }
