@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Where to aim your return? Not the corner"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1395,
     1489
-   ]
+   ],
+   "en": "In darts, the bullseye isn't the top score."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1395,
     1489
-   ]
+   ],
+   "en": "On a return, the corner isn't either."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1390,
     1496
-   ]
+   ],
+   "en": "Aim for the corner: 5 in 10 go in."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1390,
     1496
-   ]
+   ],
+   "en": "Aim deep middle: 9 in 10."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1390,
     1496
-   ]
+   ],
+   "en": "Hit the corner: he gets angles, you run."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1390,
     1497
-   ]
+   ],
+   "en": "Hit the middle: smaller angles."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1395,
     1489
-   ]
+   ],
+   "en": "Short swing, right at his feet."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     617,
     703
-   ]
+   ],
+   "en": "Today: put a towel deep in the middle."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     608,
     712
-   ]
+   ],
+   "en": "Eight at the towel, two elsewhere."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1390,
     1498
-   ]
+   ],
+   "en": "Ninety points."
   }
  ],
  "labels": [
@@ -377,7 +388,7 @@
    46.25
   ]
  ],
- "ig": "接發球瞄哪裡？不是角落🎯\n\n丟飛鏢，靶心 50 分，最高分其實在別的地方。\n接發球也一樣，最好的地方不是角落，是中間深處。\n\n同樣的手、同樣會歪：\n瞄角落，十顆進五顆。\n瞄中間深處，十顆進九顆。\n\n而且球落在中間，他要打斜的，角度也變小，你少跑一大步。\n\n怎麼做：\n① 拉拍短短的，往前送就好\n② 目標是他的腳邊\n③ 八顆打中間，兩顆換地方，他才猜不到\n\n今天就練：在對面底線前面一公尺多，放一條毛巾，接十顆。\n\n你接發球，都瞄哪裡？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #接發球",
+ "ig": "接發球瞄哪裡？不是角落🎯\n\n丟飛鏢，靶心 50 分，最高分其實在別的地方。\n接發球也一樣，最好的地方不是角落，是中間深處。\n\n同樣的手、同樣會歪：\n瞄角落，十顆進五顆。\n瞄中間深處，十顆進九顆。\n\n而且球落在中間，他要打斜的，角度也變小，你少跑一大步。\n\n怎麼做：\n① 拉拍短短的，往前送就好\n② 目標是他的腳邊\n③ 八顆打中間，兩顆換地方，他才猜不到\n\n今天就練：在對面底線前面一公尺多，放一條毛巾，接十顆。\n\n你接發球，都瞄哪裡？\n\nIn darts, the bullseye isn't the highest score. On returns, it isn't the corner either 🎯 Aim deep down the middle: far more go in, and you run less.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #接發球",
  "threads": "接發球瞄哪裡？不是角落🎯\n\n同樣的手、同樣會歪：\n瞄角落，十顆進五顆；瞄中間深處，進九顆。\n而且他站中間，斜的角度變小，你少跑一大步。\n\n短短一揮，送到他腳邊。\n八顆打中間，兩顆換地方。\n\n你接發球都瞄哪裡？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -400,5 +411,10 @@
    "飛鏢：靶心 50 分，三倍 20 是 60 分",
    "標準飛鏢靶的分數；Tibshirani、Price、Taylor 2011（JRSS A〈A Statistician Plays Darts〉）：該瞄哪裡，要看你丟得多準"
   ]
- ]
+ ],
+ "zh": "119647484170db902d2af7698510aa9a4e766acc",
+ "en": {
+  "title": "Where to aim your return? Not the corner",
+  "ig": "In darts, the bullseye isn't the highest score. On returns, it isn't the corner either 🎯 Aim deep down the middle: far more go in, and you run less."
+ }
 }

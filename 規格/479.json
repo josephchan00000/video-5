@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Won the coin toss? Don't rush to serve"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "You won the toss. Now what?"
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "You have four choices."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "Everyone just hits \"serve.\""
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1327,
     1428
-   ]
+   ],
+   "en": "Sun in your face. Double fault."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1327,
     1428
-   ]
+   ],
+   "en": "Strong sun or wind? Pick a side."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1327,
     1428
-   ]
+   ],
+   "en": "Sun behind you. Best seat first."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "Serve not warm yet? Receive."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Check three things first."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "The sun, the wind, your serve."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1327,
     1428
-   ]
+   ],
+   "en": "…A mushroom sat in front of me."
   }
  ],
  "labels": [
@@ -286,7 +297,7 @@
    50.25
   ]
  ],
- "ig": "贏了銅板，你都選什麼？🎟️\n\n其實有四種可以選：\n① 先發　② 先接　③ 選邊　④ 叫對方先選\n\n大家都只會按「先發」。但是上場前看三件事，會更划算：\n\n☀️ 太陽：很刺眼就選邊，讓自己先背對太陽\n🍃 風：很大也可以選邊\n🎾 你的發球：還沒熱、不穩，就選先接\n\n小提醒：發球接球和選邊，只能選一個，另一個是對方選。\n\n……前面坐了一個香菇🍄\n\n你上一次贏銅板，選了什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球規則",
+ "ig": "贏了銅板，你都選什麼？🎟️\n\n其實有四種可以選：\n① 先發　② 先接　③ 選邊　④ 叫對方先選\n\n大家都只會按「先發」。但是上場前看三件事，會更划算：\n\n☀️ 太陽：很刺眼就選邊，讓自己先背對太陽\n🍃 風：很大也可以選邊\n🎾 你的發球：還沒熱、不穩，就選先接\n\n小提醒：發球接球和選邊，只能選一個，另一個是對方選。\n\n……前面坐了一個香菇🍄\n\n你上一次贏銅板，選了什麼？\n\nWon the coin toss? You actually have four choices, and \"serve\" isn't always the best one 🎟️ Check the sun, the wind, and your own serve first.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球規則",
  "threads": "贏了銅板，不要馬上說「先發」。\n\n太陽大、風大，就選邊。\n發球還沒熱，就先接。\n都沒差，叫對方先選也可以。\n\n先選的人，要知道哪個位子好。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -305,5 +316,10 @@
    "太陽一定在底線那頭",
    "示意：實際要看球場方向"
   ]
- ]
+ ],
+ "zh": "cfc1a5035cbb074c3edd864794cfd8bc4e1cf63b",
+ "en": {
+  "title": "Won the coin toss? Don't rush to serve",
+  "ig": "Won the coin toss? You actually have four choices, and \"serve\" isn't always the best one 🎟️ Check the sun, the wind, and your own serve first."
+ }
 }
