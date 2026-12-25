@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "從挨打變成打人：先換檔",
- "file": "影片/475_從挨打變成打人：先換檔.mp4",
- "cover": "首圖/475_從挨打變成打人：先換檔.jpg",
- "music": "音軌/475_從挨打變成打人：先換檔_音樂.m4a",
- "sfx": "音軌/475_從挨打變成打人：先換檔_音效.m4a",
- "key": "哪一檔",
+ "name": "一直挨打_先打一顆又高又深",
+ "file": "影片/475_一直挨打_先打一顆又高又深.mp4",
+ "cover": "首圖/475_一直挨打_先打一顆又高又深.jpg",
+ "music": "音軌/475_一直挨打_先打一顆又高又深_音樂.m4a",
+ "sfx": "音軌/475_一直挨打_先打一顆又高又深_音效.m4a",
+ "key": "又高又深",
  "size": [
   1080,
   1920
@@ -62,11 +62,12 @@
    ],
    "need": 3.75,
    "words": 13,
-   "text": "從挨打變成打人／你少了哪一檔？",
+   "text": "一直挨打？／先打一顆又高又深",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Under attack? First, one high, deep ball"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1372,
     1476
-   ]
+   ],
+   "en": "Pulled off the court. Just save it."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "First gear straight to fifth!"
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "Stalled."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "You skipped the gear in the middle."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1377,
     1470
-   ]
+   ],
+   "en": "Third gear: one meter over the net."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1372,
     1476
-   ]
+   ],
+   "en": "Hit it deep and win back your spot."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1372,
     1476
-   ]
+   ],
+   "en": "A short ball? Now go to fifth."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1377,
     1470
-   ]
+   ],
+   "en": "Pulled wide? High and deep first."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "…It stalled."
   }
  ],
  "labels": [
@@ -279,7 +289,7 @@
    44.29
   ]
  ],
- "ig": "被拉到場外，還想一拍打死他？\n那是一檔直接跳五檔，會熄火🚗\n\n中間要有一檔：不輸也不贏的球。\n\n被拉開的時候，先打高、打深。\n高過網大概一公尺，落在底線附近。\n他往後退，你就有時間跑回中間。\n\n等他回了一顆短的，再上五檔。\n\n今天就練：從場外開始，\n第一顆只准打高打深，第二顆才可以進攻。\n\n你最常在哪一檔熄火？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球戰術 #網球教學",
+ "ig": "被拉到場外，還想一拍打死他？\n那是一檔直接跳五檔，會熄火🚗\n\n中間要有一檔：不輸也不贏的球。\n\n被拉開的時候，先打高、打深。\n高過網大概一公尺，落在底線附近。\n他往後退，你就有時間跑回中間。\n\n等他回了一顆短的，再上五檔。\n\n今天就練：從場外開始，\n第一顆只准打高打深，第二顆才可以進攻。\n\n你最常在哪一檔熄火？\n\nPulled off the court and still going for the winner? That's first gear straight to fifth, and you stall 🚗 There's a gear in between. Hit it high and deep, about a meter over the net, and get back to the middle. When they send a short one, go to fifth. In which gear do you stall most?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球戰術 #網球教學",
  "threads": "從防守一拍變進攻，很容易熄火。\n\n中間那一檔：打高、打深，高過網一公尺。\n他退，你回中間，等短球再打。\n\n你是不是也常常一檔跳五檔？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -294,5 +304,10 @@
    "被拉開先打高打深，爭取回位時間",
    "Big Tennis〈Match Strategy〉：高而深的球給你時間回位，把這一分重設成平手"
   ]
- ]
+ ],
+ "zh": "e8109c8f78b519d9764432e50f06477708e58230",
+ "en": {
+  "title": "Under attack? First, one high, deep ball",
+  "ig": "Pulled off the court and still going for the winner? That's first gear straight to fifth, and you stall 🚗 There's a gear in between. Hit it high and deep, about a meter over the net, and get back to the middle. When they send a short one, go to fifth. In which gear do you stall most?"
+ }
 }
