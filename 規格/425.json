@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "網球教室_接發球先求接進去",
- "file": "影片/425_網球教室_接發球先求接進去.mp4",
- "cover": "首圖/425_網球教室_接發球先求接進去.jpg",
- "music": "音軌/425_網球教室_接發球先求接進去_音樂.m4a",
- "sfx": "音軌/425_網球教室_接發球先求接進去_音效.m4a",
- "key": "先開門",
+ "name": "接發球一直丟分_先打中間就好",
+ "file": "影片/425_接發球一直丟分_先打中間就好.mp4",
+ "cover": "首圖/425_接發球一直丟分_先打中間就好.jpg",
+ "music": "音軌/425_接發球一直丟分_先打中間就好_音樂.m4a",
+ "sfx": "音軌/425_接發球一直丟分_先打中間就好_音效.m4a",
+ "key": "打中間",
  "size": [
   1080,
   1920
@@ -62,11 +62,12 @@
    ],
    "need": 3.5,
    "words": 12,
-   "text": "接發球一直丟分？／先開門再說",
+   "text": "接發球一直丟分？／先打中間就好",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Losing points on the return? Aim middle."
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "His serve is the doorbell."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Going for a winner?"
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "There goes the door."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Just open the door."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "Block it back softly."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "Get it in and you win almost half."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1373,
     1474
-   ]
+   ],
+   "en": "Miss it and you win zero."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Hit it down the middle."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "Hit it deeper."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "Clear the net by one meter."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "Today: return ten serves."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Eight in is plenty."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1386,
     1463
-   ]
+   ],
+   "en": "\"Your break point. Please sign here.\""
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "Coming, coming."
   }
  ],
  "labels": [
@@ -385,7 +400,7 @@
    48.0
   ]
  ],
- "ig": "接發球，先求接進去。\n\n很多人接發球就想一拍打死，結果門都還沒開，分就沒了。\n\n職業前十名接第一發，只要球有接進場內，就能拿下大約 46% 的分數，快要一半。\n接不進去，就是 0%。\n\n目標只有三個：\n1. 打中間\n2. 打深一點\n3. 高過網子一公尺\n\n今天的練習：請朋友發十顆，不求漂亮，八顆有進就過關。\n\n你十顆能接進幾顆？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #接發球",
+ "ig": "接發球，先求接進去。\n\n很多人接發球就想一拍打死，結果門都還沒開，分就沒了。\n\n職業前十名接第一發，只要球有接進場內，就能拿下大約 46% 的分數，快要一半。\n接不進去，就是 0%。\n\n目標只有三個：\n1. 打中間\n2. 打深一點\n3. 高過網子一公尺\n\n今天的練習：請朋友發十顆，不求漂亮，八顆有進就過關。\n\n你十顆能接進幾顆？\n\nA return isn't a winner, it's answering the door 🔔 When top-ten players get a first serve back in play, they win about 46% of those points. Miss it and it's 0%. Aim middle, deep, one meter over the net.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #接發球",
  "threads": "接發球別想一拍打死，先開門就好。\n\n職業前十名接第一發，球有進場就有 46% 的機會拿分。\n接不進去就是 0。\n\n破發點就在門口，你十顆能接進幾顆？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -404,5 +419,10 @@
    "接十顆進八顆",
    "練習建議，不是研究數字"
   ]
- ]
+ ],
+ "zh": "dcc99bfbea00fec247f9057b01c066c854c45713",
+ "en": {
+  "title": "Losing points on the return? Aim middle.",
+  "ig": "A return isn't a winner, it's answering the door 🔔 When top-ten players get a first serve back in play, they win about 46% of those points. Miss it and it's 0%. Aim middle, deep, one meter over the net."
+ }
 }
