@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Three months off. How long on day one?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Three months, no tennis."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Battery: one percent."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1407,
     1501
-   ]
+   ],
+   "en": "First day back, he plays three hours."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Next day, he can't get up."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Day one: charge slowly."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Forty minutes, then stop."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1407,
     1497
-   ]
+   ],
+   "en": "Start near the net. Hit easy."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Then move back."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "No big serves today."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "Next day, check what hurts."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "If nothing hurts, do a bit more."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Charge it slowly"
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "and the battery lasts longer."
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Battery level:"
   },
   {
    "t": [
@@ -276,7 +291,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "twelve percent."
   }
  ],
  "labels": [
@@ -340,7 +356,7 @@
    48.88
   ]
  ],
- "ig": "三個月沒打球，第一天打多久？四十分鐘就好。\n\n身體跟手機一樣，沒電的時候要慢慢充。\n第一天先站近一點、輕輕打，再退到底線，大力發球先不要。\n隔天看看肩膀、手肘、膝蓋、小腿哪裡痛，都不痛，下次再多打一點。\n\n醫院給久沒運動的人的建議是：從三十分鐘開始，前兩個禮拜每次不要超過一小時。\n\n一回來就打三小時的人，下次常常又是三個月後。\n本來就有受傷，或是痛了好幾天沒好，先去看醫生。\n\n你最久停過多久沒打球？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #暖身 #網球教學",
+ "ig": "三個月沒打球，第一天打多久？四十分鐘就好。\n\n身體跟手機一樣，沒電的時候要慢慢充。\n第一天先站近一點、輕輕打，再退到底線，大力發球先不要。\n隔天看看肩膀、手肘、膝蓋、小腿哪裡痛，都不痛，下次再多打一點。\n\n醫院給久沒運動的人的建議是：從三十分鐘開始，前兩個禮拜每次不要超過一小時。\n\n一回來就打三小時的人，下次常常又是三個月後。\n本來就有受傷，或是痛了好幾天沒好，先去看醫生。\n\n你最久停過多久沒打球？\n\nThree months without tennis? Make day one 40 minutes 🔋 Start close to the net, hit easy, save the big serves. If nothing hurts the next day, do a little more next time.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #暖身 #網球教學",
  "threads": "三個月沒打球，第一天打多久？\n\n四十分鐘就好，輕輕打，先不要大力發球。\n\n我上次一回來打三小時，隔天是用滾的下床。\n\n目前電量，百分之十二。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -363,5 +379,10 @@
    "「再多一點」加多少",
    "看自己的身體，沒有固定數字"
   ]
- ]
+ ],
+ "zh": "43d85840e2940a486e4d11918fe18c7acc75e8e3",
+ "en": {
+  "title": "Three months off. How long on day one?",
+  "ig": "Three months without tennis? Make day one 40 minutes 🔋 Start close to the net, hit easy, save the big serves. If nothing hurts the next day, do a little more next time."
+ }
 }
