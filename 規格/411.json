@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "New to tennis? How long until you rally?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 3.0,
    "words": 10,
    "text": "大人學網球，多久能對打？",
-   "y": null
+   "y": null,
+   "en": "Starting as an adult: when can you rally?"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.75,
    "words": 9,
    "text": "第一天就全場用力打？",
-   "y": null
+   "y": null,
+   "en": "Full court, full power on day one?"
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.0,
    "words": 6,
    "text": "整堂都在撿球。",
-   "y": null
+   "y": null,
+   "en": "You'll just be picking up balls."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 2.75,
    "words": 9,
    "text": "頭三堂，小場地、慢的球。",
-   "y": null
+   "y": null,
+   "en": "Lessons 1 to 3: small court, slow balls."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 2.75,
    "words": 9,
    "text": "今天就練：站近慢慢打。",
-   "y": null
+   "y": null,
+   "en": "Try today: stand close, hit slowly."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 2.0,
    "words": 6,
    "text": "看起來沒進步。",
-   "y": null
+   "y": null,
+   "en": "It looks like nothing's happening."
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 2.0,
    "words": 6,
    "text": "其實底下在長。",
-   "y": null
+   "y": null,
+   "en": "But it's growing underneath."
   },
   {
    "t": [
@@ -161,7 +169,8 @@
    "y": [
     1123,
     1198
-   ]
+   ],
+   "en": "Lessons 4 to 6: move back a bit."
   },
   {
    "t": [
@@ -175,7 +184,8 @@
    "y": [
     1129,
     1210
-   ]
+   ],
+   "en": "Then practice at the net."
   },
   {
    "t": [
@@ -189,7 +199,8 @@
    "y": [
     1109,
     1196
-   ]
+   ],
+   "en": "Lessons 7 to 10: the full court."
   },
   {
    "t": [
@@ -200,7 +211,8 @@
    "need": 1.8,
    "words": 4,
    "text": "發球、算分。",
-   "y": null
+   "y": null,
+   "en": "Serving and scoring."
   },
   {
    "t": [
@@ -211,7 +223,8 @@
    "need": 2.25,
    "words": 7,
    "text": "一個禮拜練兩次，",
-   "y": null
+   "y": null,
+   "en": "Practice twice a week,"
   },
   {
    "t": [
@@ -222,7 +235,8 @@
    "need": 2.75,
    "words": 9,
    "text": "三個月左右，能來回打。",
-   "y": null
+   "y": null,
+   "en": "and in about three months you can rally."
   },
   {
    "t": [
@@ -233,7 +247,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第九十天，過網了。",
-   "y": null
+   "y": null,
+   "en": "Day 90. Over the net."
   },
   {
    "t": [
@@ -244,7 +259,8 @@
    "need": 1.8,
    "words": 4,
    "text": "再種一顆。",
-   "y": null
+   "y": null,
+   "en": "Let's plant another."
   }
  ],
  "labels": [],
@@ -278,7 +294,7 @@
    49.42
   ]
  ],
- "ig": "大人才開始學網球，多久能跟人對打🌱\n\n一個禮拜練兩次，大概三個月就能慢慢來回打。\n\n前十堂課可以這樣排：\n1～3 堂　站近一點，用慢的球，先會來回\n4～6 堂　退後一點，開始練網前\n7～10 堂　打全場，學發球、算分\n\n很多人第一天就站到底線用力打，整堂都在撿球，然後就不來了。\n\n前面幾個禮拜會覺得自己沒進步，其實底下在長。\n\n今天就能練：兩個人都站近一點，慢慢打，看能來回幾下。\n\n你從開始學到第一次跟人對打，花了多久？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #成人網球",
+ "ig": "大人才開始學網球，多久能跟人對打🌱\n\n一個禮拜練兩次，大概三個月就能慢慢來回打。\n\n前十堂課可以這樣排：\n1～3 堂　站近一點，用慢的球，先會來回\n4～6 堂　退後一點，開始練網前\n7～10 堂　打全場，學發球、算分\n\n很多人第一天就站到底線用力打，整堂都在撿球，然後就不來了。\n\n前面幾個禮拜會覺得自己沒進步，其實底下在長。\n\n今天就能練：兩個人都站近一點，慢慢打，看能來回幾下。\n\n你從開始學到第一次跟人對打，花了多久？\n\nStarting tennis as an adult? Stand close, use slow balls, practice twice a week, and you'll be rallying in about three months. 🌱\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #成人網球",
  "threads": "大人學網球，多久能跟人對打？\n\n一個禮拜兩次，大概三個月。\n\n前三堂站近一點、用慢的球；\n四到六堂退後一點、練網前；\n七到十堂打全場、學發球算分。\n\n你花了多久？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -297,5 +313,10 @@
    "球會發芽",
    "劇情"
   ]
- ]
+ ],
+ "zh": "2420fa76d413c2b774fc7e76a8668d1e44d655ac",
+ "en": {
+  "title": "New to tennis? How long until you rally?",
+  "ig": "Starting tennis as an adult? Stand close, use slow balls, practice twice a week, and you'll be rallying in about three months. 🌱"
+ }
 }
