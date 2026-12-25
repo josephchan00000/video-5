@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "No tape measure? Use two rackets"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1400,
     1505
-   ]
+   ],
+   "en": "Day three. No ruler."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1401,
     1508
-   ]
+   ],
+   "en": "All I have is two rackets."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1400,
     1505
-   ]
+   ],
+   "en": "Something's off with this net."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1411,
     1498
-   ]
+   ],
+   "en": "Net too high? You'll keep hitting it."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1400,
     1509
-   ]
+   ],
+   "en": "Stand the first one up."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1414,
     1495
-   ]
+   ],
+   "en": "Lay the second one's head on top, sideways."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1400,
     1505
-   ]
+   ],
+   "en": "The net is way too high."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1407,
     1502
-   ]
+   ],
+   "en": "Pull down the center strap."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1400,
     1509
-   ]
+   ],
+   "en": "Same height? Perfect."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1401,
     1508
-   ]
+   ],
+   "en": "Measure once before you play."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1401,
     1508
-   ]
+   ],
+   "en": "Still in the net? That's on you."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1401,
     1508
-   ]
+   ],
+   "en": "Tonight, we play right here."
   }
  ],
  "labels": [
@@ -313,7 +326,7 @@
    46.83
   ]
  ],
- "ig": "沒有尺，怎麼量網子？用兩支球拍。\n\n第一支，靠著網子中間那條白帶子立起來。\n第二支，拍頭側著，放在第一支上面。\n兩個加起來差不多 91 公分，就是網子中間該有的高度。\n\n比你的網子低一截？把中間的帶子往下拉緊，拉到一樣高。\n\n一般成人拍長 68.6 公分，拍頭寬大約 23 公分。大拍面的拍子會寬一點，網子比拍子低一根手指也算正常。\n\n開打前量一次，十秒鐘。量完再掛網，就只能怪自己了。\n\n你們球場的網子，有人量過嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網子高度 #網球教學",
+ "ig": "沒有尺，怎麼量網子？用兩支球拍。\n\n第一支，靠著網子中間那條白帶子立起來。\n第二支，拍頭側著，放在第一支上面。\n兩個加起來差不多 91 公分，就是網子中間該有的高度。\n\n比你的網子低一截？把中間的帶子往下拉緊，拉到一樣高。\n\n一般成人拍長 68.6 公分，拍頭寬大約 23 公分。大拍面的拍子會寬一點，網子比拍子低一根手指也算正常。\n\n開打前量一次，十秒鐘。量完再掛網，就只能怪自己了。\n\n你們球場的網子，有人量過嗎？\n\nNo tape measure? Stand one racket up by the center strap and lay the head of a second one on top, sideways. That's about 91 cm, just right for the middle of the net 🎾\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網子高度 #網球教學",
  "threads": "沒有尺，怎麼量網子？\n\n一支球拍立起來，另一支的拍頭側著放上去，差不多就是 91 公分。\n\n我們球場量完發現高了一截。\n\n原來之前掛網的，有幾顆不是我的錯。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -336,5 +349,10 @@
    "中間的帶子拉緊，網子中間就會變低",
    "ITF Rules of Tennis, Rule 1；Tennis Australia, Nets information sheet"
   ]
- ]
+ ],
+ "zh": "b708b95ca581ca1fc89c24d7885853b2f98fd901",
+ "en": {
+  "title": "No tape measure? Use two rackets",
+  "ig": "No tape measure? Stand one racket up by the center strap and lay the head of a second one on top, sideways. That's about 91 cm, just right for the middle of the net 🎾"
+ }
 }
