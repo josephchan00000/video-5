@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Pinned in the corner? Remember 3 words."
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "You're stuck in the corner."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Go for it, and it usually hits the net."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Defend with three words."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     20,
     1478
-   ]
+   ],
+   "en": "High: 3 meters over the net."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "While it's in the air, you recover."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "Deep: near the baseline."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "They have to keep backing up."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Aim wide, and they get a big angle."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     20,
     1478
-   ]
+   ],
+   "en": "Aim middle, and they get none."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Make them hit one more ball,"
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "and they might miss it."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "Try this: put down a target ring."
   },
   {
    "t": [
@@ -252,7 +265,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Ten balls, all in, nice and high."
   },
   {
    "t": [
@@ -266,7 +280,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "They've gone home for dinner."
   }
  ],
  "labels": [
@@ -367,7 +382,7 @@
    50.67
   ]
  ],
- "ig": "被打到角落，還想一拍打死對方？\n\n通常就是掛網。\n\n守城三個字：\n高：過網三公尺，球在飛，你才跑得回來\n深：落在底線前面，他只能往後退\n中：打中間，他就沒有角度\n\n撐住這一球，他就要再打一球，也就多一次失誤的機會。\n\n今天練：對面底線前放一個圈，十顆都要高高進去。\n\n你被打到角落的時候，都怎麼打？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球戰術",
+ "ig": "被打到角落，還想一拍打死對方？\n\n通常就是掛網。\n\n守城三個字：\n高：過網三公尺，球在飛，你才跑得回來\n深：落在底線前面，他只能往後退\n中：打中間，他就沒有角度\n\n撐住這一球，他就要再打一球，也就多一次失誤的機會。\n\n今天練：對面底線前放一個圈，十顆都要高高進去。\n\n你被打到角落的時候，都怎麼打？\n\nPinned in the corner? Don't go for the winner 🏰 High, 3 meters over the net. Deep, near the baseline. Middle, so they have no angle. Make them hit one more ball. What do you do in the corner?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球戰術",
  "threads": "被打到角落，不要硬拚。\n\n打高、打深、打中間，先跑回來再說。\n\n讓他多打一球，他就多一次失誤的機會。\n\n你球友裡面誰最會撐？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -382,5 +397,10 @@
    "打深會把對手推後面、角度變小",
    "on.com：Tennis Strategy"
   ]
- ]
+ ],
+ "zh": "9eb6b35a5074388fbb22e9016921088dd2f59c4b",
+ "en": {
+  "title": "Pinned in the corner? Remember 3 words.",
+  "ig": "Pinned in the corner? Don't go for the winner 🏰 High, 3 meters over the net. Deep, near the baseline. Middle, so they have no angle. Make them hit one more ball. What do you do in the corner?"
+ }
 }
