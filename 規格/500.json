@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Next match, don't try to win"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Today, don't try to win."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Try to collect ten stamps."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     962,
     1497
-   ]
+   ],
+   "en": "One meter over the net: one stamp."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     786,
     1500
-   ]
+   ],
+   "en": "Too low? No stamp."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1407,
     1485
-   ]
+   ],
+   "en": "As they hit it, do a split step."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "If you hopped, one stamp."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "Do these two on every ball."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "Lose the point, and you still get a stamp."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "One stamp at a time."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Winning depends on your opponent."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "These two depend only on you."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "One stamp to go."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "One more hop."
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "What will you collect today?"
   }
  ],
  "labels": [
@@ -318,7 +333,7 @@
    43.29
   ]
  ],
- "ig": "下一場球，先不要想贏。給自己一張集點卡📇\n\n✔ 球過網一公尺以上：蓋一章\n✔ 對手打球那一下，自己有分腳跳開：蓋一章\n\n集滿十章，今天就算贏。\n輸掉的那一分，也可以有章。\n\n贏不贏要看對手，這兩件只看你自己。奇怪的是，只看自己的時候，通常也比較會贏。\n\n你今天，要集什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球比賽",
+ "ig": "下一場球，先不要想贏。給自己一張集點卡📇\n\n✔ 球過網一公尺以上：蓋一章\n✔ 對手打球那一下，自己有分腳跳開：蓋一章\n\n集滿十章，今天就算贏。\n輸掉的那一分，也可以有章。\n\n贏不贏要看對手，這兩件只看你自己。奇怪的是，只看自己的時候，通常也比較會贏。\n\n你今天，要集什麼？\n\nNext match, don't try to win. Give yourself a stamp card 📇 One stamp when your ball clears the net by a meter, one stamp when you split step as they hit. Ten stamps, and today is a win. The funny thing is, that's usually when you win for real. What will you collect today?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球比賽",
  "threads": "下一場球先不要想贏，集十章就好。\n\n球過網一公尺，一章。\n對手打球那一下有分腳跳開，一章。\n\n輸掉的那一分也可以有章。你今天，要集什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -333,5 +348,10 @@
    "五格加五格＝十章",
    "片子裡集點卡的格數"
   ]
- ]
+ ],
+ "zh": "e7aa31092c032ca2a41e4c5c028b42a123e561c9",
+ "en": {
+  "title": "Next match, don't try to win",
+  "ig": "Next match, don't try to win. Give yourself a stamp card 📇 One stamp when your ball clears the net by a meter, one stamp when you split step as they hit. Ten stamps, and today is a win. The funny thing is, that's usually when you win for real. What will you collect today?"
+ }
 }
