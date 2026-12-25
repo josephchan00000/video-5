@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "You lost today. Write just three lines"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1392,
     1499
-   ]
+   ],
+   "en": "The night after a loss,"
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1392,
     1499
-   ]
+   ],
+   "en": "your head keeps replaying it."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1392,
     1499
-   ]
+   ],
+   "en": "Don't write how you feel."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "You'd only lose all over again."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1403,
     1488
-   ]
+   ],
+   "en": "Line one: today's best shot."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1403,
     1488
-   ]
+   ],
+   "en": "Line two: what cost you the most points."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "Line three: what to practice next."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1400,
     1492
-   ]
+   ],
+   "en": "Write down when and where, too."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     505,
     1488
-   ]
+   ],
+   "en": "With a time written down, 91% did it."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     505,
     1499
-   ]
+   ],
+   "en": "Without one, 35%."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1392,
     1499
-   ]
+   ],
+   "en": "Done writing? Now you can sleep."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1392,
     1499
-   ]
+   ],
+   "en": "Line three happens tomorrow."
   }
  ],
  "labels": [],
@@ -276,7 +289,7 @@
    49.46
   ]
  ],
- "ig": "輸球那天晚上，只要寫三行📓\n\n第一行：今天最好的一球。\n第二行：今天丟最多的是哪一種。\n第三行：下次練什麼，時間、地點也寫下去。\n\n不要寫心情，寫了只會在腦袋裡再輸一次。\n\n第三行最重要。有個研究找了 248 個大學生：\n有寫下什麼時候、在哪裡運動的，九成一有去做；\n沒寫的，三成五。\n\n你今天的第一行，會寫哪一球？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球筆記",
+ "ig": "輸球那天晚上，只要寫三行📓\n\n第一行：今天最好的一球。\n第二行：今天丟最多的是哪一種。\n第三行：下次練什麼，時間、地點也寫下去。\n\n不要寫心情，寫了只會在腦袋裡再輸一次。\n\n第三行最重要。有個研究找了 248 個大學生：\n有寫下什麼時候、在哪裡運動的，九成一有去做；\n沒寫的，三成五。\n\n你今天的第一行，會寫哪一球？\n\nAfter a loss, write three lines: your best shot, what cost you the most, and what to practice next 📓 Add when and where. In one study, 91% of people who did that followed through, against 35% who didn't.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球筆記",
  "threads": "輸球那天晚上，不要寫心情，寫三行就好。\n\n1. 今天最好的一球\n2. 丟最多的是哪一種\n3. 下次練什麼（時間、地點也寫）\n\n寫完就去睡。你的第一行是哪一球？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -287,5 +300,10 @@
    "筆記內容（反拍直線、二發下網九次、五十顆）",
    "示範用的例子"
   ]
- ]
+ ],
+ "zh": "2604151518ca777dfe03b470e5bf75ee8db950cd",
+ "en": {
+  "title": "You lost today. Write just three lines",
+  "ig": "After a loss, write three lines: your best shot, what cost you the most, and what to practice next 📓 Add when and where. In one study, 91% of people who did that followed through, against 35% who didn't."
+ }
 }
