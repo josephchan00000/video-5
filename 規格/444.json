@@ -4,12 +4,12 @@
  "ep": 391,
  "cap": 2,
  "color": "#00F0FF",
- "name": "三種發球，三個方向",
- "file": "影片/444_三種發球，三個方向.mp4",
- "cover": "首圖/444_三種發球，三個方向.jpg",
- "music": "音軌/444_三種發球，三個方向_音樂.m4a",
- "sfx": "音軌/444_三種發球，三個方向_音效.m4a",
- "key": "往幾點刷",
+ "name": "發球想讓它彎_刷球的右邊",
+ "file": "影片/444_發球想讓它彎_刷球的右邊.mp4",
+ "cover": "首圖/444_發球想讓它彎_刷球的右邊.jpg",
+ "music": "音軌/444_發球想讓它彎_刷球的右邊_音樂.m4a",
+ "sfx": "音軌/444_發球想讓它彎_刷球的右邊_音效.m4a",
+ "key": "右邊",
  "size": [
   1080,
   1920
@@ -70,11 +70,12 @@
    ],
    "need": 3.5,
    "words": 12,
-   "text": "球如果是時鐘／切發往幾點刷？",
+   "text": "發球想讓它彎／刷球的右邊",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Want a curving serve? Brush the right side"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "The ball is a clock."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "The racket is the hand."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "Flat: hit dead center."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "It flies straight, with the least spin."
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "Slice: brush toward 3 o'clock."
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "It spins sideways and curves left."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     1381,
     1459
-   ]
+   ],
+   "en": "Topspin: brush from 7 up to 1."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     1377,
     1465
-   ]
+   ],
+   "en": "The most spin: 54 turns a second."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     1377,
     1462
-   ]
+   ],
+   "en": "Common mistake: your whole body leans."
   },
   {
    "t": [
@@ -214,7 +224,8 @@
    "y": [
     1381,
     1459
-   ]
+   ],
+   "en": "Stay tall. Only the brush changes."
   },
   {
    "t": [
@@ -228,7 +239,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "One target, three ways there."
   },
   {
    "t": [
@@ -242,7 +254,8 @@
    "y": [
     513,
     1457
-   ]
+   ],
+   "en": "Slice runs away. Topspin jumps up."
   },
   {
    "t": [
@@ -256,7 +269,8 @@
    "y": [
     1383,
     1457
-   ]
+   ],
+   "en": "Today: call the time before you toss."
   },
   {
    "t": [
@@ -270,7 +284,8 @@
    "y": [
     1369,
     1475
-   ]
+   ],
+   "en": "It's now one o'clock."
   }
  ],
  "labels": [
@@ -360,7 +375,7 @@
    54.12
   ]
  ],
- "ig": "把球想成一個時鐘，三種發球一次就懂（右手發球，從自己這邊看）。\n\n平的：打正中間。\n切的：往三點鐘刷，球橫著轉，往左邊彎。\n上旋的：從七點刷到一點，轉得最快，落地往上跳。\n\n職業選手量出來，平的一秒也有二十圈，切的三十七圈，上旋的五十四圈。沒有完全不轉的發球，差別在往哪邊刷、刷多少。\n\n最常見的錯是整個人跟著歪。身體站直，拋球差不多就好，只換手刷的方向。\n\n今天練這個：拋球之前先喊「三點」或「一點」，再發。\n\n你最想先學哪一種？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #上旋發球 #切球",
+ "ig": "把球想成一個時鐘，三種發球一次就懂（右手發球，從自己這邊看）。\n\n平的：打正中間。\n切的：往三點鐘刷，球橫著轉，往左邊彎。\n上旋的：從七點刷到一點，轉得最快，落地往上跳。\n\n職業選手量出來，平的一秒也有二十圈，切的三十七圈，上旋的五十四圈。沒有完全不轉的發球，差別在往哪邊刷、刷多少。\n\n最常見的錯是整個人跟著歪。身體站直，拋球差不多就好，只換手刷的方向。\n\n今天練這個：拋球之前先喊「三點」或「一點」，再發。\n\n你最想先學哪一種？\n\nThink of the ball as a clock 🕐 Flat: hit the center. Slice: brush toward 3 and it curves left. Topspin: brush from 7 up to 1 and it jumps. (For right-handers, seen from your side.) Call the time before you toss.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #上旋發球 #切球",
  "threads": "球是一個時鐘，球拍是指針。\n\n平的打中間，切的往三點，上旋的從七點刷到一點。\n\n拋球之前先喊幾點，手就知道要去哪裡。\n\n你的發球，現在是幾點？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -379,5 +394,10 @@
    "每一種發球都有轉，沒有完全平的發球；轉得越多，球速越慢",
    "Sakurai, Reid & Elliott 2013；Yandell 等人的整理"
   ]
- ]
+ ],
+ "zh": "57e84b3f082815b27539aa09685ca771633245f3",
+ "en": {
+  "title": "Want a curving serve? Brush the right side",
+  "ig": "Think of the ball as a clock 🕐 Flat: hit the center. Slice: brush toward 3 and it curves left. Topspin: brush from 7 up to 1 and it jumps. (For right-handers, seen from your side.) Call the time before you toss."
+ }
 }

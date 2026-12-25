@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "3 kinds of strings. Which bowl is yours?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1378,
     1481
-   ]
+   ],
+   "en": "\"One bowl of strings, please.\""
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1383,
     1480
-   ]
+   ],
+   "en": "\"Thin, thick, or udon?\""
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     247,
     1485
-   ]
+   ],
+   "en": "Gut: the softest and the priciest."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1374,
     1487
-   ]
+   ],
+   "en": "Your arm will love it."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     264,
     1487
-   ]
+   ],
+   "en": "Nylon: just right at everything."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "Not sure? Start with this one."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     266,
     1481
-   ]
+   ],
+   "en": "Poly: the stiffest and the toughest."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "Too stiff, and your elbow feels it."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "Do you break strings a lot?"
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "No? Then you don't need poly."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1374,
     1487
-   ]
+   ],
+   "en": "Your elbow will thank you."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "When did you last break one?"
   },
   {
    "t": [
@@ -252,7 +265,8 @@
    "y": [
     427,
     1487
-   ]
+   ],
+   "en": "Can't remember? Order the nylon."
   },
   {
    "t": [
@@ -266,7 +280,8 @@
    "y": [
     1374,
     1487
-   ]
+   ],
+   "en": "\"Extra noodles, please.\""
   }
  ],
  "labels": [
@@ -315,7 +330,7 @@
    46.46
   ]
  ],
- "ig": "老闆，來一碗線。\n\n羊腸：最軟，手最舒服，也最貴。\n尼龍：什麼都剛好，不知道就先點它。\n聚酯：最硬、最耐打，兩個月就要換。\n\n聚酯本來是給常常打斷線的人用的。\n你不會打斷線，就不用吃那麼硬，手肘會謝謝你。\n\n先想一下：你上次斷線，是幾月？\n想不起來，就點尼龍。\n\n你現在拍子上是哪一碗？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #深夜麵店",
+ "ig": "老闆，來一碗線。\n\n羊腸：最軟，手最舒服，也最貴。\n尼龍：什麼都剛好，不知道就先點它。\n聚酯：最硬、最耐打，兩個月就要換。\n\n聚酯本來是給常常打斷線的人用的。\n你不會打斷線，就不用吃那麼硬，手肘會謝謝你。\n\n先想一下：你上次斷線，是幾月？\n想不起來，就點尼龍。\n\n你現在拍子上是哪一碗？\n\nOne bowl of strings, please 🍜 Gut is the softest and the priciest. Nylon is just right at everything. Poly is stiff, tough, and made for people who keep breaking strings. Can't remember your last break? Order the nylon.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #深夜麵店",
  "threads": "三種網球線，像點麵：\n\n羊腸最軟最貴，尼龍什麼都剛好，聚酯最硬最耐打。\n\n你上次斷線是幾月？想不起來，就點尼龍。\n\n你現在拍子上是哪一碗？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -334,5 +349,10 @@
    "球陷下去的深度",
    "示意，為了看得清楚有放大"
   ]
- ]
+ ],
+ "zh": "57e84b3f082815b27539aa09685ca771633245f3",
+ "en": {
+  "title": "3 kinds of strings. Which bowl is yours?",
+  "ig": "One bowl of strings, please 🍜 Gut is the softest and the priciest. Nylon is just right at everything. Poly is stiff, tough, and made for people who keep breaking strings. Can't remember your last break? Order the nylon."
+ }
 }
