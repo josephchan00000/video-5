@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "網球教室_他是雙手反拍",
- "file": "影片/422_網球教室_他是雙手反拍.mp4",
- "cover": "首圖/422_網球教室_他是雙手反拍.jpg",
- "music": "音軌/422_網球教室_他是雙手反拍_音樂.m4a",
- "sfx": "音軌/422_網球教室_他是雙手反拍_音效.m4a",
- "key": "拉開，再打身體",
+ "name": "雙手反拍的人_最怕哪種球",
+ "file": "影片/422_雙手反拍的人_最怕哪種球.mp4",
+ "cover": "首圖/422_雙手反拍的人_最怕哪種球.jpg",
+ "music": "音軌/422_雙手反拍的人_最怕哪種球_音樂.m4a",
+ "sfx": "音軌/422_雙手反拍的人_最怕哪種球_音效.m4a",
+ "key": "最怕",
  "size": [
   1080,
   1920
@@ -58,11 +58,12 @@
    ],
    "need": 3.5,
    "words": 12,
-   "text": "他是雙手反拍？／拉開，再打身體",
+   "text": "雙手反拍的人／最怕哪種球？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Beat the two-handed backhand"
   },
   {
    "t": [
@@ -76,7 +77,8 @@
    "y": [
     1385,
     1507
-   ]
+   ],
+   "en": "He hits a two-handed backhand."
   },
   {
    "t": [
@@ -90,7 +92,8 @@
    "y": [
     1385,
     1514
-   ]
+   ],
+   "en": "Right here, he never misses."
   },
   {
    "t": [
@@ -104,7 +107,8 @@
    "y": [
     1385,
     1509
-   ]
+   ],
+   "en": "One hand reaches far."
   },
   {
    "t": [
@@ -118,7 +122,8 @@
    "y": [
     1394,
     1480
-   ]
+   ],
+   "en": "Tie two together and the reach shrinks."
   },
   {
    "t": [
@@ -132,7 +137,8 @@
    "y": [
     1389,
     1505
-   ]
+   ],
+   "en": "First ball: way out wide."
   },
   {
    "t": [
@@ -146,7 +152,8 @@
    "y": [
     1385,
     1514
-   ]
+   ],
+   "en": "He can't reach it."
   },
   {
    "t": [
@@ -160,7 +167,8 @@
    "y": [
     1389,
     1503
-   ]
+   ],
+   "en": "Second ball: at his body."
   },
   {
    "t": [
@@ -174,7 +182,8 @@
    "y": [
     1385,
     1498
-   ]
+   ],
+   "en": "His arms get stuck."
   },
   {
    "t": [
@@ -188,7 +197,8 @@
    "y": [
     1389,
     1503
-   ]
+   ],
+   "en": "One wide, one at the body."
   },
   {
    "t": [
@@ -202,7 +212,8 @@
    "y": [
     1394,
     1498
-   ]
+   ],
+   "en": "Today: ten balls, taking turns."
   },
   {
    "t": [
@@ -216,7 +227,8 @@
    "y": [
     1398,
     1496
-   ]
+   ],
+   "en": "Too short. Please come back next time."
   }
  ],
  "labels": [
@@ -258,7 +270,7 @@
    39.46
   ]
  ],
- "ig": "對面是雙手反拍？手綁在一起，就是比較短🎡\n\n兩隻手都要抓著拍子，能伸到的地方大約少 25 公分。\n所以他最怕兩種球：\n\n1 拉很外面：搆不到\n2 打在身體上：手伸不開\n\n一顆寬、一顆追身，輪流來，他就站不穩。\n不要一直打他左手邊剛剛好的位置，那裡他最穩。\n\n今天就練：十顆，寬的、追身的輪流打。\n\n你是單手還是雙手反拍？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球戰術",
+ "ig": "對面是雙手反拍？手綁在一起，就是比較短🎡\n\n兩隻手都要抓著拍子，能伸到的地方大約少 25 公分。\n所以他最怕兩種球：\n\n1 拉很外面：搆不到\n2 打在身體上：手伸不開\n\n一顆寬、一顆追身，輪流來，他就站不穩。\n不要一直打他左手邊剛剛好的位置，那裡他最穩。\n\n今天就練：十顆，寬的、追身的輪流打。\n\n你是單手還是雙手反拍？\n\nTwo hands on the racket means about 25 cm less reach 🎡 So don't feed the comfy spot. Hit one out wide, then one at the body, and keep switching.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球戰術",
  "threads": "他是雙手反拍？\n\n兩隻手綁在一起，就是比較短。\n拉很外面，他搆不到；打他身體，他手伸不開。\n\n一顆寬，一顆追身，輪流來。\n\n你是單手還是雙手？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -273,5 +285,10 @@
    "身高不足",
    "劇情"
   ]
- ]
+ ],
+ "zh": "f9e065782166f1f5c55bb1160f0128501941077b",
+ "en": {
+  "title": "Beat the two-handed backhand",
+  "ig": "Two hands on the racket means about 25 cm less reach 🎡 So don't feed the comfy spot. Hit one out wide, then one at the body, and keep switching."
+ }
 }
