@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Almost winning. Why do your hands shake?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "Almost there, and your hands shake."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1382,
     1481
-   ]
+   ],
+   "en": "Rush to finish and you'll drop it."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "Walk slowly. You have 25 seconds."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "Hit to the big part of the court."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1374,
     1487
-   ]
+   ],
+   "en": "Don't aim for lines."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "Finish the swing. Don't pull back."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "Today: pretend it's 5–4."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Breathe out before every serve."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     544,
     657
-   ]
+   ],
+   "en": "…Whose foot?"
   }
  ],
  "labels": [
@@ -249,7 +259,7 @@
    46.21
   ]
  ],
- "ig": "5 比 4，換你發球，手開始抖。\n\n這時候像端著生日蛋糕走過全家人：越想快點走完，越容易掉在地上。\n\n① 慢慢走：兩分中間你有 25 秒，用完它\n② 往大塊的地方打，離線一公尺，不要瞄線\n③ 動作做完，不要縮手\n\n今天就練：假裝現在就是 5 比 4，每一球先吐一口氣再發，發十球。\n\n你最後一局最容易出什麼狀況？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球心理 #端蛋糕",
+ "ig": "5 比 4，換你發球，手開始抖。\n\n這時候像端著生日蛋糕走過全家人：越想快點走完，越容易掉在地上。\n\n① 慢慢走：兩分中間你有 25 秒，用完它\n② 往大塊的地方打，離線一公尺，不要瞄線\n③ 動作做完，不要縮手\n\n今天就練：假裝現在就是 5 比 4，每一球先吐一口氣再發，發十球。\n\n你最後一局最容易出什麼狀況？\n\nServing at 5–4 is like carrying a birthday cake past the whole family: hurry and it falls. Take your 25 seconds, aim big, finish the swing 🎂\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球心理 #端蛋糕",
  "threads": "5 比 4 換你發球，手開始抖。\n\n像端蛋糕一樣，越想快點結束越會掉。\n兩分中間有 25 秒，慢慢來、往大塊的地方打、動作做完。\n\n你最後一局最常出什麼狀況？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -268,5 +278,9 @@
    "蛋糕飛到酷蠟燭頭上",
    "劇情"
   ]
- ]
+ ],
+ "en": {
+  "title": "Almost winning. Why do your hands shake?",
+  "ig": "Serving at 5–4 is like carrying a birthday cake past the whole family: hurry and it falls. Take your 25 seconds, aim big, finish the swing 🎂"
+ }
 }
