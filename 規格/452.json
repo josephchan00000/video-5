@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Their second serve is your big chance"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "First serve: out."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "Here's your chance."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1373,
     1474
-   ]
+   ],
+   "en": "When the doors open, move in."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     202,
     1480
-   ]
+   ],
+   "en": "Stand and wait, and it's all gone."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Second serves are slower."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "Wait back there and it jumps up high."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "Take a step in"
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "and hit it before it climbs."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1378,
     1471
-   ]
+   ],
+   "en": "They win only 51% on second serve."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "The rest is yours."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Hit it deep, down the middle."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "Today: return ten of them."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "\"Only socks left.\""
   }
  ],
  "labels": [
@@ -322,7 +336,7 @@
    47.5
   ]
  ],
- "ig": "他第一發沒進，你的週年慶就開始了。\n\n職業比賽裡，發球的人二發平均只贏五成一。剩下將近一半，都是接球那邊的。\n\n怎麼搶：\n1. 看到第一發沒進，往前踩一步\n2. 球彈起來、還沒到最高點就打\n3. 打深、打中間，不用打邊線\n\n今天的練習：請朋友發十顆二發，每一顆都先往前一步再打。\n\n你接二發的時候，是往前，還是站在原地？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #接發球",
+ "ig": "他第一發沒進，你的週年慶就開始了。\n\n職業比賽裡，發球的人二發平均只贏五成一。剩下將近一半，都是接球那邊的。\n\n怎麼搶：\n1. 看到第一發沒進，往前踩一步\n2. 球彈起來、還沒到最高點就打\n3. 打深、打中間，不用打邊線\n\n今天的練習：請朋友發十顆二發，每一顆都先往前一步再打。\n\n你接二發的時候，是往前，還是站在原地？\n\nFirst serve missed? The sale just started 🛍️ Pros win only about 51% of points on their second serve, so nearly half are yours. Step in, hit it before it climbs, deep and down the middle.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #接發球",
  "threads": "他的第二發，就是百貨公司開門那一刻。\n\n往前踩一步，球彈到最高點以前就打。\n職業比賽二發，發球的人也只贏五成一。\n\n站在原地等的人，只剩襪子。你是哪一種？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -341,5 +355,10 @@
    "接十顆",
    "練習建議，不是研究數字"
   ]
- ]
+ ],
+ "zh": "2389fbd360b68206009ef62b5d55240d868d79fa",
+ "en": {
+  "title": "Their second serve is your big chance",
+  "ig": "First serve missed? The sale just started 🛍️ Pros win only about 51% of points on their second serve, so nearly half are yours. Step in, hit it before it climbs, deep and down the middle."
+ }
 }

@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Partner on the same side? It's no mistake."
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Two people, one umbrella."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1191,
     1475
-   ]
+   ],
+   "en": "Australian: your partner stands on your side."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "Their favorite crosscourt is blocked."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1392,
     1468
-   ]
+   ],
+   "en": "So down the line: a 15 cm higher net."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "After you serve, run and cover the line."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1389,
     1471
-   ]
+   ],
+   "en": "Today: serve four points this way"
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1381,
     1482
-   ]
+   ],
+   "en": "and cover the line on every one."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "\"I'm getting wet on your side.\""
   }
  ],
  "labels": [
@@ -334,7 +343,7 @@
    40.75
   ]
  ],
- "ig": "雙打兩個人站同一邊，不是站錯，是故意的。\n\n這叫澳洲式站位：\n發球的搭檔，不站另一邊，改站到發球員前面同一邊。\n\n為什麼有用：\n對手接發球最拿手的斜線，正好打到你搭檔手上。\n他只好改打直線。直線那邊的網子比中間高十五公分，球場也比較短。\n\n要記得兩件事：\n一、發球盡量發中間，角度才不會被打開。\n二、發完馬上跑去補空的那邊。\n\n今天就練：同邊站，發四分，每一分都先跑去補直線。\n\n你跟搭檔試過嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球雙打 #澳洲式站位",
+ "ig": "雙打兩個人站同一邊，不是站錯，是故意的。\n\n這叫澳洲式站位：\n發球的搭檔，不站另一邊，改站到發球員前面同一邊。\n\n為什麼有用：\n對手接發球最拿手的斜線，正好打到你搭檔手上。\n他只好改打直線。直線那邊的網子比中間高十五公分，球場也比較短。\n\n要記得兩件事：\n一、發球盡量發中間，角度才不會被打開。\n二、發完馬上跑去補空的那邊。\n\n今天就練：同邊站，發四分，每一分都先跑去補直線。\n\n你跟搭檔試過嗎？\n\nBoth of you on the same side isn't a mistake, it's the Australian formation ☂️ It blocks their favorite crosscourt return, so they have to go down the line over a net that's 15 cm higher. Serve middle, then cover the line.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球雙打 #澳洲式站位",
  "threads": "雙打兩個人站同一邊，不是站錯。\n\n搭檔擋住對手最拿手的斜線，\n他只好打直線，那邊的網子高 15 公分。\n\n記得：發中間，發完馬上去補直線。\n\n你們試過澳洲式嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -357,5 +366,10 @@
    "發四分",
    "練習量，不是研究結果"
   ]
- ]
+ ],
+ "zh": "48f8e33d3cdf5fdc861868b97ff24ae2cbb93437",
+ "en": {
+  "title": "Partner on the same side? It's no mistake.",
+  "ig": "Both of you on the same side isn't a mistake, it's the Australian formation ☂️ It blocks their favorite crosscourt return, so they have to go down the line over a net that's 15 cm higher. Serve middle, then cover the line."
+ }
 }
