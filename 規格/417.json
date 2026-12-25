@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Grass: why won't the ball bounce up?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "The shorter the grass, the faster the ball."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Same ball, three surfaces."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1126,
     1483
-   ]
+   ],
+   "en": "On grass it bounces lowest."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Stand tall, and it goes under you."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Get low first. Shorten the take-back."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "Slice more. It stays low."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "Whenever you can, move up to the net."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     955,
     1482
-   ]
+   ],
+   "en": "Today: knee-high balls,"
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1378,
     1484
-   ]
+   ],
+   "en": "ten of them, staying low."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "\"Please don't step on the...\""
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1378,
     1484
-   ]
+   ],
+   "en": "\"Fine. Step on it.\""
   }
  ],
  "labels": [
@@ -388,7 +400,7 @@
    44.0
   ]
  ],
- "ig": "草割得越短，球跑越快。\n\n同一顆球：\n紅土彈最高，硬地在中間，草地彈最低，而且往前溜。\n\n站著等，球就從拍子底下過去。\n先蹲低，拉拍短一點。\n多用切的，球會貼著地跑，換對手蹲。\n能往前，就往網前走，不讓它落地最簡單。\n\n今天就練：沒有草地也可以。\n請朋友餵膝蓋高的球，全程蹲著打，十顆。\n\n你最怕哪一種場地？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #草地網球 #網球步法",
+ "ig": "草割得越短，球跑越快。\n\n同一顆球：\n紅土彈最高，硬地在中間，草地彈最低，而且往前溜。\n\n站著等，球就從拍子底下過去。\n先蹲低，拉拍短一點。\n多用切的，球會貼著地跑，換對手蹲。\n能往前，就往網前走，不讓它落地最簡單。\n\n今天就練：沒有草地也可以。\n請朋友餵膝蓋高的球，全程蹲著打，十顆。\n\n你最怕哪一種場地？\n\nSame ball, three surfaces: grass bounces lowest and fastest. 🌱 Get low before the ball arrives, shorten the take-back, slice more, and move up to the net whenever you can.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #草地網球 #網球步法",
  "threads": "草地球場：球不會彈上來找你，你要蹲下去找它。\n\n蹲低、拉拍短一點、多用切的、能上網就上網。\n\n沒有草地也能練：膝蓋高的球，蹲著打十顆。\n隔天樓梯會提醒你。\n\n你最怕哪種場地？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -411,5 +423,10 @@
    "三種場地的彈跳高度",
    "畫面是示意，只表示誰高誰低，不是量出來的數字"
   ]
- ]
+ ],
+ "zh": "43ae68c622f365d4f0273c77b420e938dc28ceca",
+ "en": {
+  "title": "Grass: why won't the ball bounce up?",
+  "ig": "Same ball, three surfaces: grass bounces lowest and fastest. 🌱 Get low before the ball arrives, shorten the take-back, slice more, and move up to the net whenever you can."
+ }
 }
