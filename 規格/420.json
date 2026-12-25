@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Make them scared to hit drop shots"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Another drop shot."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "Move when you hear it? Too late."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "One: stand a step closer."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Two: watch the racket face."
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Facing the sky? Drop shot."
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "Three: go first, think later."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "Got there? Just push it."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Push it where he isn't."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "If it fails three times,"
   },
   {
    "t": [
@@ -214,7 +224,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "he'll stop trying."
   },
   {
    "t": [
@@ -228,7 +239,8 @@
    "y": [
     1375,
     1473
-   ]
+   ],
+   "en": "Today: chase ten from a friend."
   },
   {
    "t": [
@@ -242,7 +254,8 @@
    "y": [
     1370,
     1477
-   ]
+   ],
+   "en": "Peace and quiet."
   },
   {
    "t": [
@@ -256,7 +269,8 @@
    "y": [
     1370,
     1480
-   ]
+   ],
+   "en": "…Bzzz."
   }
  ],
  "labels": [
@@ -431,7 +445,7 @@
    54.0
   ]
  ],
- "ig": "一直放小球的對手，跟半夜的蚊子一樣。\n\n聽到聲音才起床，一定來不及。\n\n1 他開始放小球，你就往前站一步\n2 看他的拍面，拍面朝天就是要放了\n3 不要想，第一步先衝再說\n\n衝到了不用打大力，輕輕推去他不在的那一邊。\n\n讓他放三次都沒拿到分，他就不敢放了。\n\n今天練：請朋友放十顆小球，你只看拍面，一打開就跑。\n\n你最怕遇到放小球，還是放高球？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球戰術",
+ "ig": "一直放小球的對手，跟半夜的蚊子一樣。\n\n聽到聲音才起床，一定來不及。\n\n1 他開始放小球，你就往前站一步\n2 看他的拍面，拍面朝天就是要放了\n3 不要想，第一步先衝再說\n\n衝到了不用打大力，輕輕推去他不在的那一邊。\n\n讓他放三次都沒拿到分，他就不敢放了。\n\n今天練：請朋友放十顆小球，你只看拍面，一打開就跑。\n\n你最怕遇到放小球，還是放高球？\n\nDrop shots are like mosquitoes: if you wait until you hear them, you're too late 🦟 Step in, read the racket face, and go.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球戰術",
  "threads": "對手一直放小球，跟半夜的蚊子一樣煩。\n\n站近一步、看拍面、先衝再說。\n\n讓他三次都沒分，他就不放了。\n\n你球友裡面誰最愛放小球？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -450,5 +464,9 @@
    "衝到了把球打到空的地方，對手還在底線也可以回放小球",
    "tennis.com：Court Calculus；womenstennisblog.com：How to Respond to Drop Shots"
   ]
- ]
+ ],
+ "en": {
+  "title": "Make them scared to hit drop shots",
+  "ig": "Drop shots are like mosquitoes: if you wait until you hear them, you're too late 🦟 Step in, read the racket face, and go."
+ }
 }
