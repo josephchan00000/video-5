@@ -90,7 +90,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Your angles go out? Check your feet."
   },
   {
    "t": [
@@ -104,7 +105,8 @@
    "y": [
     1394,
     1491
-   ]
+   ],
+   "en": "Baseline Station has two exits."
   },
   {
    "t": [
@@ -118,7 +120,8 @@
    "y": [
     1398,
     1487
-   ]
+   ],
+   "en": "One is deep. One is the angle."
   },
   {
    "t": [
@@ -132,7 +135,8 @@
    "y": [
     1398,
     1487
-   ]
+   ],
+   "en": "Behind the line, forcing the angle,"
   },
   {
    "t": [
@@ -146,7 +150,8 @@
    "y": [
     1405,
     1478
-   ]
+   ],
+   "en": "your target is the size of a single bed."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "y": [
     1390,
     1493
-   ]
+   ],
+   "en": "Look at your feet first."
   },
   {
    "t": [
@@ -174,7 +180,8 @@
    "y": [
     1402,
     1480
-   ]
+   ],
+   "en": "Behind the line? Exit 1: hit deep."
   },
   {
    "t": [
@@ -188,7 +195,8 @@
    "y": [
     1390,
     1493
-   ]
+   ],
+   "en": "Hit it higher."
   },
   {
    "t": [
@@ -202,7 +210,8 @@
    "y": [
     1390,
     1495
-   ]
+   ],
+   "en": "He can only back up."
   },
   {
    "t": [
@@ -216,7 +225,8 @@
    "y": [
     1394,
     1487
-   ]
+   ],
+   "en": "Short ball? Step inside the line."
   },
   {
    "t": [
@@ -230,7 +240,8 @@
    "y": [
     1405,
     1476
-   ]
+   ],
+   "en": "Inside the line? Exit 2: hit the angle."
   },
   {
    "t": [
@@ -244,7 +255,8 @@
    "y": [
     1390,
     1495
-   ]
+   ],
+   "en": "Now your target is a king-size bed."
   },
   {
    "t": [
@@ -258,7 +270,8 @@
    "y": [
     1390,
     1492
-   ]
+   ],
+   "en": "Next stop: out of bounds."
   },
   {
    "t": [
@@ -272,7 +285,8 @@
    "y": [
     1405,
     1480
-   ]
+   ],
+   "en": "Try it today: point at your feet first."
   },
   {
    "t": [
@@ -286,7 +300,8 @@
    "y": [
     357,
     1485
-   ]
+   ],
+   "en": "Say \"deep\" behind the line, \"angle\" inside."
   },
   {
    "t": [
@@ -300,7 +315,8 @@
    "y": [
     1394,
     1489
-   ]
+   ],
+   "en": "Exit 1 is under construction."
   }
  ],
  "labels": [
@@ -518,7 +534,7 @@
    57.62
   ]
  ],
- "ig": "底線站有兩個出口🚇\n\n一號出口：打深\n二號出口：打角度\n\n走哪一個，看你的腳在哪裡，不是看心情。\n\n站在底線後面兩公尺，要把對手拉出場外，能打的地方只剩一張單人床。\n站進場內一公尺，同一個角度，變成雙人加大。\n\n所以：\n・腳在線後面 → 打高、打深，他只能後退\n・球短了，往前站進來 → 再打角度\n\n今天就練：請朋友丟十顆球，有深有淺。打之前，先指一下自己的腳，喊「後面」或「裡面」，再打。喊錯的不算。\n\n（鐵路人員真的都這樣，指著喊出來，實驗裡錯誤少了八成五。）\n\n你最常站在哪裡打角度？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球戰術 #網球教學",
+ "ig": "底線站有兩個出口🚇\n\n一號出口：打深\n二號出口：打角度\n\n走哪一個，看你的腳在哪裡，不是看心情。\n\n站在底線後面兩公尺，要把對手拉出場外，能打的地方只剩一張單人床。\n站進場內一公尺，同一個角度，變成雙人加大。\n\n所以：\n・腳在線後面 → 打高、打深，他只能後退\n・球短了，往前站進來 → 再打角度\n\n今天就練：請朋友丟十顆球，有深有淺。打之前，先指一下自己的腳，喊「後面」或「裡面」，再打。喊錯的不算。\n\n（鐵路人員真的都這樣，指著喊出來，實驗裡錯誤少了八成五。）\n\n你最常站在哪裡打角度？\n\nTwo exits at Baseline Station 🚇 Feet behind the line? Hit high and deep. Ball short and feet inside? Now hit the angle. From behind the line, your angle target is the size of a single bed. One step inside, it's a king.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球戰術 #網球教學",
  "threads": "打角度老是出界，不是手的問題，是腳的問題。\n\n站在底線後面兩公尺，能打的地方＝一張單人床。\n站進場內一公尺，同一個角度＝雙人加大。\n\n所以打之前，先看腳：\n線後面，打深。\n線裡面，打角度。\n\n（對手為了救那顆角度球，衝上了一班開往「場外」的列車。）\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -545,5 +561,10 @@
    "過網 1.7 公尺高、落在底線前 1.6 公尺",
    "片中那一球的球路：時速 109 公里、每分鐘 2,500 轉，過網時離地 2.65 公尺；是示範，不是規定"
   ]
- ]
+ ],
+ "zh": "1f151acb537b0c028a7073b17cf526a044849400",
+ "en": {
+  "title": "Your angles go out? Check your feet.",
+  "ig": "Two exits at Baseline Station 🚇 Feet behind the line? Hit high and deep. Ball short and feet inside? Now hit the angle. From behind the line, your angle target is the size of a single bed. One step inside, it's a king."
+ }
 }

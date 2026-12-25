@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One-handed backhand? Hit it up high."
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     305,
     398
-   ]
+   ],
+   "en": "Top shelf. He can't reach it."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     313,
     391
-   ]
+   ],
+   "en": "One-handers love a waist-high ball."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     309,
     394
-   ]
+   ],
+   "en": "Above the shoulder, they can only push."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     300,
     404
-   ]
+   ],
+   "en": "So hit it high with more spin."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     300,
     404
-   ]
+   ],
+   "en": "After the bounce, it kicks up."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     300,
     404
-   ]
+   ],
+   "en": "Same side, three in a row."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     298,
     405
-   ]
+   ],
+   "en": "The third one comes back short."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     298,
     405
-   ]
+   ],
+   "en": "Step in and finish it."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     309,
     1080
-   ]
+   ],
+   "en": "Today: clear the net by two rackets."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     293,
     411
-   ]
+   ],
+   "en": "…You did that on purpose."
   }
  ],
  "labels": [
@@ -366,7 +377,7 @@
    46.0
   ]
  ],
- "ig": "餅乾放最上面那層，他就搆不到了🍪\n\n單手反拍也一樣：\n球在腰的高度，他超會打。\n球過了肩膀，手臂使不上力，只能推回來。\n\n所以打高一點、多轉一點。\n打平的，落地最高彈到 1.2 公尺；又高又轉的，彈到 1.6 公尺，剛好過他肩膀。\n\n同一邊，連打三顆。不要第一顆就想得分，第三顆通常就短了，往前一步打掉它。\n\n今天就練：網子上面再疊兩支拍子那麼高（大約 1.4 公尺），從那上面過去，還要落在底線前兩公尺，連續十顆。\n\n你是單手反拍還是雙手反拍？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #單手反拍",
+ "ig": "餅乾放最上面那層，他就搆不到了🍪\n\n單手反拍也一樣：\n球在腰的高度，他超會打。\n球過了肩膀，手臂使不上力，只能推回來。\n\n所以打高一點、多轉一點。\n打平的，落地最高彈到 1.2 公尺；又高又轉的，彈到 1.6 公尺，剛好過他肩膀。\n\n同一邊，連打三顆。不要第一顆就想得分，第三顆通常就短了，往前一步打掉它。\n\n今天就練：網子上面再疊兩支拍子那麼高（大約 1.4 公尺），從那上面過去，還要落在底線前兩公尺，連續十顆。\n\n你是單手反拍還是雙手反拍？\n\nPut the cookies on the top shelf 🍪 A one-handed backhand is deadly at waist height and weak above the shoulder. Hit high with spin to that side three times. The third usually comes back short, so step in.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #單手反拍",
  "threads": "單手反拍最怕球過肩膀，就像餅乾放在最上面那層，搆不到。\n\n打高、多轉，同一邊連打三顆，第三顆短了就往前打掉。\n\n你是單手反拍還是雙手反拍？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -385,5 +396,10 @@
    "打深、打高到反拍，等短球再往前",
    "USTA／一般單打戰術的說法；「第三顆通常就短了」是教練常用的估法，不是統計"
   ]
- ]
+ ],
+ "zh": "1f151acb537b0c028a7073b17cf526a044849400",
+ "en": {
+  "title": "One-handed backhand? Hit it up high.",
+  "ig": "Put the cookies on the top shelf 🍪 A one-handed backhand is deadly at waist height and weak above the shoulder. Hit high with spin to that side three times. The third usually comes back short, so step in."
+ }
 }
