@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Is serve power in your arm or your knees?"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1370,
     1470
-   ]
+   ],
+   "en": "You have to press down to spring up."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     1375,
     1470
-   ]
+   ],
+   "en": "Straight knees leave it all to your arm."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Toss, and bend your knees."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Time to hit? Push up."
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     1366,
     1473
-   ]
+   ],
+   "en": "Your whole body springs up."
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Bend enough and the racket goes faster."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     1370,
     1470
-   ]
+   ],
+   "en": "First practice toss and bend, ten times."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Just don't stay down too long."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "You'll fall asleep."
   }
  ],
  "labels": [
@@ -320,7 +330,7 @@
    48.96
   ]
  ],
- "ig": "發球用力的地方，是手還是膝蓋？\n\n膝蓋就像彈簧，壓下去才跳得起來。\n\n拋球的時候，膝蓋跟著彎下去。\n要打的時候往上蹬，腳跟會離開地面。\n膝蓋不彎的人，只剩手在用力，手也比較容易累。\n\n今天就練這個：不用打球，拋球加蹲，十次。\n\n你發球的時候，腳跟有離開地面嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
+ "ig": "發球用力的地方，是手還是膝蓋？\n\n膝蓋就像彈簧，壓下去才跳得起來。\n\n拋球的時候，膝蓋跟著彎下去。\n要打的時候往上蹬，腳跟會離開地面。\n膝蓋不彎的人，只剩手在用力，手也比較容易累。\n\n今天就練這個：不用打球，拋球加蹲，十次。\n\n你發球的時候，腳跟有離開地面嗎？\n\nDoes your serve come from your arm or your knees? 🐰 Knees are springs: press down on the toss, push up on the hit, and your heels should leave the ground. No ball needed today: toss and bend, ten times.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
  "threads": "發球的力氣從膝蓋開始：拋球時彎下去，打的時候往上蹬。\n你發球的時候，腳跟有離開地面嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -335,5 +345,10 @@
    "拋球加蹲十次",
    "教練式的練習口訣，不是研究數字"
   ]
- ]
+ ],
+ "zh": "d4379d07a7368de574da1dab6716fa3b1fa33e32",
+ "en": {
+  "title": "Is serve power in your arm or your knees?",
+  "ig": "Does your serve come from your arm or your knees? 🐰 Knees are springs: press down on the toss, push up on the hit, and your heels should leave the ground. No ball needed today: toss and bend, ten times."
+ }
 }
