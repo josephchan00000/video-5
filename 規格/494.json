@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "比賽前一晚_先把行李打包好",
- "file": "影片/494_比賽前一晚_先把行李打包好.mp4",
- "cover": "首圖/494_比賽前一晚_先把行李打包好.jpg",
- "music": "音軌/494_比賽前一晚_先把行李打包好_音樂.m4a",
- "sfx": "音軌/494_比賽前一晚_先把行李打包好_音效.m4a",
- "key": "打包了嗎",
+ "name": "比賽早上才找東西_還沒打就輸了",
+ "file": "影片/494_比賽早上才找東西_還沒打就輸了.mp4",
+ "cover": "首圖/494_比賽早上才找東西_還沒打就輸了.jpg",
+ "music": "音軌/494_比賽早上才找東西_還沒打就輸了_音樂.m4a",
+ "sfx": "音軌/494_比賽早上才找東西_還沒打就輸了_音效.m4a",
+ "key": "還沒打就輸了",
  "size": [
   1080,
   1920
@@ -70,11 +70,12 @@
    ],
    "need": 3.5,
    "words": 12,
-   "text": "比賽前一晚，／你行李打包了嗎？",
+   "text": "比賽早上才找東西／還沒打就輸了",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Pack on match day and you've already lost"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1366,
     1480
-   ]
+   ],
+   "en": "Hunting for your stuff on match morning?"
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     1366,
     1480
-   ]
+   ],
+   "en": "You've lost before you play."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     1366,
     1481
-   ]
+   ],
+   "en": "Pack the night before."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Everything has its place."
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     252,
     1480
-   ]
+   ],
+   "en": "Bring two rackets,"
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     1366,
     1481
-   ]
+   ],
+   "en": "in case a string breaks."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     252,
     1476
-   ]
+   ],
+   "en": "Roll your clothes to save space."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     1370,
     1476
-   ]
+   ],
+   "en": "Two extra shirts for when you sweat."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     1366,
     1481
-   ]
+   ],
+   "en": "Shoes go in,"
   },
   {
    "t": [
@@ -214,7 +224,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "socks go inside the shoes."
   },
   {
    "t": [
@@ -228,7 +239,8 @@
    "y": [
     340,
     1480
-   ]
+   ],
+   "en": "Water, and a banana."
   },
   {
    "t": [
@@ -242,7 +254,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Have some at the changeover."
   },
   {
    "t": [
@@ -256,7 +269,8 @@
    "y": [
     340,
     1478
-   ]
+   ],
+   "en": "Write down your check-in time."
   },
   {
    "t": [
@@ -270,7 +284,8 @@
    "y": [
     1370,
     1476
-   ]
+   ],
+   "en": "15 minutes late and you lose."
   },
   {
    "t": [
@@ -284,7 +299,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Do it tonight. Leave it by the door."
   },
   {
    "t": [
@@ -298,7 +314,8 @@
    "y": [
     1366,
     1481
-   ]
+   ],
+   "en": "Then go to bed."
   },
   {
    "t": [
@@ -312,7 +329,8 @@
    "y": [
     1366,
     1480
-   ]
+   ],
+   "en": "…Forgot the rackets."
   }
  ],
  "labels": [
@@ -361,7 +379,7 @@
    54.75
   ]
  ],
- "ig": "比賽前一晚，先把行李打包好🧳\n\n早上才找東西的人，還沒打就輸了。\n\n☐ 球拍兩支（斷線才有得換）\n☐ 衣服捲起來，多帶兩件，流汗就換\n☐ 鞋子，襪子塞在鞋子裡\n☐ 水\n☐ 香蕉，換邊的時候補一下\n☐ 報到時間寫下來，順便查路線跟停車\n\n很多比賽有遲到的規定，像美國網球協會是晚超過十五分鐘就直接算輸。你要打的那場，先看一下簡章怎麼寫。\n\n今晚就做，全部放門口，然後去睡覺。\n\n你忘過最誇張的東西是什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球比賽 #賽前準備",
+ "ig": "比賽前一晚，先把行李打包好🧳\n\n早上才找東西的人，還沒打就輸了。\n\n☐ 球拍兩支（斷線才有得換）\n☐ 衣服捲起來，多帶兩件，流汗就換\n☐ 鞋子，襪子塞在鞋子裡\n☐ 水\n☐ 香蕉，換邊的時候補一下\n☐ 報到時間寫下來，順便查路線跟停車\n\n很多比賽有遲到的規定，像美國網球協會是晚超過十五分鐘就直接算輸。你要打的那場，先看一下簡章怎麼寫。\n\n今晚就做，全部放門口，然後去睡覺。\n\n你忘過最誇張的東西是什麼？\n\nPack the night before 🧳 Two rackets, rolled clothes with two extras, socks inside the shoes, water, a banana, and your check-in time written down. In many tournaments, 15 minutes late means you lose.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球比賽 #賽前準備",
  "threads": "比賽前一晚就打包，早上才不會變這樣🧳\n\n球拍兩支、多帶兩件衣服、鞋襪、水、香蕉、報到時間。\n全部放門口，然後去睡覺。\n\n（影片最後那隻襪子發現了一件事）\n\n你忘過最誇張的東西是什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -384,5 +402,10 @@
    "清單上「球拍」從頭到尾沒有打勾",
    "片尾的梗，故意的"
   ]
- ]
+ ],
+ "zh": "896f075cf628c6bc36ad2819134d02b850e01229",
+ "en": {
+  "title": "Pack on match day and you've already lost",
+  "ig": "Pack the night before 🧳 Two rackets, rolled clothes with two extras, socks inside the shoes, water, a banana, and your check-in time written down. In many tournaments, 15 minutes late means you lose."
+ }
 }
