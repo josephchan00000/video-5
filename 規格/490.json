@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "New doubles partner? Ask this first"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1405,
     1495
-   ]
+   ],
+   "en": "Two people, first time playing doubles."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Nobody takes the one in the middle."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "It's the same on court."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "You look at me. I look at you."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "One: who takes the middle?"
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1400,
     1500
-   ]
+   ],
+   "en": "Whoever has a forehand there."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Two: who calls the lob?"
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1405,
     1495
-   ]
+   ],
+   "en": "The caller chases. The other switches."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Three: which side do you want?"
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "Pick the side you return best from."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1400,
     1500
-   ]
+   ],
+   "en": "Ask these three before you play."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1400,
     1500
-   ]
+   ],
+   "en": "30 seconds saves a whole match of arguing."
   },
   {
    "t": [
@@ -252,7 +265,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "The route is all agreed."
   },
   {
    "t": [
@@ -266,7 +280,8 @@
    "y": [
     1395,
     1504
-   ]
+   ],
+   "en": "…can we open a window?"
   }
  ],
  "labels": [
@@ -304,7 +319,7 @@
    46.79
   ]
  ],
- "ig": "第一次跟人家配雙打，上場前先問這三句🎾\n\n一，中間的球，誰拿？通常正拍在中間的先拿。\n二，高球，誰喊？喊的去追，另一個換邊。\n三，你想站哪邊？挑接發球比較順的那邊。\n\n三十秒講完，\n少吵一整場。\n\n今天就練：下次換新搭檔，開打前先問完再熱身。\n\n你跟搭檔，最常漏接哪一顆？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球雙打",
+ "ig": "第一次跟人家配雙打，上場前先問這三句🎾\n\n一，中間的球，誰拿？通常正拍在中間的先拿。\n二，高球，誰喊？喊的去追，另一個換邊。\n三，你想站哪邊？挑接發球比較順的那邊。\n\n三十秒講完，\n少吵一整場。\n\n今天就練：下次換新搭檔，開打前先問完再熱身。\n\n你跟搭檔，最常漏接哪一顆？\n\nPlaying with a new doubles partner? Ask three questions first: who takes the middle, who calls the lob, and which side you want. It takes 30 seconds 🎾\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球雙打",
  "threads": "第一次配雙打，先講三句🎾\n\n中間誰拿、高球誰喊、你站哪邊。\n\n三十秒，少吵一整場。\n講完還是很尷尬的話，可以開窗。\n\n你們最常漏接的是哪一顆？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -323,5 +338,10 @@
    "三十秒",
    "三個問題念出來大約的時間，不是研究數字"
   ]
- ]
+ ],
+ "zh": "2420fa76d413c2b774fc7e76a8668d1e44d655ac",
+ "en": {
+  "title": "New doubles partner? Ask this first",
+  "ig": "Playing with a new doubles partner? Ask three questions first: who takes the middle, who calls the lob, and which side you want. It takes 30 seconds 🎾"
+ }
 }
