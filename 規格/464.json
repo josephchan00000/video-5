@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A 30-second plank. What's it for?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "Power starts at your feet."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1374,
     1469
-   ]
+   ],
+   "en": "There's one bridge to your hands."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "Soft belly, and the bridge falls."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "Hips too high, and it can't climb."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "Elbows right under your shoulders."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "Straight line from shoulders to heels."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1374,
     1469
-   ]
+   ],
+   "en": "A steady bridge lets the power through."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1381,
     1459
-   ]
+   ],
+   "en": "Same in tennis: feet, belly, hands."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1381,
     1459
-   ]
+   ],
+   "en": "Today: hold for 30 seconds, three times."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "Ten… more… seconds…"
   }
  ],
  "labels": [],
@@ -256,7 +267,7 @@
    56.0
   ]
  ],
- "ig": "力氣從腳開始，要傳到手上，中間只有一座橋：你的肚子。\n\n肚子軟，橋塌了，力氣掉下去。\n屁股翹高，橋太陡，力氣過不來。\n\n棒式就是在練這座橋：\n手肘在肩膀正下面。\n肩膀到腳跟一直線。\n撐三十秒，休息一下，做三次。歪掉就停，姿勢對的三十秒，贏過歪掉的一分鐘。\n\n老實說，只練棒式不會讓發球馬上變快。它是讓你腿蹬出來的力氣不要半路漏掉，也幫忙撐住腰。腰本來就在痛的人，先問過醫生或治療師再練。\n\n你現在能撐幾秒？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #核心訓練 #棒式",
+ "ig": "力氣從腳開始，要傳到手上，中間只有一座橋：你的肚子。\n\n肚子軟，橋塌了，力氣掉下去。\n屁股翹高，橋太陡，力氣過不來。\n\n棒式就是在練這座橋：\n手肘在肩膀正下面。\n肩膀到腳跟一直線。\n撐三十秒，休息一下，做三次。歪掉就停，姿勢對的三十秒，贏過歪掉的一分鐘。\n\n老實說，只練棒式不會讓發球馬上變快。它是讓你腿蹬出來的力氣不要半路漏掉，也幫忙撐住腰。腰本來就在痛的人，先問過醫生或治療師再練。\n\n你現在能撐幾秒？\n\nPower starts at your feet, and your belly is the only bridge to your hands 🌉 Elbows under your shoulders, a straight line down to your heels. 30 seconds, three times, and stop if your form breaks. If your back already hurts, check with a doctor first. How long can you hold it?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #核心訓練 #棒式",
  "threads": "腳出力，手打球，中間的橋是肚子。\n\n橋塌了，力氣就掉下去。\n\n今天練棒式：三十秒，三次，肩膀到腳跟一直線。\n\n你能撐到第幾秒？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -279,5 +290,10 @@
    "有腰傷紀錄的職業和菁英選手，核心測試的成績比較差（231 人）",
    "WTA〈Physically Speaking: Mind your core〉引用 USTA 的研究"
   ]
- ]
+ ],
+ "zh": "695308633c5243c77fdb33f005a6f88f189ebfb0",
+ "en": {
+  "title": "A 30-second plank. What's it for?",
+  "ig": "Power starts at your feet, and your belly is the only bridge to your hands 🌉 Elbows under your shoulders, a straight line down to your heels. 30 seconds, three times, and stop if your form breaks. If your back already hurts, check with a doctor first. How long can you hold it?"
+ }
 }
