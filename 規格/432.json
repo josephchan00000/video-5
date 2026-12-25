@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why do they keep passing you at the net?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "A light that never moves lights the floor."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "Stand still at the net and you're a post."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "The light follows the star."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     692,
     788
-   ]
+   ],
+   "en": "The ball changed sides. You didn't."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     688,
     795
-   ]
+   ],
+   "en": "Follow it. One small step is enough."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Ball goes wide? You shift wide too."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Go too far and the middle opens up."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1390,
     1473
-   ]
+   ],
+   "en": "Today: a partner walks a ball side to side."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "You follow at the net, 20 times."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1374,
     1490
-   ]
+   ],
+   "en": "Hey, you're blocking the light."
   }
  ],
  "labels": [],
@@ -244,7 +255,7 @@
    49.08
   ]
  ],
- "ig": "舞台上，主角走到哪，燈就跟到哪。\n雙打站網前，球就是主角，你就是那盞燈。\n\n很多人站好位置就不動了，球一換邊，旁邊整條都是空的。\n\n怎麼跟？\n① 球往外，你也往外靠；球到中間，你也往中間靠\n② 一小步就好：球移 2 公尺，你大概移 80 公分\n③ 不要跟太多，中間會空掉\n\n今天就練：隊友在對面舉著球左右走，你在網前跟，二十下。\n\n你雙打比較常被穿邊線，還是穿中間？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球雙打 #追蹤燈",
+ "ig": "舞台上，主角走到哪，燈就跟到哪。\n雙打站網前，球就是主角，你就是那盞燈。\n\n很多人站好位置就不動了，球一換邊，旁邊整條都是空的。\n\n怎麼跟？\n① 球往外，你也往外靠；球到中間，你也往中間靠\n② 一小步就好：球移 2 公尺，你大概移 80 公分\n③ 不要跟太多，中間會空掉\n\n今天就練：隊友在對面舉著球左右走，你在網前跟，二十下。\n\n你雙打比較常被穿邊線，還是穿中間？\n\nAt the net in doubles, the ball is the star and you're the spotlight. When it moves, you move, just one small step 🔦\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球雙打 #追蹤燈",
  "threads": "雙打站網前一直被穿，多半是站好就不動了。\n\n球是主角，你是追蹤燈：球移 2 公尺，你跟 80 公分就好。\n跟太多，中間會空掉。\n\n你比較常被穿邊線還是中間？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -259,5 +270,9 @@
    "跟太多，中間會空掉",
    "Baseline Intelligence〈The Doubles Death Move〉：跟著球是對的，但多數人跟過頭，中間就空了"
   ]
- ]
+ ],
+ "en": {
+  "title": "Why do they keep passing you at the net?",
+  "ig": "At the net in doubles, the ball is the star and you're the spotlight. When it moves, you move, just one small step 🔦"
+ }
 }
