@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Wall sit: can you last 45 seconds?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "\"Please, have a seat.\""
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "There are no chairs here."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Back flat on the wall."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "Thighs parallel to the floor."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1373,
     1476
-   ]
+   ],
+   "en": "Low balls: get down this low."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1372,
     1475
-   ]
+   ],
+   "en": "First time? Hold for 20 seconds."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1373,
     1474
-   ]
+   ],
+   "en": "With practice, 45 seconds."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1381,
     1467
-   ]
+   ],
+   "en": "Today: 20 seconds, three times."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "If your knees hurt, stop."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1373,
     1479
-   ]
+   ],
+   "en": "\"Waiter, check, please.\""
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "\"Any dessert?\""
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "\"…Make it quick.\""
   }
  ],
  "labels": [
@@ -298,7 +311,7 @@
    47.25
   ]
  ],
- "ig": "這家咖啡店沒有椅子。\n\n靠牆坐，練的就是接低球要蹲的腿：\n1. 背貼著牆\n2. 大腿跟地板平行，膝蓋大約 90 度\n3. 第一次撐 20 到 30 秒就很好\n4. 每個星期多加 5 到 10 秒，慢慢到 45 秒\n\n今天的練習：20 秒，三次，中間站起來休息。\n膝蓋會痛就停，先坐高一點。\n\n你撐了幾秒？腿抖得最厲害的那位朋友，標他。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #在家訓練",
+ "ig": "這家咖啡店沒有椅子。\n\n靠牆坐，練的就是接低球要蹲的腿：\n1. 背貼著牆\n2. 大腿跟地板平行，膝蓋大約 90 度\n3. 第一次撐 20 到 30 秒就很好\n4. 每個星期多加 5 到 10 秒，慢慢到 45 秒\n\n今天的練習：20 秒，三次，中間站起來休息。\n膝蓋會痛就停，先坐高一點。\n\n你撐了幾秒？腿抖得最厲害的那位朋友，標他。\n\nA café with no chairs. The wall sit trains the legs you need for low balls: back flat, thighs parallel, 20 seconds, three times ☕ If your knees hurt, stop.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #在家訓練",
  "threads": "一家沒有椅子的咖啡店，練的是接低球的腿。\n\n背貼牆，大腿跟地板平行，第一次撐 20 秒就很厲害。\n\n服務生走過來要多久？你撐了幾秒？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -317,5 +330,10 @@
    "低球就蹲這麼低",
    "教學比喻，不是量出來的角度"
   ]
- ]
+ ],
+ "zh": "d7715003283144ee94933b4beb40f0ce6bc9836a",
+ "en": {
+  "title": "Wall sit: can you last 45 seconds?",
+  "ig": "A café with no chairs. The wall sit trains the legs you need for low balls: back flat, thighs parallel, 20 seconds, three times ☕ If your knees hurt, stop."
+ }
 }
