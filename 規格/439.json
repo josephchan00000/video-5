@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Open it, and it ages. How old are yours?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Summer calls for one of these."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "Did you hear that?"
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "Pour it out… tennis balls."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     431,
     1432
-   ]
+   ],
+   "en": "The pressure inside the can is higher."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1328,
     1427
-   ]
+   ],
+   "en": "Open it, and the balls start leaking air."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Day one: a high bounce."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "Two weeks later: old."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Do this today"
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "Write the opening date on the can."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1329,
     1427
-   ]
+   ],
+   "en": "Once opened, please drink soon…"
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1298,
     1457
-   ]
+   ],
+   "en": "…I mean, play."
   }
  ],
  "labels": [
@@ -315,7 +327,7 @@
    49.58
   ]
  ],
- "ig": "嘶——🍋 夏天，就要這一罐。（倒出來是球）\n\n那一聲，是球罐裡的氣壓跑出來。\n\n球是用裡面的氣在彈的。罐子裡的氣壓跟球裡面差不多高，球才不會漏。一打開，球就開始慢慢漏氣。\n一般人打，大約兩個禮拜，就沒什麼彈性了。\n\n今天就做這件事：\n👉 開新球，先在罐子上寫開封日期\n\n開封後，請盡快……打完。\n\n你包包裡那罐，是幾月幾號開的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球裝備",
+ "ig": "嘶——🍋 夏天，就要這一罐。（倒出來是球）\n\n那一聲，是球罐裡的氣壓跑出來。\n\n球是用裡面的氣在彈的。罐子裡的氣壓跟球裡面差不多高，球才不會漏。一打開，球就開始慢慢漏氣。\n一般人打，大約兩個禮拜，就沒什麼彈性了。\n\n今天就做這件事：\n👉 開新球，先在罐子上寫開封日期\n\n開封後，請盡快……打完。\n\n你包包裡那罐，是幾月幾號開的？\n\nThat hiss is pressure leaving the can 🍋 From then on your tennis balls slowly lose air, and after about two weeks the bounce is mostly gone. Write the opening date on the can.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球裝備",
  "threads": "球罐打開那一聲「嘶」，是新鮮的聲音。\n\n裡面的氣壓跑掉，球就開始慢慢漏氣，大約兩個禮拜就沒彈性了。\n\n開新球，在罐子上寫日期。\n\n你那罐是哪天開的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -330,5 +342,10 @@
    "第一天和第十四天的彈跳高度",
    "左邊照正式球的比例（約 56%）；右邊比較低是示意，沒有量過的數字，畫面上不寫公分"
   ]
- ]
+ ],
+ "zh": "6bb663556ee64280faa934cfde89ecd8b6baa3fa",
+ "en": {
+  "title": "Open it, and it ages. How old are yours?",
+  "ig": "That hiss is pressure leaving the can 🍋 From then on your tennis balls slowly lose air, and after about two weeks the bounce is mostly gone. Write the opening date on the can."
+ }
 }
